@@ -1,0 +1,404 @@
+{
+  "animals": [
+    {
+      "id": "cachorro",
+      "name": "Cachorro",
+      "photo": "assets/photos/cachorro.jpg",
+      "sound": "assets/sounds/cachorro.mp3",
+      "category": "fazenda",
+      "accent": "#f4b183"
+    },
+    {
+      "id": "gato",
+      "name": "Gato",
+      "photo": "assets/photos/gato.jpg",
+      "sound": "assets/sounds/gato.mp3",
+      "category": "fazenda",
+      "accent": "#f6c177"
+    },
+    {
+      "id": "vaca",
+      "name": "Vaca",
+      "photo": "assets/photos/vaca.jpg",
+      "sound": "assets/sounds/vaca.mp3",
+      "category": "fazenda",
+      "accent": "#d9c7a3"
+    },
+    {
+      "id": "leao",
+      "name": "Leão",
+      "photo": "assets/photos/leao.jpg",
+      "sound": "assets/sounds/leao.mp3",
+      "category": "selvagem",
+      "accent": "#f0b429"
+    },
+    {
+      "id": "pato",
+      "name": "Pato",
+      "photo": "assets/photos/pato.jpg",
+      "sound": "assets/sounds/pato.mp3",
+      "category": "fazenda",
+      "accent": "#f2d35b"
+    },
+    {
+      "id": "sapo",
+      "name": "Sapo",
+      "photo": "assets/photos/sapo.jpg",
+      "sound": "assets/sounds/sapo.mp3",
+      "category": "natureza",
+      "accent": "#7dce6a"
+    },
+    {
+      "id": "galo",
+      "name": "Galo",
+      "photo": "assets/photos/galo.jpg",
+      "sound": "assets/sounds/galo.mp3",
+      "category": "fazenda",
+      "accent": "#ef8a4c"
+    },
+    {
+      "id": "galinha",
+      "name": "Galinha",
+      "photo": "assets/photos/galinha.jpg",
+      "sound": "assets/sounds/galinha.mp3",
+      "category": "fazenda",
+      "accent": "#f0c36a"
+    },
+    {
+      "id": "porco",
+      "name": "Porco",
+      "photo": "assets/photos/porco.jpg",
+      "sound": "assets/sounds/porco.mp3",
+      "category": "fazenda",
+      "accent": "#f2a6b3"
+    },
+    {
+      "id": "cavalo",
+      "name": "Cavalo",
+      "photo": "assets/photos/cavalo.jpg",
+      "sound": "assets/sounds/cavalo.mp3",
+      "category": "fazenda",
+      "accent": "#c9956a"
+    },
+    {
+      "id": "ovelha",
+      "name": "Ovelha",
+      "photo": "assets/photos/ovelha.jpg",
+      "sound": "assets/sounds/ovelha.mp3",
+      "category": "fazenda",
+      "accent": "#efe6d6"
+    },
+    {
+      "id": "cabra",
+      "name": "Cabra",
+      "photo": "assets/photos/cabra.jpg",
+      "sound": "assets/sounds/cabra.mp3",
+      "category": "fazenda",
+      "accent": "#d7c4a3"
+    },
+    {
+      "id": "elefante",
+      "name": "Elefante",
+      "photo": "assets/photos/elefante.jpg",
+      "sound": "assets/sounds/elefante.mp3",
+      "category": "selvagem",
+      "accent": "#b7b1c9"
+    },
+    {
+      "id": "macaco",
+      "name": "Macaco",
+      "photo": "assets/photos/macaco.jpg",
+      "sound": "assets/sounds/macaco.mp3",
+      "category": "selvagem",
+      "accent": "#c9844a"
+    },
+    {
+      "id": "tigre",
+      "name": "Tigre",
+      "photo": "assets/photos/tigre.jpg",
+      "sound": "assets/sounds/tigre.mp3",
+      "category": "selvagem",
+      "accent": "#f0a03a"
+    },
+    {
+      "id": "urso",
+      "name": "Urso",
+      "photo": "assets/photos/urso.jpg",
+      "sound": "assets/sounds/urso.mp3",
+      "category": "selvagem",
+      "accent": "#a67c52"
+    },
+    {
+      "id": "lobo",
+      "name": "Lobo",
+      "photo": "assets/photos/lobo.jpg",
+      "sound": "assets/sounds/lobo.mp3",
+      "category": "selvagem",
+      "accent": "#9aa3ad"
+    },
+    {
+      "id": "coruja",
+      "name": "Coruja",
+      "photo": "assets/photos/coruja.jpg",
+      "sound": "assets/sounds/coruja.mp3",
+      "category": "aves",
+      "accent": "#c4a574"
+    },
+    {
+      "id": "papagaio",
+      "name": "Papagaio",
+      "photo": "assets/photos/papagaio.jpg",
+      "sound": "assets/sounds/papagaio.mp3",
+      "category": "aves",
+      "accent": "#5ecf7a"
+    },
+    {
+      "id": "pinguim",
+      "name": "Pinguim",
+      "photo": "assets/photos/pinguim.jpg",
+      "sound": "assets/sounds/pinguim.mp3",
+      "category": "mar",
+      "accent": "#8fb4d9"
+    },
+    {
+      "id": "golfinho",
+      "name": "Golfinho",
+      "photo": "assets/photos/golfinho.jpg",
+      "sound": "assets/sounds/golfinho.mp3",
+      "category": "mar",
+      "accent": "#6eb6e0"
+    },
+    {
+      "id": "baleia",
+      "name": "Baleia",
+      "photo": "assets/photos/baleia.jpg",
+      "sound": "assets/sounds/baleia.mp3",
+      "category": "mar",
+      "accent": "#5b8fb8"
+    },
+    {
+      "id": "foca",
+      "name": "Foca",
+      "photo": "assets/photos/foca.jpg",
+      "sound": "assets/sounds/foca.mp3",
+      "category": "mar",
+      "accent": "#8aa0b2"
+    },
+    {
+      "id": "burro",
+      "name": "Burro",
+      "photo": "assets/photos/burro.jpg",
+      "sound": "assets/sounds/burro.mp3",
+      "category": "fazenda",
+      "accent": "#b9a48a"
+    },
+    {
+      "id": "peru",
+      "name": "Peru",
+      "photo": "assets/photos/peru.jpg",
+      "sound": "assets/sounds/peru.mp3",
+      "category": "fazenda",
+      "accent": "#d9784a"
+    },
+    {
+      "id": "ganso",
+      "name": "Ganso",
+      "photo": "assets/photos/ganso.jpg",
+      "sound": "assets/sounds/ganso.mp3",
+      "category": "fazenda",
+      "accent": "#d8c27a"
+    },
+    {
+      "id": "pombo",
+      "name": "Pombo",
+      "photo": "assets/photos/pombo.jpg",
+      "sound": "assets/sounds/pombo.mp3",
+      "category": "aves",
+      "accent": "#b7c0c9"
+    },
+    {
+      "id": "aguia",
+      "name": "Águia",
+      "photo": "assets/photos/aguia.jpg",
+      "sound": "assets/sounds/aguia.mp3",
+      "category": "aves",
+      "accent": "#c9a15b"
+    },
+    {
+      "id": "grilo",
+      "name": "Grilo",
+      "photo": "assets/photos/grilo.jpg",
+      "sound": "assets/sounds/grilo.mp3",
+      "category": "natureza",
+      "accent": "#8fbf5a"
+    },
+    {
+      "id": "abelha",
+      "name": "Abelha",
+      "photo": "assets/photos/abelha.jpg",
+      "sound": "assets/sounds/abelha.mp3",
+      "category": "natureza",
+      "accent": "#f0c43a"
+    },
+    {
+      "id": "cascavel",
+      "name": "Cascavel",
+      "photo": "assets/photos/cascavel.jpg",
+      "sound": "assets/sounds/cascavel.mp3",
+      "category": "natureza",
+      "accent": "#c2a15a"
+    },
+    {
+      "id": "jacare",
+      "name": "Jacaré",
+      "photo": "assets/photos/jacare.jpg",
+      "sound": "assets/sounds/jacare.mp3",
+      "category": "natureza",
+      "accent": "#6f9a4e"
+    },
+    {
+      "id": "hipopotamo",
+      "name": "Hipopótamo",
+      "photo": "assets/photos/hipopotamo.jpg",
+      "sound": "assets/sounds/hipopotamo.mp3",
+      "category": "selvagem",
+      "accent": "#8f8a86"
+    },
+    {
+      "id": "zebra",
+      "name": "Zebra",
+      "photo": "assets/photos/zebra.jpg",
+      "sound": "assets/sounds/zebra.mp3",
+      "category": "selvagem",
+      "accent": "#d9d3c7"
+    },
+    {
+      "id": "camelo",
+      "name": "Camelo",
+      "photo": "assets/photos/camelo.jpg",
+      "sound": "assets/sounds/camelo.mp3",
+      "category": "selvagem",
+      "accent": "#d2b07a"
+    },
+    {
+      "id": "coala",
+      "name": "Coala",
+      "photo": "assets/photos/coala.jpg",
+      "sound": "assets/sounds/coala.mp3",
+      "category": "selvagem",
+      "accent": "#b7b0a4"
+    },
+    {
+      "id": "panda",
+      "name": "Panda",
+      "photo": "assets/photos/panda.jpg",
+      "sound": "assets/sounds/panda.mp3",
+      "category": "selvagem",
+      "accent": "#d8d4cc"
+    },
+    {
+      "id": "raposa",
+      "name": "Raposa",
+      "photo": "assets/photos/raposa.jpg",
+      "sound": "assets/sounds/raposa.mp3",
+      "category": "selvagem",
+      "accent": "#e08a3c"
+    },
+    {
+      "id": "esquilo",
+      "name": "Esquilo",
+      "photo": "assets/photos/esquilo.jpg",
+      "sound": "assets/sounds/esquilo.mp3",
+      "category": "natureza",
+      "accent": "#c9844a"
+    },
+    {
+      "id": "rato",
+      "name": "Rato",
+      "photo": "assets/photos/rato.jpg",
+      "sound": "assets/sounds/rato.mp3",
+      "category": "natureza",
+      "accent": "#b9a89a"
+    },
+    {
+      "id": "coelho",
+      "name": "Coelho",
+      "photo": "assets/photos/coelho.jpg",
+      "sound": "assets/sounds/coelho.mp3",
+      "category": "fazenda",
+      "accent": "#e8d3b0"
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "photo": "assets/photos/flamingo.jpg",
+      "sound": "assets/sounds/flamingo.mp3",
+      "category": "aves",
+      "accent": "#f4a0b5"
+    },
+    {
+      "id": "pavao",
+      "name": "Pavão",
+      "photo": "assets/photos/pavao.jpg",
+      "sound": "assets/sounds/pavao.mp3",
+      "category": "aves",
+      "accent": "#3aa0c8"
+    },
+    {
+      "id": "tucano",
+      "name": "Tucano",
+      "photo": "assets/photos/tucano.jpg",
+      "sound": "assets/sounds/tucano.mp3",
+      "category": "aves",
+      "accent": "#f0b429"
+    },
+    {
+      "id": "chimpanze",
+      "name": "Chimpanzé",
+      "photo": "assets/photos/chimpanze.jpg",
+      "sound": "assets/sounds/chimpanze.mp3",
+      "category": "selvagem",
+      "accent": "#8d6a4a"
+    },
+    {
+      "id": "hiena",
+      "name": "Hiena",
+      "photo": "assets/photos/hiena.jpg",
+      "sound": "assets/sounds/hiena.mp3",
+      "category": "selvagem",
+      "accent": "#c2a06a"
+    },
+    {
+      "id": "cisne",
+      "name": "Cisne",
+      "photo": "assets/photos/cisne.jpg",
+      "sound": "assets/sounds/cisne.mp3",
+      "category": "aves",
+      "accent": "#e8eef4"
+    },
+    {
+      "id": "cuco",
+      "name": "Cuco",
+      "photo": "assets/photos/cuco.jpg",
+      "sound": "assets/sounds/cuco.mp3",
+      "category": "aves",
+      "accent": "#c4b48a"
+    },
+    {
+      "id": "coiote",
+      "name": "Coiote",
+      "photo": "assets/photos/coiote.jpg",
+      "sound": "assets/sounds/coiote.mp3",
+      "category": "selvagem",
+      "accent": "#c4a882"
+    },
+    {
+      "id": "onca",
+      "name": "Onça",
+      "photo": "assets/photos/onca.jpg",
+      "sound": "assets/sounds/onca.mp3",
+      "category": "selvagem",
+      "accent": "#e0a040"
+    }
+  ]
+}
