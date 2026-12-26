@@ -1,0 +1,26 @@
+{
+  "sessionAnimalCount": 6,
+  "phases": [
+    {
+      "id": "conhecer",
+      "type": "discovery",
+      "title": "Conheça os Bichinhos",
+      "animalCount": 6,
+      "highlightAfter": 3
+    },
+    {
+      "id": "memoria",
+      "type": "memory",
+      "title": "Jogo da Memória",
+      "rounds": [
+        { "pairs": 3, "cols": 2 },
+        { "pairs": 4, "cols": 2 }
+      ]
+    },
+    {
+      "id": "vitoria",
+      "type": "celebration",
+      "title": "Vitória!"
+    }
+  ]
+}
