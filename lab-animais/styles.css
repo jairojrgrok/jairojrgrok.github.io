@@ -131,8 +131,9 @@ h2 {
 }
 
 .card.playing {
-  outline: 4px solid #fff;
-  transform: scale(1.02);
+  outline: 5px solid #ff8a3d;
+  box-shadow: 0 0 0 4px #fff, var(--shadow);
+  transform: scale(1.03);
 }
 
 .card.squish {
