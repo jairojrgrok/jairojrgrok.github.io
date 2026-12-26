@@ -29,6 +29,7 @@
     sessionIds = animals.map(function (a) { return a.id; });
     ctx.sessionIds = sessionIds.slice();
     ctx.app.setPhaseLabel(phase.title || "Fase 1");
+    if (B.audio.preloadAnimals) B.audio.preloadAnimals(animals);
 
     stage.innerHTML =
       '<section class="screen phase1" data-screen="phase1" data-testid="phase1">' +
@@ -53,7 +54,7 @@
       btn.innerHTML =
         '<span class="star-badge" hidden>⭐</span>' +
         B.cards.photoMarkup(animal);
-      btn.addEventListener("pointerdown", function (event) {
+      btn.addEventListener("click", function (event) {
         onTap(event, btn, animal, phase, ctx);
       });
       grid.appendChild(btn);

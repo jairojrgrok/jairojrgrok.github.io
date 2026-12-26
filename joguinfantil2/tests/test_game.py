@@ -2,10 +2,12 @@
 """Offline Playwright checks for Bichinhos da Memória 2."""
 from __future__ import annotations
 
+import http.server
 import json
 import os
+import socketserver
 import sys
-import time
+import threading
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -14,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 GAME = ROOT / "joguinfantil2"
 ARTIFACTS = Path("/opt/cursor/artifacts")
 ARTIFACTS.mkdir(parents=True, exist_ok=True)
-BASE = os.environ.get("JOGU2_BASE", "http://127.0.0.1:8765")
+BASE = os.environ.get("JOGU2_BASE", "")
 
 
 def load_animals():
@@ -130,17 +132,32 @@ def run_viewport(browser, width, height, label, shots=False):
 
     # asset HTTP 200
     for animal in animals:
-        for key in ("photo", "sound"):
+        for key in ("photo", "sound", "audio"):
             url = f"{BASE}/joguinfantil2/{animal[key]}"
             res = page.request.get(url)
             if res.status != 200:
                 raise AssertionError(f"{url} status {res.status}")
+            if key != "photo" and len(res.body()) < 8000:
+                raise AssertionError(f"{url} too small")
 
     start_game(page)
     ids1 = session_ids(page)
     if len(ids1) != 6:
         raise AssertionError(f"session 1 drew {ids1}")
     assert_no_overflow(page, f"{label} phase1")
+    page.wait_for_function("() => window.Bichinhos.audio.blobCount() >= 50", timeout=20000)
+    page.wait_for_function("() => window.Bichinhos.audio.getContextState() === 'running'", timeout=8000)
+    page.wait_for_function("() => window.Bichinhos.audio.decodedCount() >= 50", timeout=20000)
+
+    first_latency = page.locator(".animal-card").first
+    page.evaluate("() => { window.__tapAt = performance.now(); }")
+    first_latency.click()
+    page.wait_for_function("() => window.Bichinhos.audio.getLastPlayAt() >= window.__tapAt")
+    latency = page.evaluate("() => window.Bichinhos.audio.getLastPlayAt() - window.__tapAt")
+    if latency >= 100:
+        raise AssertionError(f"{label} tap-to-play latency {latency:.1f}ms")
+    page.wait_for_function("() => !window.Bichinhos.audio.isSequenceBusy()", timeout=12000)
+    page.wait_for_timeout(700)
 
     # anti-spam: 6 rapid taps on the same card
     first = page.locator(".animal-card").first
@@ -253,7 +270,7 @@ def run_viewport(browser, width, height, label, shots=False):
     if probe.not_found:
         raise AssertionError(f"404s: {probe.not_found}")
     context.close()
-    return {"session1": ids1, "session2": ids2}
+    return {"session1": ids1, "session2": ids2, "latency": latency}
 
 
 def chaos(browser):
@@ -349,18 +366,96 @@ def chaos(browser):
     context.close()
 
 
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(ROOT), **kwargs)
+
+    def log_message(self, format, *args):
+        return
+
+
+def start_server():
+    httpd = socketserver.TCPServer(("127.0.0.1", 0), Handler)
+    thread = threading.Thread(target=httpd.serve_forever, daemon=True)
+    thread.start()
+    return httpd, f"http://127.0.0.1:{httpd.server_address[1]}"
+
+
+def decode_combined(page, animals):
+    ids = [animal["id"] for animal in animals]
+    decoded = page.evaluate(
+        """async (ids) => {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          const ctx = new AC();
+          const out = [];
+          for (const id of ids) {
+            const res = await fetch('assets/audio/' + id + '.mp3');
+            if (!res.ok) throw new Error('HTTP ' + res.status + ' ' + id);
+            const bytes = await res.arrayBuffer();
+            const buffer = await ctx.decodeAudioData(bytes.slice(0));
+            out.push({ id, duration: buffer.duration, length: buffer.length });
+          }
+          await ctx.close();
+          return out;
+        }""",
+        ids,
+    )
+    if len(decoded) != len(animals):
+        raise AssertionError(f"decoded {len(decoded)} of {len(animals)} combined clips")
+    for item in decoded:
+        if item["duration"] < 1.0 or item["length"] < 1000:
+            raise AssertionError(f"bad decode {item}")
+
+
 def main():
+    global BASE
     animals = load_animals()
     if len(animals) != 50:
         raise SystemExit(f"expected 50 animals, got {len(animals)}")
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        run_viewport(browser, 390, 844, "iphone-390", shots=True)
-        run_viewport(browser, 375, 667, "iphone-375", shots=True)
-        run_viewport(browser, 1280, 800, "desktop-1280", shots=False)
-        chaos(browser)
-        browser.close()
-    print("OK all viewport, anti-spam, randomization, and chaos checks passed")
+    missing_audio = [animal["id"] for animal in animals if animal.get("audio") != f"assets/audio/{animal['id']}.mp3"]
+    if missing_audio:
+        raise SystemExit(f"catalog missing combined audio paths: {missing_audio}")
+
+    httpd = None
+    if not BASE:
+        httpd, BASE = start_server()
+
+    latencies = []
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            context = browser.new_context(viewport={"width": 390, "height": 844})
+            page = context.new_page()
+            page.goto(f"{BASE}/joguinfantil2/", wait_until="networkidle")
+            decode_combined(page, animals)
+            context.close()
+
+            result_390 = run_viewport(browser, 390, 844, "iphone-390", shots=True)
+            result_375 = run_viewport(browser, 375, 667, "iphone-375", shots=True)
+            result_desktop = run_viewport(browser, 1280, 800, "desktop-1280", shots=False)
+            latencies.extend([
+                ("chromium-390", result_390["latency"]),
+                ("chromium-375", result_375["latency"]),
+                ("chromium-1280", result_desktop["latency"]),
+            ])
+            chaos(browser)
+            browser.close()
+
+            try:
+                webkit = p.webkit.launch(headless=True)
+            except Exception as exc:  # noqa: BLE001
+                print(f"WebKit unavailable: {exc}")
+                webkit = None
+            if webkit:
+                webkit_result = run_viewport(webkit, 390, 844, "webkit-390", shots=False)
+                latencies.append(("webkit-390", webkit_result["latency"]))
+                webkit.close()
+    finally:
+        if httpd:
+            httpd.shutdown()
+
+    summary = ", ".join(f"{name} {value:.1f}ms" for name, value in latencies)
+    print(f"OK all viewport, anti-spam, randomization, instant playback, and chaos checks passed ({summary})")
     return 0
 
 
