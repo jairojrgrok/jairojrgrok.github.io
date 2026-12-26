@@ -62,7 +62,7 @@
   function handleCardTap(card, animal, options) {
     options = options || {};
     if (!card || !animal) return { accepted: false, reason: "missing" };
-    if (options.event && options.event.isPrimary === false) {
+    if (options.event && options.event.type !== "click" && options.event.isPrimary === false) {
       return { accepted: false, reason: "non-primary" };
     }
     if (boardLocked && !options.allowWhenBoardLocked) {
@@ -104,12 +104,8 @@
         card.classList.remove("is-ready-wait");
         return;
       }
-      var player = B.audio.getPlayer();
-      if (player && player.duration && isFinite(player.duration) && !player.paused && player.currentTime > 0) {
-        setPlayingVisual(card, true, player.currentTime / player.duration);
-        return;
-      }
-      setPlayingVisual(card, true, 0.18);
+      var progress = B.audio.getPlaybackProgress ? B.audio.getPlaybackProgress() : 0.18;
+      setPlayingVisual(card, true, progress);
     }, 80);
 
     B.audio.playCardSequence(animal, {

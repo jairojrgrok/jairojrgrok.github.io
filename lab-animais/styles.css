@@ -157,6 +157,7 @@ h2 {
   padding: 24px;
   background: rgba(40, 70, 90, 0.42);
   z-index: 20;
+  touch-action: manipulation;
 }
 
 .unlock[hidden] { display: none; }
@@ -173,6 +174,8 @@ h2 {
   font: inherit;
   font-size: 22px;
   font-weight: 800;
+  touch-action: manipulation;
+  cursor: pointer;
 }
 
 .unlock p {

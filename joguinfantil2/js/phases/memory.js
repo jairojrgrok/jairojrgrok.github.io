@@ -68,6 +68,7 @@
     needed = round.pairs || 3;
     var animals = pickRoundAnimals(ctx, round, index + 1);
     currentRoundAnimals = animals.map(function (a) { return a.id; });
+    if (B.audio.preloadAnimals) B.audio.preloadAnimals(animals);
     var deck = B.session.shuffle(animals.concat(animals));
     var cols = round.cols || 2;
     ctx.app.setPhaseLabel(ctx.phase.title || "Fase 2");
@@ -105,7 +106,7 @@
             B.cards.photoMarkup(animal) +
           "</span>" +
         "</span>";
-      card.addEventListener("pointerdown", function (event) {
+      card.addEventListener("click", function (event) {
         onFlip(event, card);
       });
       grid.appendChild(card);
@@ -123,7 +124,7 @@
 
   function onFlip(event, card) {
     if (event) event.preventDefault();
-    if (event && event.isPrimary === false) return;
+    if (event && event.type !== "click" && event.isPrimary === false) return;
     if (lock || B.cards.isBoardLocked()) {
       B.cards.squish(card);
       return;

@@ -148,9 +148,9 @@
     B.particles.init($("fx"));
     B.audio.setMuted(false);
 
-    document.addEventListener("pointerdown", function once() {
+    document.addEventListener("click", function once() {
       B.audio.unlock();
-    }, { once: true, passive: true });
+    }, { once: true });
     document.addEventListener("gesturestart", function (e) { e.preventDefault(); });
     document.addEventListener("touchmove", preventZoom, { passive: false });
 
@@ -172,6 +172,7 @@
       updateStarHud();
       showHome();
       document.body.setAttribute("data-ready", "true");
+      if (B.audio.preloadAnimals) B.audio.preloadAnimals(B.catalog.all());
     }).catch(function (err) {
       stage.innerHTML = '<p class="load-error">Não deu para abrir o jogo agora.</p>';
       console.error(err);
