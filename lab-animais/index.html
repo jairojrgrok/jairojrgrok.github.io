@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#8fd3ff">
+  <title>Lab de Áudio — 10 Bichinhos</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffe08a'/%3E%3Ccircle cx='22' cy='28' r='5' fill='%232b2118'/%3E%3Ccircle cx='42' cy='28' r='5' fill='%232b2118'/%3E%3Cpath d='M22 40 Q32 50 42 40' fill='none' stroke='%235a3a2a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div>
+        <p class="kicker">Laboratório de áudio</p>
+        <h1>10 bichinhos</h1>
+      </div>
+      <div class="ready" id="ready" data-testid="audio-ready" data-state="loading">Preparando sons…</div>
+    </header>
+
+    <p class="hint">Toque na foto. A voz fala o nome e, em seguida, o bichinho faz o som.</p>
+
+    <section class="group" aria-labelledby="common-title">
+      <h2 id="common-title">Mais conhecidos</h2>
+      <div class="grid" id="grid-common" data-testid="grid-common"></div>
+    </section>
+
+    <section class="group" aria-labelledby="rare-title">
+      <h2 id="rare-title">Menos comuns</h2>
+      <div class="grid" id="grid-rare" data-testid="grid-rare"></div>
+    </section>
+  </div>
+
+  <div class="unlock" id="unlock" data-testid="unlock">
+    <button type="button" class="unlock-btn" id="unlock-btn" data-testid="unlock-btn">
+      Toque para ativar o som
+    </button>
+    <p>No iPhone, o Safari só libera o áudio depois do primeiro toque.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
