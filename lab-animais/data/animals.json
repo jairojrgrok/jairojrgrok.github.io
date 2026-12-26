@@ -1,0 +1,14 @@
+{
+  "animals": [
+    { "id": "cachorro", "name": "Cachorro", "group": "common", "photo": "assets/photos/cachorro.jpg", "audio": "assets/audio/cachorro.mp3", "accent": "#f4b183" },
+    { "id": "gato", "name": "Gato", "group": "common", "photo": "assets/photos/gato.jpg", "audio": "assets/audio/gato.mp3", "accent": "#f6c177" },
+    { "id": "vaca", "name": "Vaca", "group": "common", "photo": "assets/photos/vaca.jpg", "audio": "assets/audio/vaca.mp3", "accent": "#d9c7a3" },
+    { "id": "leao", "name": "Leão", "group": "common", "photo": "assets/photos/leao.jpg", "audio": "assets/audio/leao.mp3", "accent": "#f0b429" },
+    { "id": "galo", "name": "Galo", "group": "common", "photo": "assets/photos/galo.jpg", "audio": "assets/audio/galo.mp3", "accent": "#ef8a4c" },
+    { "id": "elefante", "name": "Elefante", "group": "rare", "photo": "assets/photos/elefante.jpg", "audio": "assets/audio/elefante.mp3", "accent": "#b7c4ce" },
+    { "id": "lobo", "name": "Lobo", "group": "rare", "photo": "assets/photos/lobo.jpg", "audio": "assets/audio/lobo.mp3", "accent": "#9aa7b5" },
+    { "id": "coruja", "name": "Coruja", "group": "rare", "photo": "assets/photos/coruja.jpg", "audio": "assets/audio/coruja.mp3", "accent": "#c4a484" },
+    { "id": "golfinho", "name": "Golfinho", "group": "rare", "photo": "assets/photos/golfinho.jpg", "audio": "assets/audio/golfinho.mp3", "accent": "#7ec8e3" },
+    { "id": "sapo", "name": "Sapo", "group": "rare", "photo": "assets/photos/sapo.jpg", "audio": "assets/audio/sapo.mp3", "accent": "#7dce6a" }
+  ]
+}
