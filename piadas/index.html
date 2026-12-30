@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#f4c7a1">
+  <title>Hora da Piada</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f6c453'/%3E%3Ccircle cx='22' cy='28' r='4' fill='%232b2118'/%3E%3Ccircle cx='42' cy='28' r='4' fill='%232b2118'/%3E%3Cpath d='M20 40 Q32 52 44 40' fill='none' stroke='%235a3a2a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <div id="app">
+    <header class="hero" id="hero">
+      <p class="kicker">Um presente em voz alta</p>
+      <h1>Hora da Piada</h1>
+      <p class="lead">Quinze piadas pra ouvir, rir e contar de novo. Toque num cartão e a história já começa.</p>
+    </header>
+
+    <main id="conteudo">
+      <section id="home" class="home" data-testid="home" aria-label="Lista de piadas">
+        <div id="grid" class="grid" data-testid="grid"></div>
+      </section>
+
+      <section id="player" class="player" data-testid="player" hidden aria-live="polite">
+        <div class="player-bar">
+          <button type="button" class="ghost" id="btn-back" data-testid="back">Voltar às piadas</button>
+          <p class="counter" id="counter" data-testid="counter">1 de 15</p>
+        </div>
+        <article class="stage">
+          <img id="joke-image" class="joke-image" alt="" width="800" height="800">
+          <div class="stage-copy">
+            <h2 id="joke-title" data-testid="joke-title"></h2>
+            <p class="hint" id="status" data-testid="status">Preparando a narração…</p>
+            <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+            <div id="transcript" class="transcript" data-testid="transcript"></div>
+            <p class="punch-wait" id="punch-wait" data-testid="punch-wait">O final fica guardado até a hora certa.</p>
+          </div>
+        </article>
+        <div class="controls" role="group" aria-label="Controles da narração">
+          <button type="button" id="btn-prev" data-testid="prev">Anterior</button>
+          <button type="button" id="btn-pause" data-testid="pause">Pausar</button>
+          <button type="button" id="btn-replay" data-testid="replay">Ouvir de novo</button>
+          <button type="button" id="btn-next" data-testid="next">Próxima</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <audio id="narration" playsinline webkit-playsinline preload="auto"></audio>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
