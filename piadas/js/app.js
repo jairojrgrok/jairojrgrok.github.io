@@ -1,14 +1,22 @@
 (function () {
   "use strict";
 
+  var AUTO_KEY = "piadas-auto-advance";
+  var catalog = { jokes: [], palette: [], speakers: {}, narrator: "Narradora", autoAdvanceMs: 1800 };
   var jokes = [];
   var currentIndex = -1;
   var revealedPunch = false;
+  var autoAdvance = true;
+  var advanceTimer = null;
+  var userHoldScroll = false;
+  var programmaticScroll = false;
+  var lastActive = -1;
 
   var homeEl = document.getElementById("home");
   var playerEl = document.getElementById("player");
   var gridEl = document.getElementById("grid");
   var heroEl = document.getElementById("hero");
+  var leadEl = document.getElementById("lead");
   var titleEl = document.getElementById("joke-title");
   var imageEl = document.getElementById("joke-image");
   var transcriptEl = document.getElementById("transcript");
@@ -17,6 +25,7 @@
   var counterEl = document.getElementById("counter");
   var progressEl = document.getElementById("progress-bar");
   var pauseBtn = document.getElementById("btn-pause");
+  var autoBtn = document.getElementById("btn-auto");
 
   function jokeById(id) {
     for (var i = 0; i < jokes.length; i++) {
@@ -26,13 +35,71 @@
   }
 
   function parseHash() {
-    var hash = String(location.hash || "").replace(/^#\/?/, "");
-    return hash || "";
+    return String(location.hash || "").replace(/^#\/?/, "") || "";
   }
 
-  function setHash(id) {
+  function setHash(id, replace) {
     var next = id ? "#/" + id : "#/";
-    if (location.hash !== next) history.pushState({ id: id || "" }, "", next);
+    if (location.hash === next) return;
+    if (replace) history.replaceState({ id: id || "" }, "", next);
+    else history.pushState({ id: id || "" }, "", next);
+  }
+
+  function hashName(name) {
+    var hash = 0;
+    for (var i = 0; i < name.length; i++) {
+      hash = ((hash << 5) - hash) + name.charCodeAt(i);
+      hash |= 0;
+    }
+    return Math.abs(hash);
+  }
+
+  function paintFor(joke, speaker) {
+    var narrator = catalog.narrator || "Narradora";
+    if (speaker === narrator && catalog.speakers && catalog.speakers[narrator]) {
+      return catalog.speakers[narrator];
+    }
+    if (joke.speakers && joke.speakers[speaker]) return joke.speakers[speaker];
+    if (catalog.speakers && catalog.speakers[speaker]) return catalog.speakers[speaker];
+    var palette = catalog.palette || [];
+    if (!palette.length) {
+      return {
+        background: "#f4efe6",
+        color: "#2c2118",
+        activeBackground: "#ead9b8",
+        activeColor: "#2c2118"
+      };
+    }
+    return palette[hashName(speaker) % palette.length];
+  }
+
+  function applyPaint(el, paint, active) {
+    el.style.background = active ? paint.activeBackground : paint.background;
+    el.style.color = active ? paint.activeColor : paint.color;
+    el.style.borderColor = active ? paint.activeColor : "transparent";
+  }
+
+  function readAutoAdvance() {
+    try {
+      var stored = localStorage.getItem(AUTO_KEY);
+      if (stored === "0") return false;
+      if (stored === "1") return true;
+    } catch (e) {}
+    return true;
+  }
+
+  function writeAutoAdvance(on) {
+    autoAdvance = !!on;
+    try { localStorage.setItem(AUTO_KEY, autoAdvance ? "1" : "0"); } catch (e) {}
+    autoBtn.setAttribute("aria-pressed", autoAdvance ? "true" : "false");
+    autoBtn.textContent = autoAdvance ? "Avanço automático: ligado" : "Avanço automático: desligado";
+  }
+
+  function cancelAdvance() {
+    if (advanceTimer) {
+      clearTimeout(advanceTimer);
+      advanceTimer = null;
+    }
   }
 
   function renderGrid() {
@@ -44,7 +111,8 @@
       btn.dataset.testid = "card-" + joke.id;
       btn.dataset.id = joke.id;
       btn.setAttribute("aria-label", "Ouvir a piada " + joke.title);
-      btn.innerHTML = '<img src="' + joke.image + '" alt=""><strong></strong><span></span>';
+      btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span></span>';
+      btn.querySelector("img").src = joke.image;
       btn.querySelector("img").alt = joke.imageAlt || joke.title;
       btn.querySelector("strong").textContent = joke.title;
       btn.querySelector("span").textContent = joke.blurb;
@@ -56,40 +124,76 @@
   }
 
   function showHome(updateHash) {
+    cancelAdvance();
     Piadas.audio.stop();
     currentIndex = -1;
     revealedPunch = false;
+    lastActive = -1;
     homeEl.hidden = false;
     playerEl.hidden = true;
     heroEl.hidden = false;
     document.body.dataset.screen = "home";
-    if (updateHash) setHash("");
+    if (updateHash) setHash("", false);
     var first = gridEl.querySelector(".card");
     if (first) first.focus();
   }
 
-  function lineEl(line, index) {
+  function lineEl(joke, line, index) {
     var p = document.createElement("p");
     p.className = "line" + (line.punch ? " punch" : "");
     p.dataset.index = String(index);
     p.dataset.punch = line.punch ? "true" : "false";
+    p.dataset.speaker = line.speaker;
     p.innerHTML = '<span class="who"></span><span class="txt"></span>';
     p.querySelector(".who").textContent = line.speaker;
     p.querySelector(".txt").textContent = line.text;
+    if (line.punch) p.hidden = true;
+    applyPaint(p, paintFor(joke, line.speaker), false);
     return p;
+  }
+
+  function buildTranscript(joke) {
+    transcriptEl.innerHTML = "";
+    joke.lines.forEach(function (line, index) {
+      transcriptEl.appendChild(lineEl(joke, line, index));
+    });
+    transcriptEl.scrollTop = 0;
+    userHoldScroll = false;
+    lastActive = -1;
+  }
+
+  function followActive(activeEl) {
+    if (!activeEl || userHoldScroll) return;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var top = activeEl.offsetTop - (transcriptEl.clientHeight / 2) + (activeEl.offsetHeight / 2);
+    programmaticScroll = true;
+    if (transcriptEl.scrollTo) {
+      transcriptEl.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
+    } else {
+      transcriptEl.scrollTop = Math.max(0, top);
+    }
+    window.setTimeout(function () { programmaticScroll = false; }, reduce ? 0 : 280);
   }
 
   function renderTranscript(joke, time) {
     var punchAt = joke.punchAt || 0;
     revealedPunch = time + 0.02 >= punchAt;
-    transcriptEl.innerHTML = "";
+    var active = -1;
+    var nodes = transcriptEl.querySelectorAll(".line");
     joke.lines.forEach(function (line, index) {
-      if (line.punch && !revealedPunch) return;
-      var el = lineEl(line, index);
-      if (time >= line.start && time < line.end + 0.05) el.classList.add("now");
-      transcriptEl.appendChild(el);
+      var el = nodes[index];
+      if (!el) return;
+      if (line.punch) el.hidden = !revealedPunch;
+      var isNow = time >= line.start && time < line.end + 0.05;
+      el.classList.toggle("now", isNow);
+      applyPaint(el, paintFor(joke, line.speaker), isNow);
+      if (isNow) active = index;
     });
     punchWaitEl.hidden = revealedPunch;
+    if (active !== lastActive) {
+      lastActive = active;
+      if (active >= 0) followActive(nodes[active]);
+    }
   }
 
   function updatePauseLabel() {
@@ -98,8 +202,14 @@
     pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
   }
 
+  function preloadAround(index) {
+    var next = jokes[index + 1];
+    if (next) Piadas.audio.preloadOne(next);
+  }
+
   function openJoke(index, fromUser) {
     if (index < 0 || index >= jokes.length) return;
+    cancelAdvance();
     var joke = jokes[index];
     currentIndex = index;
     revealedPunch = false;
@@ -113,9 +223,11 @@
     counterEl.textContent = (index + 1) + " de " + jokes.length;
     statusEl.textContent = "Ouvindo a piada…";
     progressEl.style.width = "0%";
+    buildTranscript(joke);
     renderTranscript(joke, 0);
-    if (fromUser) setHash(joke.id);
+    if (fromUser) setHash(joke.id, false);
     Piadas.audio.playJoke(joke);
+    preloadAround(index);
     pauseBtn.textContent = "Pausar";
     pauseBtn.setAttribute("aria-pressed", "false");
     document.getElementById("btn-back").focus();
@@ -127,8 +239,30 @@
 
   function go(delta) {
     if (!jokes.length) return;
+    cancelAdvance();
     var next = currentIndex < 0 ? 0 : (currentIndex + delta + jokes.length) % jokes.length;
     openJoke(next, true);
+  }
+
+  function scheduleAdvance() {
+    cancelAdvance();
+    if (!autoAdvance) {
+      statusEl.textContent = "Fim da piada. Pode rir.";
+      return;
+    }
+    if (currentIndex >= jokes.length - 1) {
+      statusEl.textContent = "Fim das piadas. Pode rir.";
+      return;
+    }
+    statusEl.textContent = "Próxima piada em instantes…";
+    var wait = Number(catalog.autoAdvanceMs) || 1800;
+    var from = currentIndex;
+    advanceTimer = setTimeout(function () {
+      advanceTimer = null;
+      if (currentIndex !== from) return;
+      if (document.body.dataset.screen !== "player") return;
+      openJoke(from + 1, true);
+    }, wait);
   }
 
   Piadas.audio.on(function (event) {
@@ -142,9 +276,9 @@
     }
     if (event.type === "ended" && event.id === joke.id) {
       renderTranscript(joke, joke.duration || 999);
-      statusEl.textContent = "Fim da piada. Pode rir.";
       pauseBtn.textContent = "Continuar";
       progressEl.style.width = "100%";
+      scheduleAdvance();
     }
     if (event.type === "blocked") {
       statusEl.textContent = "Toque em Ouvir de novo para começar o som.";
@@ -154,11 +288,20 @@
     }
   });
 
+  transcriptEl.addEventListener("scroll", function () {
+    if (programmaticScroll) return;
+    userHoldScroll = true;
+  });
+  transcriptEl.addEventListener("pointerdown", function () {
+    userHoldScroll = true;
+  });
+
   document.getElementById("btn-back").addEventListener("click", function () {
     showHome(true);
   });
   pauseBtn.addEventListener("click", function () {
     if (!currentJoke()) return;
+    cancelAdvance();
     if (Piadas.audio.isPaused()) Piadas.audio.resume();
     else Piadas.audio.pause();
     statusEl.textContent = Piadas.audio.isPaused() ? "Narração pausada." : "Ouvindo a piada…";
@@ -167,14 +310,20 @@
   document.getElementById("btn-replay").addEventListener("click", function () {
     var joke = currentJoke();
     if (!joke) return;
+    cancelAdvance();
     revealedPunch = false;
     Piadas.audio.replay(joke);
     statusEl.textContent = "Ouvindo a piada…";
+    buildTranscript(joke);
     renderTranscript(joke, 0);
     updatePauseLabel();
   });
   document.getElementById("btn-prev").addEventListener("click", function () { go(-1); });
   document.getElementById("btn-next").addEventListener("click", function () { go(1); });
+  autoBtn.addEventListener("click", function () {
+    writeAutoAdvance(!autoAdvance);
+    if (!autoAdvance) cancelAdvance();
+  });
 
   document.addEventListener("keydown", function (event) {
     if (event.target && (event.target.tagName === "INPUT" || event.target.tagName === "TEXTAREA")) return;
@@ -206,15 +355,22 @@
     }
     var index = jokeById(id);
     if (index >= 0 && index !== currentIndex) openJoke(index, false);
+    else if (index < 0) showHome(false);
   });
 
   window.Piadas = window.Piadas || {};
   window.Piadas.app = {
     getJokes: function () { return jokes.slice(); },
+    getCatalog: function () { return catalog; },
     getCurrentIndex: function () { return currentIndex; },
     isPunchRevealed: function () { return revealedPunch; },
-    getScreen: function () { return document.body.dataset.screen || "home"; }
+    getScreen: function () { return document.body.dataset.screen || "home"; },
+    isAutoAdvance: function () { return autoAdvance; },
+    hasPendingAdvance: function () { return !!advanceTimer; },
+    paintFor: paintFor
   };
+
+  writeAutoAdvance(readAutoAdvance());
 
   fetch("data/jokes.json")
     .then(function (res) {
@@ -222,15 +378,19 @@
       return res.json();
     })
     .then(function (data) {
-      jokes = data.jokes || [];
-      if (jokes.length !== 15) throw new Error("expected 15 jokes");
+      catalog = data || {};
+      jokes = catalog.jokes || [];
+      if (catalog.lead) leadEl.textContent = catalog.lead;
+      if (catalog.title) document.title = catalog.title;
       renderGrid();
       document.body.dataset.ready = "true";
-      Piadas.audio.preload(jokes);
       var id = parseHash();
       var index = jokeById(id);
       if (index >= 0) openJoke(index, false);
-      else document.body.dataset.screen = "home";
+      else {
+        if (id) setHash("", true);
+        document.body.dataset.screen = "home";
+      }
     })
     .catch(function () {
       gridEl.textContent = "Não deu para abrir as piadas agora.";
