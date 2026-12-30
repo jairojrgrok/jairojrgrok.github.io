@@ -1,0 +1,61 @@
+{
+  "id": "economia",
+  "title": "A viagem do caderninho",
+  "blurb": "Ele cortou o cafezinho, o cinema e o ônibus para juntar a passagem.",
+  "imageAlt": "Dois meninos numa mesa com um cofrinho rosa e moedas, enquanto um avião passa pela janela",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem decidiu juntar dinheiro para uma viagem de avião. Cortou o cafezinho, o cinema e até o ônibus: passou a ir a pé para todo lado.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Parou de comprar roupa, deixou de sair com os amigos e anotava cada real num caderninho.",
+      "speak": "Parou de comprar roupa, deixou de sair com os amigos e anotava cada real, num caderninho.",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Amigo",
+      "voice": "filho",
+      "text": "E aí, como estão as economias?",
+      "rate": "-2%",
+      "pitch": "+8Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Poupador",
+      "voice": "pedro",
+      "text": "Maravilhosas. Já consegui juntar o bastante para a passagem.",
+      "rate": "-8%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Amigo",
+      "voice": "filho",
+      "text": "Que beleza! E para onde você vai? Praia, serra, outro país?",
+      "rate": "+1%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.34
+    },
+    {
+      "speaker": "Poupador",
+      "voice": "pedro",
+      "text": "Estou economizando justamente para descobrir.",
+      "speak": "Estou economizando justamente para descobrir.",
+      "rate": "-10%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.7,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "papagaio-padre",
+  "title": "O papagaio do padre",
+  "blurb": "Veio de um bar, aprendeu palavras mansas e, na tempestade, lembrou o velho costume.",
+  "imageAlt": "Um padre sorridente de batina clara conversa com um papagaio verde no poleiro, numa igreja com vela acesa e chuva na janela",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um padre ganhou um papagaio que havia sido criado num bar. O animal só repetia o linguajar pesado de lá.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O padre passou semanas ensinando palavras bonitas. Todo dia, a mesma lição.",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Padre",
+      "voice": "padre",
+      "text": "Papagaio, diga paz.",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Paz!",
+      "rate": "+2%",
+      "pitch": "+20Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Padre",
+      "voice": "padre",
+      "text": "Agora diga a palavra amor.",
+      "rate": "-10%",
+      "pitch": "-5Hz",
+      "pauseAfter": 0.2,
+      "speak": "Agora diga a palavra amor."
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Amor!",
+      "rate": "+2%",
+      "pitch": "+20Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Até que um dia o padre perdeu a paciência.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Padre",
+      "voice": "padre",
+      "text": "Se você voltar àquele linguajar mais uma vez, vai passar um tempo no congelador.",
+      "rate": "-6%",
+      "pitch": "-4Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O papagaio ficou quietinho. Na mesma hora, começou uma tempestade tão forte que faltou energia na igreja.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3,
+      "sfx": [
+        {
+          "id": "storm",
+          "when": "before",
+          "gain": 0.15
+        }
+      ]
+    },
+    {
+      "speaker": "Padre",
+      "voice": "padre",
+      "text": "Meu Deus, tenha piedade de nós!",
+      "rate": "-12%",
+      "pitch": "-3Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.42,
+      "speak": "Meu Deus, tenha piedade de nós!"
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "No bar eu falava do meu jeito. Olha só a situação agora.",
+      "rate": "-10%",
+      "pitch": "+16Hz",
+      "pauseBefore": 0.7,
+      "pauseAfter": 0.38,
+      "punch": true,
+      "speak": "No bar, eu falava do meu jeito. Olha só a situação agora."
+    }
+  ]
+}

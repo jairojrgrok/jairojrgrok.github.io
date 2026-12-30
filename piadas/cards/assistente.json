@@ -1,0 +1,104 @@
+{
+  "id": "assistente",
+  "title": "A assistente que soube calar",
+  "blurb": "Ela acerta o tempo e a conta. No cartão, prefere o silêncio.",
+  "imageAlt": "Um casal sorri para um alto-falante inteligente aceso na mesa da sala, com sofá rosa, plantas e um abajur",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem comprou uma assistente virtual e quis mostrar em casa como ela era esperta.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "sfx": [{ "id": "chime", "when": "before", "gain": 0.12 }]
+    },
+    {
+      "speaker": "Marido",
+      "voice": "antonio",
+      "text": "Assistente, qual é a previsão do tempo, por favor?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Assistente",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Amanhã teremos chuva.",
+      "rate": "+2%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Marido",
+      "voice": "antonio",
+      "text": "Quanto é vinte e cinco vezes quatro?",
+      "speak": "Quanto é vinte e cinco vezes quatro?",
+      "rate": "-8%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Assistente",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "O resultado é cem.",
+      "speak": "O resultado é cem.",
+      "rate": "-4%",
+      "pitch": "+4Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Ele chamou a esposa, todo satisfeito.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Marido",
+      "voice": "antonio",
+      "text": "Olha isso. Ela sabe tudo.",
+      "rate": "+1%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Esposa",
+      "voice": "doutora",
+      "text": "Então pergunta quanto você gastou no cartão de crédito este mês.",
+      "rate": "-1%",
+      "pitch": "+8Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.34
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O homem ficou quieto.",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Assistente",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Desculpe. Não tenho autorização para divulgar informações confidenciais.",
+      "speak": "Desculpe. Não tenho autorização para divulgar informações confidenciais.",
+      "rate": "-8%",
+      "pitch": "+2Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.38
+    },
+    {
+      "speaker": "Marido",
+      "voice": "antonio",
+      "text": "Até a máquina sabe quando é melhor ficar calada.",
+      "rate": "-4%",
+      "pitch": "+0Hz",
+      "pauseBefore": 0.68,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

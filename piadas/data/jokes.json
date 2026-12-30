@@ -57,102 +57,2506 @@
   ],
   "jokes": [
     {
-      "id": "teste",
-      "title": "Cartão de teste",
-      "blurb": "Duas vozes, um efeito e o final guardado.",
-      "image": "assets/images/teste.webp",
-      "imageAlt": "Uma mulher com um livro e um homem contando uma história numa sala iluminada",
-      "audio": "assets/audio/teste.mp3",
+      "id": "pato",
+      "title": "Não pise nos patos",
+      "blurb": "No céu, a regra era simples. O castigo, nem tanto.",
+      "image": "assets/images/pato.webp",
+      "imageAlt": "Três mulheres sorridentes diante do portão dourado do céu, com São Pedro, patinhos amarelos e nuvens",
+      "audio": "assets/audio/pato.mp3",
       "lines": [
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "Esta é uma piada de teste, bem curtinha, só para conferir o palco.",
+          "text": "Três amigas chegaram juntas à porta do céu.",
           "start": 0.73,
-          "end": 4.575,
+          "end": 3.435,
           "punch": false,
-          "rate": "-4%",
+          "rate": "-6%",
           "pitch": "+1Hz",
           "pauseAfter": 0.28,
           "sfx": [
             {
               "id": "chime",
               "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pedro",
+          "text": "Sejam bem-vindas. Aqui só existe uma regra: não pise nos patos.",
+          "start": 3.835,
+          "end": 9.464,
+          "punch": false,
+          "speak": "Sejam bem-vindas. Aqui só existe uma regra: não pise nos patos.",
+          "rate": "-10%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O jardim estava cheio de patinhos. A primeira, ainda distraída, pisou num deles.",
+          "start": 9.784,
+          "end": 14.966,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26,
+          "sfx": [
+            {
+              "id": "quack",
+              "when": "after",
               "gain": 0.14
+            }
+          ]
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pedro",
+          "text": "Você quebrou a regra. O castigo é ficar presa numa corrente, para sempre, ao lado deste homem.",
+          "start": 16.076,
+          "end": 23.35,
+          "punch": false,
+          "speak": "Você quebrou a regra. O castigo é ficar presa numa corrente, para sempre, ao lado deste homem.",
+          "rate": "-9%",
+          "pitch": "-5Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Era o homem mais feio que ela já tinha visto. Dias depois, a segunda pisou num pato e recebeu o mesmo castigo.",
+          "start": 23.65,
+          "end": 30.506,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.28,
+          "sfx": [
+            {
+              "id": "quack",
+              "when": "after",
+              "gain": 0.12
             }
           ]
         },
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "A narradora apresenta a cena, com calma, e deixa espaço para a outra voz.",
-          "start": 4.855,
-          "end": 9.395,
+          "text": "A terceira passou a andar olhando o chão, passo por passo. Meses se foram sem um único deslize.",
+          "start": 31.476,
+          "end": 37.38,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.34
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um dia, São Pedro apareceu com o homem mais bonito que ela já tinha visto e prendeu os dois na mesma corrente, sem dizer palavra.",
+          "start": 37.72,
+          "end": 45.368,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Clara",
+          "voice": "moca",
+          "text": "Ué, o que foi que eu fiz pra ganhar este homem?",
+          "start": 45.908,
+          "end": 48.685,
+          "punch": false,
+          "speak": "Ué, o que foi que eu fiz pra ganhar este homem?",
+          "rate": "-8%",
+          "pitch": "+10Hz",
+          "pauseBefore": 0.18,
+          "pauseAfter": 0.42
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "filho",
+          "text": "Você, eu não sei não. Mas eu pisei num pato.",
+          "start": 49.785,
+          "end": 53.929,
+          "punch": true,
+          "speak": "Você, eu não sei não. Mas eu pisei num pato.",
+          "rate": "-10%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.68,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 49.785,
+      "duration": 55.839,
+      "quality": {
+        "stars": 4.0,
+        "note": "O final ficou claro. Clara e a narradora ainda compartilham a mesma voz de base.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "baralho",
+      "title": "O baralho de trinta centímetros",
+      "blurb": "Um baralho enorme, um gênio apressado e um pedido mal ouvido.",
+      "image": "assets/images/baralho.webp",
+      "imageAlt": "Dois homens num bar ao pôr do sol: um segura um baralho altíssimo e o outro observa uma lâmpada mágica sobre o balcão",
+      "audio": "assets/audio/baralho.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem entrou no bar e pediu que o dono lhe pagasse uma bebida.",
+          "start": 0.12,
+          "end": 3.842,
           "punch": false,
           "rate": "-6%",
           "pitch": "+1Hz",
           "pauseAfter": 0.26
         },
         {
-          "speaker": "João",
+          "speaker": "Dono",
           "voice": "antonio",
-          "text": "E eu entro agora, com outra voz, para a legenda mudar de cor.",
-          "start": 9.655,
-          "end": 13.45,
+          "text": "E por que eu faria isso?",
+          "start": 4.202,
+          "end": 5.558,
           "punch": false,
-          "rate": "-2%",
-          "pitch": "+0Hz",
+          "rate": "-3%",
+          "pitch": "-1Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "filho",
+          "text": "Porque eu tenho aqui uma coisa impressionante. Se eu mostrar, o senhor paga?",
+          "start": 5.838,
+          "end": 10.588,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+3Hz",
           "pauseAfter": 0.3
         },
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "João olha para o lado, faz uma pausa e pergunta:",
-          "start": 13.75,
-          "end": 16.75,
+          "text": "Ele tirou do casaco um baralho enorme, com uns trinta centímetros de altura. O dono nunca tinha visto cartas daquele tamanho e pagou a bebida.",
+          "start": 10.888,
+          "end": 19.299,
           "punch": false,
-          "rate": "-8%",
-          "pitch": "+0Hz",
-          "pauseAfter": 0.22
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32
         },
         {
-          "speaker": "João",
+          "speaker": "Dono",
           "voice": "antonio",
-          "text": "Qual é o final desta história?",
-          "start": 17.15,
-          "end": 18.675,
+          "text": "Me diz uma coisa: onde o senhor arranjou um baralho desse tamanho?",
+          "start": 19.759,
+          "end": 23.268,
           "punch": false,
-          "rate": "-4%",
+          "rate": "-2%",
+          "pitch": "+0Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "filho",
+          "text": "Foi um gênio que realiza desejos. Quer experimentar?",
+          "start": 23.548,
+          "end": 27.351,
+          "punch": false,
+          "rate": "+1%",
           "pitch": "+2Hz",
-          "pauseBefore": 0.18,
-          "pauseAfter": 0.55
+          "pauseAfter": 0.26
         },
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "O final fica guardado até a hora certa.",
-          "start": 19.225,
-          "end": 21.622,
+          "text": "O cliente entregou a lâmpada. O dono esfregou, e o gênio apareceu.",
+          "start": 28.371,
+          "end": 32.578,
           "punch": false,
           "rate": "-6%",
           "pitch": "+1Hz",
-          "pauseAfter": 0.7
+          "pauseAfter": 0.24,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "before",
+              "gain": 0.14
+            }
+          ]
         },
         {
-          "speaker": "João",
+          "speaker": "Gênio",
+          "voice": "genio",
+          "text": "Você tem um desejo. Fale logo, que eu quero voltar a dormir.",
+          "start": 33.878,
+          "end": 38.843,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Dono",
           "voice": "antonio",
-          "text": "O final é este: o cartão funcionou!",
-          "start": 22.522,
-          "end": 25.057,
+          "text": "Quero um milhão. Um milhão em notas!",
+          "start": 39.143,
+          "end": 42.012,
+          "punch": false,
+          "rate": "+3%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio estalou os dedos, e o bar ficou entulhado de botas.",
+          "start": 43.252,
+          "end": 46.744,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.13
+            }
+          ]
+        },
+        {
+          "speaker": "Dono",
+          "voice": "antonio",
+          "text": "Botas? Eu pedi um milhão em notas! Esse gênio é surdo?",
+          "start": 47.204,
+          "end": 52.318,
+          "punch": false,
+          "rate": "+4%",
+          "pitch": "+3Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "filho",
+          "text": "Claro que é.",
+          "start": 52.778,
+          "end": 53.57,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "filho",
+          "text": "Ou você acha que eu pedi um baralho de trinta centímetros?",
+          "start": 54.65,
+          "end": 58.643,
           "punch": true,
+          "speak": "Ou você acha que eu pedi um... baralho, de trinta centímetros?",
+          "rate": "-8%",
+          "pitch": "+1Hz",
+          "pauseBefore": 0.72,
+          "pauseAfter": 0.4
+        }
+      ],
+      "punchAt": 54.65,
+      "duration": 60.573,
+      "quality": {
+        "stars": 4.0,
+        "note": "O final recuperou a palavra-chave depois de um ajuste. Vale conferir essa palavra de ouvido.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "genio-carro",
+      "title": "O carro que nunca abastece",
+      "blurb": "Um desejo na praia e um gênio que leva o pedido ao pé da letra.",
+      "image": "assets/images/genio-carro.webp",
+      "imageAlt": "Um rapaz surpreso segura uma lâmpada dourada na praia, enquanto um gênio sorridente surge da fumaça",
+      "audio": "assets/audio/genio-carro.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem andava pela praia quando encontrou uma lâmpada antiga na areia.",
+          "start": 1.78,
+          "end": 5.786,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26,
+          "sfx": [
+            {
+              "id": "waves",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Resolveu esfregar. Para sua surpresa, um gênio apareceu.",
+          "start": 6.806,
+          "end": 10.509,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.24,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "before",
+              "gain": 0.15
+            }
+          ]
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Você tem direito a um desejo. Pense bem, porque eu só realizo um.",
+          "start": 11.829,
+          "end": 16.35,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.32,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.11
+            }
+          ]
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Quero um carro que nunca precise abastecer!",
+          "start": 16.67,
+          "end": 18.976,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio fez um estalo com os dedos e entregou um carrinho de brinquedo.",
+          "start": 20.236,
+          "end": 24.145,
+          "punch": false,
+          "speak": "O gênio fez um estalo, com os dedos, e entregou um carrinho de brinquedo.",
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.13
+            }
+          ]
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Mas o que é isso? Eu pedi um carro de verdade!",
+          "start": 24.565,
+          "end": 28.084,
+          "punch": false,
+          "rate": "+4%",
+          "pitch": "+3Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Você pediu um carro que nunca precisasse abastecer. Esse aí nem combustível tem.",
+          "start": 29.104,
+          "end": 34.313,
+          "punch": true,
+          "speak": "Você pediu um carro que nunca precisasse abastecer. Esse aí nem combustível tem.",
+          "rate": "-12%",
+          "pitch": "-3Hz",
+          "pauseBefore": 0.66,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 29.104,
+      "duration": 36.223,
+      "quality": {
+        "stars": 3.0,
+        "note": "A segunda metade do final ainda embolou numa checagem. O gênio também fala mais baixo que a narradora.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "papagaio-idiomas",
+      "title": "O papagaio de cinco idiomas",
+      "blurb": "Ele fala inglês, francês e alemão. Contar já é outro combinado.",
+      "image": "assets/images/papagaio-idiomas.webp",
+      "imageAlt": "Um homem pensativo conversa com uma arara azul e amarela pousada num poleiro, numa sala com plantas e sofá rosa",
+      "audio": "assets/audio/papagaio-idiomas.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem comprou um papagaio que prometia falar cinco idiomas.",
+          "start": 0.12,
+          "end": 3.943,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Em casa, colocou o animal na sala e resolveu testar.",
+          "start": 4.203,
+          "end": 7.397,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Papagaio, você fala inglês, fala?",
+          "start": 7.637,
+          "end": 10.419,
+          "punch": false,
+          "speak": "Papagaio, você fala inglês, fala?",
+          "rate": "-4%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Yes, eu falo inglês!",
+          "start": 10.639,
+          "end": 12.068,
+          "punch": false,
+          "speak": "Yes, eu falo inglês!",
+          "rate": "+4%",
+          "pitch": "+10Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "E francês, você fala?",
+          "start": 12.328,
+          "end": 14.089,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Oui, eu falo francês!",
+          "start": 14.289,
+          "end": 15.846,
+          "punch": false,
+          "speak": "Oui, eu falo francês!",
+          "rate": "+4%",
+          "pitch": "+10Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "E alemão, você fala?",
+          "start": 16.106,
+          "end": 17.771,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Iá, eu falo alemão!",
+          "start": 17.971,
+          "end": 19.262,
+          "punch": false,
+          "speak": "Iá, eu falo alemão!",
+          "rate": "+4%",
+          "pitch": "+10Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O homem ficou maravilhado e resolveu testar mais uma coisa.",
+          "start": 19.562,
+          "end": 22.94,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Papagaio, você sabe contar, sabe?",
+          "start": 23.18,
+          "end": 25.857,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Sei contar, sim!",
+          "start": 26.077,
+          "end": 27.255,
+          "punch": false,
+          "speak": "Sei contar, sim!",
+          "rate": "+4%",
+          "pitch": "+10Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Então conte até dez.",
+          "start": 27.495,
+          "end": 28.919,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.46
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O papagaio ficou em silêncio.",
+          "start": 29.379,
+          "end": 31.168,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Homem",
+          "voice": "antonio",
+          "text": "Ué, então você não sabe contar?",
+          "start": 31.648,
+          "end": 33.769,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+8Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Eu falei que sabia contar. Não falei que trabalhava de graça.",
+          "start": 34.809,
+          "end": 38.179,
+          "punch": true,
+          "rate": "+2%",
+          "pitch": "+8Hz",
+          "pauseBefore": 0.64,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 34.809,
+      "duration": 40.089,
+      "quality": {
+        "stars": 2.0,
+        "note": "As respostas curtas em outros idiomas ainda saem instáveis, e o papagaio fica mais baixo que a narradora.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "frango-passarinho",
+      "title": "Cadê o passarinho?",
+      "blurb": "O prato da casa tinha um nome. O cliente quis o acompanhante ao pé da letra.",
+      "image": "assets/images/frango-passarinho.webp",
+      "imageAlt": "Um urso de cachecol pergunta pelo prato enquanto uma raposa garçom segura uma bandeja, com frango frito e batatas na mesa",
+      "audio": "assets/audio/frango-passarinho.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um cliente entrou num restaurante caprichado e chamou o garçom com toda educação.",
+          "start": 0.12,
+          "end": 4.745,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "antonio",
+          "text": "Boa tarde. Qual é o prato da casa?",
+          "start": 5.005,
+          "end": 8.091,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Garçom",
+          "voice": "filho",
+          "text": "Hoje temos frango à passarinho.",
+          "start": 8.331,
+          "end": 10.072,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "antonio",
+          "text": "E o frango vem acompanhado de quê?",
+          "start": 10.352,
+          "end": 12.241,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Garçom",
+          "voice": "filho",
+          "text": "Batatas fritas e salada.",
+          "start": 12.461,
+          "end": 14.181,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O cliente pensou um pouco, olhou o cardápio de novo e perguntou com toda calma:",
+          "start": 14.481,
+          "end": 19.356,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "antonio",
+          "text": "E o passarinho?",
+          "start": 19.796,
+          "end": 20.638,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Garçom",
+          "voice": "filho",
+          "text": "Que passarinho, senhor?",
+          "start": 21.158,
+          "end": 22.762,
+          "punch": false,
+          "speak": "Que passarinho, senhor?",
+          "rate": "-8%",
+          "pitch": "+6Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Cliente",
+          "voice": "antonio",
+          "text": "Ué, cadê o passarinho do prato?",
+          "start": 23.742,
+          "end": 25.951,
+          "punch": true,
+          "speak": "Ué, cadê o passarinho do prato?",
+          "rate": "-8%",
+          "pitch": "+1Hz",
+          "pauseBefore": 0.62,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 23.742,
+      "duration": 27.861,
+      "quality": {
+        "stars": 3.5,
+        "note": "A pergunta curta do garçom já não voltou clara. O final atual ficou mais curto.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "colher-cafe",
+      "title": "A dor no olho",
+      "blurb": "Toda xícara de café trazia uma pontada. A doutora achou a causa.",
+      "image": "assets/images/colher-cafe.webp",
+      "imageAlt": "Um homem segura uma xícara de café com expressão de dor, enquanto a médica de jaleco observa pensativa no consultório",
+      "audio": "assets/audio/colher-cafe.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem chegou ao consultório e foi logo explicando o aperto.",
+          "start": 0.12,
+          "end": 3.569,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Paciente",
+          "voice": "antonio",
+          "text": "Doutora, estou com um problema sério. Toda vez que tomo café, sinto uma dor terrível no olho.",
+          "start": 3.829,
+          "end": 10.327,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "-1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Doutora",
+          "voice": "moca",
+          "text": "Como exatamente isso acontece?",
+          "start": 10.627,
+          "end": 12.384,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+4Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Paciente",
+          "voice": "antonio",
+          "text": "Eu tomo um gole e sinto uma pontada bem aqui, no olho.",
+          "start": 12.624,
+          "end": 16.993,
+          "punch": false,
+          "speak": "Eu tomo um gole, e sinto uma pontada, bem aqui, no olho.",
+          "rate": "-8%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Doutora",
+          "voice": "moca",
+          "text": "O senhor costuma colocar açúcar?",
+          "start": 17.273,
+          "end": 19.353,
+          "punch": false,
+          "rate": "-10%",
+          "pitch": "+12Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Paciente",
+          "voice": "antonio",
+          "text": "Sim.",
+          "start": 19.553,
+          "end": 19.917,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "Doutora",
+          "voice": "moca",
+          "text": "E leite, o senhor coloca?",
+          "start": 20.097,
+          "end": 21.892,
+          "punch": false,
+          "speak": "E leite, o senhor coloca?",
+          "rate": "-10%",
+          "pitch": "+12Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "Paciente",
+          "voice": "antonio",
+          "text": "Também.",
+          "start": 22.072,
+          "end": 22.52,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "A doutora examinou o homem, pensou um instante e falou com tranquilidade:",
+          "start": 22.8,
+          "end": 26.957,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Doutora",
+          "voice": "moca",
+          "text": "Tenho uma solução muito simples.",
+          "start": 27.217,
+          "end": 29.045,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+3Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Paciente",
+          "voice": "antonio",
+          "text": "Qual, doutora?",
+          "start": 29.485,
+          "end": 30.621,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.42
+        },
+        {
+          "speaker": "Doutora",
+          "voice": "moca",
+          "text": "Tire a colher de dentro da xícara antes de beber.",
+          "start": 31.741,
+          "end": 35.082,
+          "punch": true,
+          "speak": "Tire a colher de dentro da xícara, antes de beber.",
+          "rate": "-12%",
+          "pitch": "+10Hz",
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 31.741,
+      "duration": 36.992,
+      "quality": {
+        "stars": 3.0,
+        "note": "A palavra da xícara já saiu trocada. A doutora e a narradora ainda podem soar próximas.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "pescador",
+      "title": "O peixe e o relógio",
+      "blurb": "Dois amigos aumentam a pescaria até um deles pedir trégua.",
+      "image": "assets/images/pescador.webp",
+      "imageAlt": "Duas raposas no píer ao pôr do sol: uma abre os braços contando vantagem e a outra escuta de braços cruzados, com vara e balde de peixes",
+      "audio": "assets/audio/pescador.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Dois amigos conversavam sobre pescaria, cada um querendo contar a maior vantagem.",
+          "start": 0.12,
+          "end": 5.421,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Bento",
+          "voice": "pedro",
+          "text": "Rapaz, semana passada eu pesquei um peixe de quarenta quilos!",
+          "start": 5.681,
+          "end": 9.45,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Caio",
+          "voice": "filho",
+          "text": "Isso não é nada. Eu pesquei um tão grande que precisei de três homens para tirar da água.",
+          "start": 9.73,
+          "end": 15.257,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Bento",
+          "voice": "pedro",
+          "text": "Ah, para de aumentar a história.",
+          "start": 15.657,
+          "end": 17.498,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Caio",
+          "voice": "filho",
+          "text": "E quando eu abri a barriga dele, encontrei um relógio funcionando!",
+          "start": 17.758,
+          "end": 21.36,
+          "punch": false,
+          "rate": "+3%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Bento",
+          "voice": "pedro",
+          "text": "Funcionando?",
+          "start": 21.76,
+          "end": 22.404,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Caio",
+          "voice": "filho",
+          "text": "Sim. Marcava exatamente meia-noite e quinze.",
+          "start": 22.644,
+          "end": 26.022,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Bento pensou um pouco, respirou fundo e fez uma proposta.",
+          "start": 26.422,
+          "end": 29.955,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Bento",
+          "voice": "pedro",
+          "text": "Olha, eu diminuo meu peixe de quarenta para dez quilos. Mas você apaga essa história do relógio.",
+          "start": 30.915,
+          "end": 37.583,
+          "punch": true,
+          "rate": "-4%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.66,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 30.915,
+      "duration": 39.493,
+      "quality": {
+        "stars": 3.5,
+        "note": "O final foi recuperado, mas os dois amigos ainda usam registros masculinos próximos.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "genio-rico",
+      "title": "Ficar rico, disse o gênio",
+      "blurb": "Um pedido no deserto, um gênio literal e uma segunda chance.",
+      "image": "assets/images/genio-rico.webp",
+      "imageAlt": "Um menino segura uma lanterna no deserto à noite, diante de um gênio de turbante, com uma moeda brilhando na areia",
+      "audio": "assets/audio/genio-rico.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um rapaz encontrou uma lâmpada mágica no deserto e chamou o gênio.",
+          "start": 0.12,
+          "end": 4.038,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "after",
+              "gain": 0.14
+            }
+          ]
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Você pode pedir qualquer coisa.",
+          "start": 6.108,
+          "end": 7.777,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Quero ficar rico!",
+          "start": 8.077,
+          "end": 9.133,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Muito bem.",
+          "start": 9.413,
+          "end": 10.057,
+          "punch": false,
+          "rate": "-9%",
+          "pitch": "-3Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio fez um estalo com os dedos e deixou o rapaz com cara de rico.",
+          "start": 11.237,
+          "end": 15.32,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.13
+            }
+          ]
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Mas eu continuo sem dinheiro!",
+          "start": 15.78,
+          "end": 17.481,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+6Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Você pediu para ficar rico. Não pediu para ter dinheiro.",
+          "start": 17.761,
+          "end": 21.312,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "-4Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Então eu quero ter dinheiro!",
+          "start": 21.612,
+          "end": 23.224,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio fez outro estalo com os dedos e colocou uma nota de dois reais na mão dele.",
+          "start": 24.444,
+          "end": 29.424,
+          "punch": false,
+          "speak": "O gênio fez outro estalo, com os dedos, e colocou uma nota de dois reais na mão dele.",
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Mas isso é muito pouco!",
+          "start": 29.844,
+          "end": 31.429,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+7Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "E você queria que eu começasse por milhões? Sou gênio, não sou um banco.",
+          "start": 32.509,
+          "end": 37.359,
+          "punch": true,
+          "speak": "E você queria que eu começasse por milhões? Sou gênio, não sou um banco.",
+          "rate": "-12%",
+          "pitch": "-8Hz",
+          "volume": 1.18,
+          "pauseBefore": 0.68,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 32.509,
+      "duration": 39.269,
+      "quality": {
+        "stars": 3.0,
+        "note": "A última palavra do final já saiu como outra. O gênio fala mais baixo que a narradora.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "ladrao-papagaio",
+      "title": "O papagaio da madrugada",
+      "blurb": "De madrugada, uma voz na sala escura avisa o ladrão.",
+      "image": "assets/images/ladrao-papagaio.webp",
+      "imageAlt": "Um ladrão com lanterna encara um papagaio numa gaiola, numa sala escura durante a madrugada",
+      "audio": "assets/audio/ladrao-papagaio.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um ladrão entrou numa casa durante a madrugada e começou a procurar dinheiro nos armários.",
+          "start": 1.03,
+          "end": 6.151,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26,
+          "sfx": [
+            {
+              "id": "door",
+              "when": "before",
+              "gain": 0.13
+            }
+          ]
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Jesus está vendo você!",
+          "start": 6.611,
+          "end": 8.044,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+18Hz",
+          "pauseBefore": 0.2,
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O ladrão congelou. Olhou para todos os lados e não viu ninguém. Mesmo assim, continuou a busca.",
+          "start": 8.364,
+          "end": 14.691,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Jesus está vendo você!",
+          "start": 15.131,
+          "end": 16.564,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+18Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Com o coração apertado, ele acendeu a lanterna e encontrou um papagaio numa gaiola.",
+          "start": 16.864,
+          "end": 21.607,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Ladrão",
+          "voice": "ladrao",
+          "text": "Foi você que falou?",
+          "start": 21.867,
+          "end": 22.844,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "-2Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Fui!",
+          "start": 23.064,
+          "end": 23.362,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+18Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Ladrão",
+          "voice": "ladrao",
+          "text": "Ah, então está bem. Qual é o seu nome?",
+          "start": 23.602,
+          "end": 26.899,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "-3Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Moisés.",
+          "start": 27.139,
+          "end": 27.821,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+18Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Ladrão",
+          "voice": "ladrao",
+          "text": "Moisés? Que nome diferente para um papagaio.",
+          "start": 28.201,
+          "end": 31.705,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "-1Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "O mesmo dono colocou o nome de Jesus no cão que está atrás de você.",
+          "start": 32.765,
+          "end": 36.647,
+          "punch": true,
+          "speak": "O mesmo dono colocou o nome de Jesus no cão que está atrás de você.",
+          "rate": "-2%",
+          "pitch": "+18Hz",
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.4
+        }
+      ],
+      "punchAt": 32.765,
+      "duration": 38.577,
+      "quality": {
+        "stars": 3.5,
+        "note": "O final foi recuperado. O primeiro aviso do papagaio já oscilou na transcrição.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "entrevista",
+      "title": "A situação mais perigosa",
+      "blurb": "Na entrevista de segurança, a calma impressiona. O perigo verdadeiro, também.",
+      "image": "assets/images/entrevista.webp",
+      "imageAlt": "Um candidato sorridente numa entrevista, diante de uma entrevistadora com prancheta, numa sala clara com planta e caneca",
+      "audio": "assets/audio/entrevista.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem foi fazer entrevista para trabalhar como segurança.",
+          "start": 0.12,
+          "end": 3.717,
+          "punch": false,
+          "speak": "Um homem foi fazer uma entrevista, para trabalhar como segurança.",
+          "rate": "-8%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Entrevistadora",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Você tem experiência em situações perigosas?",
+          "start": 3.977,
+          "end": 6.906,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Candidato",
+          "voice": "antonio",
+          "text": "Muita.",
+          "start": 7.146,
+          "end": 7.643,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Entrevistadora",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Já enfrentou algum criminoso?",
+          "start": 7.863,
+          "end": 10.017,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Candidato",
+          "voice": "antonio",
+          "text": "Já enfrentei vários, sim.",
+          "start": 10.237,
+          "end": 12.111,
+          "punch": false,
+          "speak": "Já enfrentei vários, sim.",
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Entrevistadora",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "E como você reagiu?",
+          "start": 12.331,
+          "end": 13.76,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Candidato",
+          "voice": "antonio",
+          "text": "Sempre mantive a calma e procurei evitar qualquer confronto.",
+          "start": 13.98,
+          "end": 17.264,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "-1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "A entrevistadora ficou impressionada e fez a última pergunta.",
+          "start": 17.564,
+          "end": 21.311,
+          "punch": false,
+          "speak": "A entrevistadora ficou impressionada e fez a última pergunta.",
+          "rate": "-8%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Entrevistadora",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Muito bom. E qual foi a situação mais perigosa que você já enfrentou?",
+          "start": 21.571,
+          "end": 26.811,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Candidato",
+          "voice": "antonio",
+          "text": "Uma vez minha sogra ficou trancada comigo dentro de casa durante três dias.",
+          "start": 27.371,
+          "end": 31.809,
+          "punch": false,
           "rate": "-2%",
           "pitch": "+1Hz",
           "pauseBefore": 0.2,
-          "pauseAfter": 0.35
+          "pauseAfter": 0.38
+        },
+        {
+          "speaker": "Entrevistadora",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "E você conseguiu sair?",
+          "start": 32.329,
+          "end": 33.847,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.42
+        },
+        {
+          "speaker": "Candidato",
+          "voice": "antonio",
+          "text": "Não. Mas ela conseguiu sair.",
+          "start": 34.907,
+          "end": 37.946,
+          "punch": true,
+          "speak": "Não. Mas ela conseguiu sair.",
+          "rate": "-10%",
+          "pitch": "+0Hz",
+          "pauseBefore": 0.64,
+          "pauseAfter": 0.38
         }
       ],
-      "punchAt": 22.522,
-      "duration": 26.937
+      "punchAt": 34.907,
+      "duration": 39.856,
+      "quality": {
+        "stars": 3.0,
+        "note": "O verbo do final já saiu embolado. As perguntas da entrevistadora ainda caem no tom.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "cachorro-fala",
+      "title": "O cachorro que falava",
+      "blurb": "O anúncio prometia um cão falante e barato. O motivo do preço vem depois.",
+      "image": "assets/images/cachorro-fala.webp",
+      "imageAlt": "Um menino se debruça no portão do quintal enquanto um cão de lenço vermelho sorri e a dona observa de braços cruzados",
+      "audio": "assets/audio/cachorro-fala.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um rapaz viu um anúncio de um cachorro que fala, vendido por apenas quinhentos reais.",
+          "start": 0.12,
+          "end": 5.109,
+          "punch": false,
+          "speak": "Um rapaz viu um anúncio de um cachorro que fala, vendido por apenas quinhentos reais.",
+          "rate": "-8%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Achou estranho, mas foi até a casa da vendedora. No quintal, perguntou ao cachorro:",
+          "start": 5.389,
+          "end": 10.407,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Você realmente fala, cachorro?",
+          "start": 10.647,
+          "end": 12.952,
+          "punch": false,
+          "speak": "Você realmente fala, cachorro?",
+          "rate": "-8%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Cachorro",
+          "voice": "cao",
+          "text": "Claro que eu falo!",
+          "start": 13.172,
+          "end": 14.177,
+          "punch": false,
+          "speak": "Claro que eu falo!",
+          "rate": "-2%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Então conte a sua história.",
+          "start": 14.437,
+          "end": 15.975,
+          "punch": false,
+          "rate": "+0%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Cachorro",
+          "voice": "cao",
+          "text": "Já trabalhei para a polícia, ajudei a encontrar pessoas desaparecidas, viajei pelo mundo e até participei de operações secretas.",
+          "start": 16.215,
+          "end": 24.12,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "-9Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O rapaz ficou maravilhado e se virou para a dona.",
+          "start": 24.44,
+          "end": 27.255,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Rapaz",
+          "voice": "antonio",
+          "text": "Por que a senhora está vendendo um cachorro desses por apenas quinhentos reais?",
+          "start": 27.495,
+          "end": 31.424,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.38
+        },
+        {
+          "speaker": "Dona",
+          "voice": "moca",
+          "text": "Porque ele mente demais. Nunca saiu do quintal.",
+          "start": 32.524,
+          "end": 35.896,
+          "punch": true,
+          "speak": "Porque ele mente demais. Nunca saiu do quintal.",
+          "rate": "-14%",
+          "pitch": "+12Hz",
+          "volume": 1.12,
+          "pauseBefore": 0.72,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 32.524,
+      "duration": 37.806,
+      "quality": {
+        "stars": 2.5,
+        "note": "O anúncio e o final já falharam na transcrição. A versão atual recuperou o final, mas a voz da dona ainda pede conferência.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "economia",
+      "title": "A viagem do caderninho",
+      "blurb": "Ele cortou o cafezinho, o cinema e o ônibus para juntar a passagem.",
+      "image": "assets/images/economia.webp",
+      "imageAlt": "Dois meninos numa mesa com um cofrinho rosa e moedas, enquanto um avião passa pela janela",
+      "audio": "assets/audio/economia.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem decidiu juntar dinheiro para uma viagem de avião. Cortou o cafezinho, o cinema e até o ônibus: passou a ir a pé para todo lado.",
+          "start": 0.12,
+          "end": 8.825,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Parou de comprar roupa, deixou de sair com os amigos e anotava cada real num caderninho.",
+          "start": 9.125,
+          "end": 14.66,
+          "punch": false,
+          "speak": "Parou de comprar roupa, deixou de sair com os amigos e anotava cada real, num caderninho.",
+          "rate": "-8%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Amigo",
+          "voice": "filho",
+          "text": "E aí, como estão as economias?",
+          "start": 15.06,
+          "end": 17.227,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+8Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Poupador",
+          "voice": "pedro",
+          "text": "Maravilhosas. Já consegui juntar o bastante para a passagem.",
+          "start": 17.467,
+          "end": 22.202,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Amigo",
+          "voice": "filho",
+          "text": "Que beleza! E para onde você vai? Praia, serra, outro país?",
+          "start": 22.482,
+          "end": 28.265,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.34
+        },
+        {
+          "speaker": "Poupador",
+          "voice": "pedro",
+          "text": "Estou economizando justamente para descobrir.",
+          "start": 29.305,
+          "end": 32.128,
+          "punch": true,
+          "speak": "Estou economizando justamente para descobrir.",
+          "rate": "-10%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 29.305,
+      "duration": 34.038,
+      "quality": {
+        "stars": 4.0,
+        "note": "O final ficou claro. Os dois homens ainda usam a mesma voz de base, com tons diferentes.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "papagaio-padre",
+      "title": "O papagaio do padre",
+      "blurb": "Veio de um bar, aprendeu palavras mansas e, na tempestade, lembrou o velho costume.",
+      "image": "assets/images/papagaio-padre.webp",
+      "imageAlt": "Um padre sorridente de batina clara conversa com um papagaio verde no poleiro, numa igreja com vela acesa e chuva na janela",
+      "audio": "assets/audio/papagaio-padre.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um padre ganhou um papagaio que havia sido criado num bar. O animal só repetia o linguajar pesado de lá.",
+          "start": 0.12,
+          "end": 6.627,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O padre passou semanas ensinando palavras bonitas. Todo dia, a mesma lição.",
+          "start": 6.927,
+          "end": 12.248,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Padre",
+          "voice": "padre",
+          "text": "Papagaio, diga paz.",
+          "start": 12.508,
+          "end": 14.369,
+          "punch": false,
+          "rate": "-10%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Paz!",
+          "start": 14.589,
+          "end": 14.997,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+20Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Padre",
+          "voice": "padre",
+          "text": "Agora diga a palavra amor.",
+          "start": 15.237,
+          "end": 16.859,
+          "punch": false,
+          "speak": "Agora diga a palavra amor.",
+          "rate": "-10%",
+          "pitch": "-5Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Amor!",
+          "start": 17.059,
+          "end": 17.488,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+20Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Até que um dia o padre perdeu a paciência.",
+          "start": 17.768,
+          "end": 20.165,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Padre",
+          "voice": "padre",
+          "text": "Se você voltar àquele linguajar mais uma vez, vai passar um tempo no congelador.",
+          "start": 20.405,
+          "end": 25.149,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "-4Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O papagaio ficou quietinho. Na mesma hora, começou uma tempestade tão forte que faltou energia na igreja.",
+          "start": 26.929,
+          "end": 33.567,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "storm",
+              "when": "before",
+              "gain": 0.15
+            }
+          ]
+        },
+        {
+          "speaker": "Padre",
+          "voice": "padre",
+          "text": "Meu Deus, tenha piedade de nós!",
+          "start": 34.027,
+          "end": 36.596,
+          "punch": false,
+          "speak": "Meu Deus, tenha piedade de nós!",
+          "rate": "-12%",
+          "pitch": "-3Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.42
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "No bar eu falava do meu jeito. Olha só a situação agora.",
+          "start": 37.716,
+          "end": 41.768,
+          "punch": true,
+          "speak": "No bar, eu falava do meu jeito. Olha só a situação agora.",
+          "rate": "-10%",
+          "pitch": "+16Hz",
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 37.716,
+      "duration": 43.678,
+      "quality": {
+        "stars": 3.0,
+        "note": "A primeira metade do final já falhou na transcrição. O papagaio e a narradora ainda ficam próximos.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "assistente",
+      "title": "A assistente que soube calar",
+      "blurb": "Ela acerta o tempo e a conta. No cartão, prefere o silêncio.",
+      "image": "assets/images/assistente.webp",
+      "imageAlt": "Um casal sorri para um alto-falante inteligente aceso na mesa da sala, com sofá rosa, plantas e um abajur",
+      "audio": "assets/audio/assistente.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem comprou uma assistente virtual e quis mostrar em casa como ela era esperta.",
+          "start": 0.73,
+          "end": 5.617,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26,
+          "sfx": [
+            {
+              "id": "chime",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Marido",
+          "voice": "antonio",
+          "text": "Assistente, qual é a previsão do tempo, por favor?",
+          "start": 5.877,
+          "end": 9.405,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Assistente",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Amanhã teremos chuva.",
+          "start": 9.625,
+          "end": 11.075,
+          "punch": false,
+          "rate": "+2%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Marido",
+          "voice": "antonio",
+          "text": "Quanto é vinte e cinco vezes quatro?",
+          "start": 11.335,
+          "end": 13.264,
+          "punch": false,
+          "speak": "Quanto é vinte e cinco vezes quatro?",
+          "rate": "-8%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Assistente",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "O resultado é cem.",
+          "start": 13.484,
+          "end": 14.857,
+          "punch": false,
+          "speak": "O resultado é cem.",
+          "rate": "-4%",
+          "pitch": "+4Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Ele chamou a esposa, todo satisfeito.",
+          "start": 15.117,
+          "end": 17.563,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Marido",
+          "voice": "antonio",
+          "text": "Olha isso. Ela sabe tudo.",
+          "start": 17.783,
+          "end": 20.27,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Esposa",
+          "voice": "doutora",
+          "text": "Então pergunta quanto você gastou no cartão de crédito este mês.",
+          "start": 20.67,
+          "end": 24.291,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "+8Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.34
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O homem ficou quieto.",
+          "start": 24.631,
+          "end": 26.004,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Assistente",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Desculpe. Não tenho autorização para divulgar informações confidenciais.",
+          "start": 26.464,
+          "end": 32.488,
+          "punch": false,
+          "speak": "Desculpe. Não tenho autorização para divulgar informações confidenciais.",
+          "rate": "-8%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.14,
+          "pauseAfter": 0.38
+        },
+        {
+          "speaker": "Marido",
+          "voice": "antonio",
+          "text": "Até a máquina sabe quando é melhor ficar calada.",
+          "start": 33.548,
+          "end": 36.199,
+          "punch": true,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseBefore": 0.68,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 33.548,
+      "duration": 38.109,
+      "quality": {
+        "stars": 3.5,
+        "note": "A recusa da assistente já saiu quebrada. As vozes femininas ainda pedem mais separação.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "aeroporto",
+      "title": "O avião que não caísse",
+      "blurb": "Na primeira visita ao aeroporto, a curiosidade foi maior que o preço da passagem.",
+      "image": "assets/images/aeroporto.webp",
+      "imageAlt": "Um homem e uma funcionária do aeroporto observam pela janela um avião branco na pista, ao pôr do sol",
+      "audio": "assets/audio/aeroporto.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um visitante foi ao aeroporto pela primeira vez e ficou encantado com os aviões.",
+          "start": 0.12,
+          "end": 4.95,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Chegou perto de uma funcionária e perguntou com toda educação:",
+          "start": 5.21,
+          "end": 8.903,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Visitante",
+          "voice": "antonio",
+          "text": "Moça, quanto custa este avião?",
+          "start": 9.123,
+          "end": 11.265,
+          "punch": false,
+          "speak": "Moça, quanto custa este avião?",
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Funcionária",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Depende do modelo. Alguns custam milhões.",
+          "start": 11.505,
+          "end": 15.533,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+7Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Visitante",
+          "voice": "antonio",
+          "text": "Tudo isso para voar?",
+          "start": 15.913,
+          "end": 17.028,
+          "punch": false,
+          "rate": "+1%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Funcionária",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Sim, senhor.",
+          "start": 17.268,
+          "end": 18.404,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Ele ficou olhando o avião, pensativo, e continuou a conversa.",
+          "start": 18.664,
+          "end": 22.354,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Visitante",
+          "voice": "antonio",
+          "text": "E se o avião precisar de conserto?",
+          "start": 22.594,
+          "end": 24.553,
+          "punch": false,
+          "speak": "E se o avião precisar de conserto?",
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Funcionária",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Aí precisa de manutenção.",
+          "start": 24.773,
+          "end": 26.638,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+7Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Visitante",
+          "voice": "antonio",
+          "text": "Mas me fala uma coisa...",
+          "start": 27.098,
+          "end": 28.553,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+0Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Funcionária",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "Pois não?",
+          "start": 28.833,
+          "end": 29.542,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Visitante",
+          "voice": "antonio",
+          "text": "Não era mais barato fazer um avião que não caísse?",
+          "start": 30.642,
+          "end": 33.693,
+          "punch": true,
+          "speak": "Não era mais barato fazer um avião que não caísse?",
+          "rate": "-10%",
+          "pitch": "+2Hz",
+          "volume": 1.15,
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 30.642,
+      "duration": 35.603,
+      "quality": {
+        "stars": 3.5,
+        "note": "O final foi recuperado depois de uma janela curta falhar. A funcionária usa voz europeia.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "heranca",
+      "title": "A senha da conta",
+      "blurb": "O pai promete a herança ao filho mais esperto. A conta tem outra dona.",
+      "image": "assets/images/heranca.webp",
+      "imageAlt": "Um senhor de cabelos brancos conversa na poltrona com os três filhos, numa sala com envelope lacrado sobre a mesinha",
+      "audio": "assets/audio/heranca.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um senhor muito rico chamou os três filhos e fez um anúncio.",
+          "start": 0.12,
+          "end": 3.542,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Pai",
+          "voice": "pedro",
+          "text": "Filhos, quero deixar minha herança para quem for mais inteligente.",
+          "start": 3.802,
+          "end": 7.777,
+          "punch": false,
+          "rate": "-10%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Primeiro filho",
+          "voice": "filho",
+          "text": "Pai, quanto o senhor tem?",
+          "start": 8.097,
+          "end": 9.578,
+          "punch": false,
+          "rate": "+3%",
+          "pitch": "+4Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Pai",
+          "voice": "pedro",
+          "text": "Dez milhões.",
+          "start": 9.798,
+          "end": 10.943,
+          "punch": false,
+          "rate": "-11%",
+          "pitch": "-7Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Segundo filho",
+          "voice": "antonio",
+          "text": "E onde está o dinheiro?",
+          "start": 11.203,
+          "end": 12.479,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "-2Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Pai",
+          "voice": "pedro",
+          "text": "Guardado no banco.",
+          "start": 12.699,
+          "end": 13.896,
+          "punch": false,
+          "rate": "-10%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O terceiro filho ficou pensativo e fez a pergunta que ninguém tinha feito.",
+          "start": 14.196,
+          "end": 18.446,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Terceiro filho",
+          "voice": "filho",
+          "text": "Pai, qual é a senha da conta?",
+          "start": 18.706,
+          "end": 20.638,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.34
+        },
+        {
+          "speaker": "Pai",
+          "voice": "pedro",
+          "text": "Finalmente apareceu alguém inteligente nesta família.",
+          "start": 21.138,
+          "end": 24.112,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-5Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Terceiro filho",
+          "voice": "filho",
+          "text": "Obrigado, pai. Agora pode me dizer a senha?",
+          "start": 24.412,
+          "end": 28.258,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+8Hz",
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Pai",
+          "voice": "pedro",
+          "text": "Não faço a menor ideia. Essa conta está no nome da sua mãe.",
+          "start": 29.338,
+          "end": 34.234,
+          "punch": true,
+          "speak": "Não faço a menor ideia. Essa conta está no nome da sua mãe.",
+          "rate": "-12%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.68,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 29.338,
+      "duration": 36.144,
+      "quality": {
+        "stars": 3.5,
+        "note": "O começo do final oscilou entre faço e faça. Os filhos ainda precisam de vozes mais distintas.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "tres-desejos",
+      "title": "O terceiro desejo",
+      "blurb": "Três amigos, uma lâmpada e um desejo que ninguém esperava.",
+      "image": "assets/images/tres-desejos.webp",
+      "imageAlt": "Três amigos numa estrada ao entardecer ao lado de um gênio azul que sai da lâmpada dourada, com uma cesta de frutas no chão",
+      "audio": "assets/audio/tres-desejos.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Três amigos estavam viajando quando encontraram uma lâmpada mágica no caminho.",
+          "start": 0.12,
+          "end": 4.552,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Esfregaram a lâmpada, e um gênio apareceu.",
+          "start": 5.572,
+          "end": 8.126,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.24,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "before",
+              "gain": 0.14
+            }
+          ]
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Vocês terão direito a um desejo cada um.",
+          "start": 9.426,
+          "end": 11.499,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.1,
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Primeiro amigo",
+          "voice": "antonio",
+          "text": "Quero ser o homem mais bonito do mundo!",
+          "start": 11.799,
+          "end": 14.04,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio estalou os dedos e realizou o desejo.",
+          "start": 15.24,
+          "end": 17.853,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.24,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Segundo amigo",
+          "voice": "filho",
+          "text": "Quero ser o homem mais rico do mundo!",
+          "start": 18.093,
+          "end": 20.054,
+          "punch": false,
+          "rate": "+6%",
+          "pitch": "+12Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O gênio também realizou. O terceiro amigo começou a rir.",
+          "start": 21.254,
+          "end": 24.913,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.11
+            }
+          ]
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "E você? Qual é o seu desejo?",
+          "start": 25.193,
+          "end": 27.726,
+          "punch": false,
+          "rate": "-7%",
+          "pitch": "-3Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Terceiro amigo",
+          "voice": "pedro",
+          "text": "Quero que meus dois amigos voltem ao normal.",
+          "start": 28.186,
+          "end": 30.609,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.16,
+          "pauseAfter": 0.36
+        },
+        {
+          "speaker": "Gênio",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Mas por que eu faria uma coisa dessas?",
+          "start": 31.089,
+          "end": 32.875,
+          "punch": false,
+          "speak": "Mas por que eu faria uma coisa dessas?",
+          "rate": "-14%",
+          "pitch": "-6Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.4
+        },
+        {
+          "speaker": "Terceiro amigo",
+          "voice": "pedro",
+          "text": "Porque agora eles estão tão bonitos e ricos que não vão mais pagar minha cerveja.",
+          "start": 33.935,
+          "end": 39.114,
+          "punch": true,
+          "speak": "Porque agora eles estão tão bonitos e ricos... que não vão mais pagar minha cerveja.",
+          "rate": "-10%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.66,
+          "pauseAfter": 0.38
+        }
+      ],
+      "punchAt": 33.935,
+      "duration": 41.024,
+      "quality": {
+        "stars": 3.5,
+        "note": "O final foi recuperado. Os dois primeiros amigos ainda soam parecidos.",
+        "provisional": true
+      }
     }
-  ]
+  ],
+  "qualityProvisional": true
 }

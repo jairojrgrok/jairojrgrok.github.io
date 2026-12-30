@@ -1,0 +1,123 @@
+{
+  "id": "baralho",
+  "title": "O baralho de trinta centímetros",
+  "blurb": "Um baralho enorme, um gênio apressado e um pedido mal ouvido.",
+  "imageAlt": "Dois homens num bar ao pôr do sol: um segura um baralho altíssimo e o outro observa uma lâmpada mágica sobre o balcão",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem entrou no bar e pediu que o dono lhe pagasse uma bebida.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Dono",
+      "voice": "antonio",
+      "text": "E por que eu faria isso?",
+      "rate": "-3%",
+      "pitch": "-1Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "filho",
+      "text": "Porque eu tenho aqui uma coisa impressionante. Se eu mostrar, o senhor paga?",
+      "rate": "+2%",
+      "pitch": "+3Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Ele tirou do casaco um baralho enorme, com uns trinta centímetros de altura. O dono nunca tinha visto cartas daquele tamanho e pagou a bebida.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Dono",
+      "voice": "antonio",
+      "text": "Me diz uma coisa: onde o senhor arranjou um baralho desse tamanho?",
+      "rate": "-2%",
+      "pitch": "+0Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "filho",
+      "text": "Foi um gênio que realiza desejos. Quer experimentar?",
+      "rate": "+1%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O cliente entregou a lâmpada. O dono esfregou, e o gênio apareceu.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24,
+      "sfx": [{ "id": "lamp", "when": "before", "gain": 0.14 }]
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "genio",
+      "text": "Você tem um desejo. Fale logo, que eu quero voltar a dormir.",
+      "rate": "-8%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.3,
+      "sfx": [{ "id": "magic", "when": "before", "gain": 0.12 }]
+    },
+    {
+      "speaker": "Dono",
+      "voice": "antonio",
+      "text": "Quero um milhão. Um milhão em notas!",
+      "rate": "+3%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio estalou os dedos, e o bar ficou entulhado de botas.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3,
+      "sfx": [{ "id": "magic", "when": "before", "gain": 0.13 }]
+    },
+    {
+      "speaker": "Dono",
+      "voice": "antonio",
+      "text": "Botas? Eu pedi um milhão em notas! Esse gênio é surdo?",
+      "rate": "+4%",
+      "pitch": "+3Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "filho",
+      "text": "Claro que é.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "filho",
+      "text": "Ou você acha que eu pedi um baralho de trinta centímetros?",
+      "speak": "Ou você acha que eu pedi um... baralho, de trinta centímetros?",
+      "rate": "-8%",
+      "pitch": "+1Hz",
+      "pauseBefore": 0.72,
+      "pauseAfter": 0.4,
+      "punch": true
+    }
+  ]
+}

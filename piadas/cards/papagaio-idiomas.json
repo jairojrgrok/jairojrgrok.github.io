@@ -1,0 +1,136 @@
+{
+  "id": "papagaio-idiomas",
+  "title": "O papagaio de cinco idiomas",
+  "blurb": "Ele fala inglês, francês e alemão. Contar já é outro combinado.",
+  "imageAlt": "Um homem pensativo conversa com uma arara azul e amarela pousada num poleiro, numa sala com plantas e sofá rosa",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem comprou um papagaio que prometia falar cinco idiomas.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Em casa, colocou o animal na sala e resolveu testar.",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Papagaio, você fala inglês, fala?",
+      "speak": "Papagaio, você fala inglês, fala?",
+      "rate": "-4%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Yes, eu falo inglês!",
+      "speak": "Yes, eu falo inglês!",
+      "rate": "+4%",
+      "pitch": "+10Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "E francês, você fala?",
+      "rate": "-3%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.2
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Oui, eu falo francês!",
+      "speak": "Oui, eu falo francês!",
+      "rate": "+4%",
+      "pitch": "+10Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "E alemão, você fala?",
+      "rate": "-3%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.2
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Iá, eu falo alemão!",
+      "speak": "Iá, eu falo alemão!",
+      "rate": "+4%",
+      "pitch": "+10Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O homem ficou maravilhado e resolveu testar mais uma coisa.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Papagaio, você sabe contar, sabe?",
+      "rate": "-3%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Sei contar, sim!",
+      "speak": "Sei contar, sim!",
+      "rate": "+4%",
+      "pitch": "+10Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Então conte até dez.",
+      "rate": "-1%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.46
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O papagaio ficou em silêncio.",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Ué, então você não sabe contar?",
+      "rate": "-2%",
+      "pitch": "+8Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Eu falei que sabia contar. Não falei que trabalhava de graça.",
+      "rate": "+2%",
+      "pitch": "+8Hz",
+      "pauseBefore": 0.64,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

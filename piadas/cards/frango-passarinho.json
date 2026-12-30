@@ -1,0 +1,86 @@
+{
+  "id": "frango-passarinho",
+  "title": "Cadê o passarinho?",
+  "blurb": "O prato da casa tinha um nome. O cliente quis o acompanhante ao pé da letra.",
+  "imageAlt": "Um urso de cachecol pergunta pelo prato enquanto uma raposa garçom segura uma bandeja, com frango frito e batatas na mesa",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um cliente entrou num restaurante caprichado e chamou o garçom com toda educação.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "antonio",
+      "text": "Boa tarde. Qual é o prato da casa?",
+      "rate": "-3%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Garçom",
+      "voice": "filho",
+      "text": "Hoje temos frango à passarinho.",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "antonio",
+      "text": "E o frango vem acompanhado de quê?",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Garçom",
+      "voice": "filho",
+      "text": "Batatas fritas e salada.",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O cliente pensou um pouco, olhou o cardápio de novo e perguntou com toda calma:",
+      "rate": "-7%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "antonio",
+      "text": "E o passarinho?",
+      "rate": "-4%",
+      "pitch": "+2Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Garçom",
+      "voice": "filho",
+      "text": "Que passarinho, senhor?",
+      "rate": "-8%",
+      "pitch": "+6Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.36,
+      "speak": "Que passarinho, senhor?"
+    },
+    {
+      "speaker": "Cliente",
+      "voice": "antonio",
+      "text": "Ué, cadê o passarinho do prato?",
+      "speak": "Ué, cadê o passarinho do prato?",
+      "rate": "-8%",
+      "pitch": "+1Hz",
+      "pauseBefore": 0.62,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

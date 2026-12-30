@@ -1,0 +1,74 @@
+{
+  "id": "genio-carro",
+  "title": "O carro que nunca abastece",
+  "blurb": "Um desejo na praia e um gênio que leva o pedido ao pé da letra.",
+  "imageAlt": "Um rapaz surpreso segura uma lâmpada dourada na praia, enquanto um gênio sorridente surge da fumaça",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem andava pela praia quando encontrou uma lâmpada antiga na areia.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "sfx": [{ "id": "waves", "when": "before", "gain": 0.12 }]
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Resolveu esfregar. Para sua surpresa, um gênio apareceu.",
+      "rate": "-5%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.24,
+      "sfx": [{ "id": "lamp", "when": "before", "gain": 0.15 }]
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Você tem direito a um desejo. Pense bem, porque eu só realizo um.",
+      "rate": "-8%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.32,
+      "sfx": [{ "id": "magic", "when": "before", "gain": 0.11 }]
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Quero um carro que nunca precise abastecer!",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio fez um estalo com os dedos e entregou um carrinho de brinquedo.",
+      "speak": "O gênio fez um estalo, com os dedos, e entregou um carrinho de brinquedo.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28,
+      "sfx": [{ "id": "magic", "when": "before", "gain": 0.13 }]
+    },
+    {
+      "speaker": "Homem",
+      "voice": "antonio",
+      "text": "Mas o que é isso? Eu pedi um carro de verdade!",
+      "rate": "+4%",
+      "pitch": "+3Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Você pediu um carro que nunca precisasse abastecer. Esse aí nem combustível tem.",
+      "speak": "Você pediu um carro que nunca precisasse abastecer. Esse aí nem combustível tem.",
+      "rate": "-12%",
+      "pitch": "-3Hz",
+      "pauseBefore": 0.66,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

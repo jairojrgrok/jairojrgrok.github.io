@@ -104,6 +104,18 @@ h1 {
   color: var(--muted);
   font-size: 12px;
 }
+.quality {
+  display: block;
+  margin: 4px 0 0;
+  padding: 0 12px;
+  color: var(--muted);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.stage-copy .quality { padding: 0; }
+.quality[hidden] { display: none; }
 .card:focus-visible, button:focus-visible, .transcript:focus-visible {
   outline: 3px solid #2c6bed;
   outline-offset: 3px;
