@@ -180,16 +180,18 @@
     return getPlayer().currentTime || 0;
   }
 
+  function preloadOne(joke) {
+    if (!joke || blobUrls[joke.id]) return Promise.resolve();
+    return fetch(joke.audio).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status + " " + joke.audio);
+      return res.arrayBuffer();
+    }).then(function (bytes) {
+      blobUrls[joke.id] = URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" }));
+    }).catch(function () { return null; });
+  }
+
   function preload(jokes) {
-    return Promise.all((jokes || []).map(function (joke) {
-      if (blobUrls[joke.id]) return Promise.resolve();
-      return fetch(joke.audio).then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status + " " + joke.audio);
-        return res.arrayBuffer();
-      }).then(function (bytes) {
-        blobUrls[joke.id] = URL.createObjectURL(new Blob([bytes], { type: "audio/mpeg" }));
-      }).catch(function () { return null; });
-    }));
+    return Promise.all((jokes || []).map(preloadOne));
   }
 
   function onReturnToPage() {
@@ -213,6 +215,7 @@
     replay: replay,
     stop: stop,
     preload: preload,
+    preloadOne: preloadOne,
     isPaused: isPaused,
     currentTime: currentTime,
     getPlayer: getPlayer,

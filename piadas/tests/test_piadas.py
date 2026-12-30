@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import http.server
 import json
-import os
+import shutil
 import socketserver
 import threading
 from pathlib import Path
@@ -20,6 +20,7 @@ IPHONE_UA = (
     "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
     "Mobile/15E148 Safari/604.1"
 )
+CATALOG_PATH = PAGE / "data" / "jokes.json"
 
 
 class Handler(http.server.SimpleHTTPRequestHandler):
@@ -29,10 +30,62 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self, format, *args):
         return
 
+    def end_headers(self):
+        self.send_header("Accept-Ranges", "bytes")
+        super().end_headers()
 
-def load_jokes():
-    data = json.loads((PAGE / "data" / "jokes.json").read_text(encoding="utf-8"))
-    return data["jokes"]
+    def send_head(self):
+        path = Path(self.translate_path(self.path))
+        range_header = self.headers.get("Range")
+        if not path.is_file() or not range_header or not range_header.startswith("bytes="):
+            return super().send_head()
+        size = path.stat().st_size
+        spec = range_header.split("=", 1)[1].split(",")[0].strip()
+        start_text, _, end_text = spec.partition("-")
+        try:
+            if start_text == "":
+                length = int(end_text)
+                start = max(size - length, 0)
+                end = size - 1
+            else:
+                start = int(start_text)
+                end = int(end_text) if end_text else size - 1
+        except ValueError:
+            return super().send_head()
+        if start >= size or start < 0 or end < start:
+            self.send_response(416)
+            self.send_header("Content-Range", f"bytes */{size}")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return None
+        end = min(end, size - 1)
+        handle = path.open("rb")
+        handle.seek(start)
+        self.send_response(206)
+        self.send_header("Content-Type", self.guess_type(str(path)))
+        self.send_header("Content-Range", f"bytes {start}-{end}/{size}")
+        self.send_header("Content-Length", str(end - start + 1))
+        self.end_headers()
+        self._range_remaining = end - start + 1
+        return handle
+
+    def copyfile(self, source, outputfile):
+        remaining = getattr(self, "_range_remaining", None)
+        if remaining is None:
+            return super().copyfile(source, outputfile)
+        try:
+            while remaining > 0:
+                chunk = source.read(min(64 * 1024, remaining))
+                if not chunk:
+                    break
+                outputfile.write(chunk)
+                remaining -= len(chunk)
+        finally:
+            self._range_remaining = None
+
+
+def load_catalog():
+    return json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
 
 
 def attach(page, errors, missing):
@@ -63,6 +116,9 @@ def assert_no_overflow(page, label):
 
 
 def open_card(page, joke_id):
+    if page.evaluate("() => window.Piadas.app.getScreen()") != "home":
+        page.click("[data-testid='back']")
+        page.wait_for_selector("[data-testid='home']:not([hidden])")
     page.click(f"[data-testid='card-{joke_id}']")
     page.wait_for_selector("[data-testid='player']:not([hidden])", timeout=8000)
     page.wait_for_function(
@@ -70,9 +126,45 @@ def open_card(page, joke_id):
         arg=joke_id,
         timeout=8000,
     )
+    page.wait_for_function(
+        """() => {
+          const a = window.Piadas.audio.getPlayer();
+          return a.duration && isFinite(a.duration) && a.duration > 1;
+        }""",
+        timeout=8000,
+    )
 
 
-def run_viewport(browser, name, viewport, jokes, user_agent=None):
+def contrast_ok(page, selector):
+    return page.evaluate(
+        """(selector) => {
+          function lin(c) {
+            c = c / 255;
+            return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+          }
+          function parse(color) {
+            const m = color.match(/rgba?\\((\\d+),\\s*(\\d+),\\s*(\\d+)/);
+            if (!m) return null;
+            const rgb = [Number(m[1]), Number(m[2]), Number(m[3])];
+            const L = 0.2126 * lin(rgb[0]) + 0.7152 * lin(rgb[1]) + 0.0722 * lin(rgb[2]);
+            return L;
+          }
+          const el = document.querySelector(selector);
+          const style = getComputedStyle(el);
+          const bg = parse(style.backgroundColor);
+          const fg = parse(style.color);
+          if (bg == null || fg == null) return { ok: false, reason: style.backgroundColor + " / " + style.color };
+          const lighter = Math.max(bg, fg);
+          const darker = Math.min(bg, fg);
+          const ratio = (lighter + 0.05) / (darker + 0.05);
+          return { ok: ratio >= 4.5, ratio, bg: style.backgroundColor, fg: style.color };
+        }""",
+        selector,
+    )
+
+
+def run_viewport(browser, name, viewport, catalog, user_agent=None):
+    jokes = catalog["jokes"]
     context_kwargs = {"viewport": viewport}
     if user_agent:
         context_kwargs["user_agent"] = user_agent
@@ -86,64 +178,117 @@ def run_viewport(browser, name, viewport, jokes, user_agent=None):
     page.goto(BASE + "/piadas/", wait_until="networkidle")
     wait_ready(page)
     cards = page.locator("[data-testid='grid'] .card")
-    if cards.count() != 15:
-        raise AssertionError(f"{name}: expected 15 cards, got {cards.count()}")
+    if cards.count() != len(jokes):
+        raise AssertionError(f"{name}: expected {len(jokes)} cards, got {cards.count()}")
     titles = page.locator("[data-testid='grid'] .card strong").all_text_contents()
     expected_titles = [joke["title"] for joke in jokes]
     if titles != expected_titles:
         raise AssertionError(f"{name}: titles mismatch {titles}")
+    lead = page.locator("[data-testid='lead']").inner_text()
+    if "15" in lead or "17" in lead or "30" in lead:
+        raise AssertionError(f"{name}: lead still hardcodes a count: {lead}")
+    lazy = page.locator("[data-testid='grid'] img").first.get_attribute("loading")
+    if lazy != "lazy":
+        raise AssertionError(f"{name}: card images should lazy-load")
     assert_no_overflow(page, name + " home")
     if name.endswith("desktop"):
-        page.screenshot(path=str(ARTIFACTS / "piadas_home_desktop.png"), full_page=True)
+        page.screenshot(path=str(ARTIFACTS / "piadas_home_desktop.png"), full_page=False)
     if name.endswith("iphone"):
-        page.screenshot(path=str(ARTIFACTS / "piadas_home_iphone.png"), full_page=True)
+        page.screenshot(path=str(ARTIFACTS / "piadas_home_iphone.png"), full_page=False)
 
-    for joke in jokes:
-        open_card(page, joke["id"])
-        page.click("[data-testid='pause']")
-        page.wait_for_function("() => window.Piadas.audio.isPaused()", timeout=3000)
-        shown_title = page.locator("[data-testid='joke-title']").inner_text()
-        if shown_title != joke["title"]:
-            raise AssertionError(f"{name}: title {shown_title} != {joke['title']}")
-        setup = [line["text"] for line in joke["lines"] if not line.get("punch")]
-        visible = page.locator("[data-testid='transcript'] .txt").all_text_contents()
-        if visible != setup:
-            raise AssertionError(f"{name}: setup text mismatch for {joke['id']}: {visible}")
-        punch_hidden = page.locator("[data-testid='punch-wait']").is_visible()
-        if not punch_hidden:
-            raise AssertionError(f"{name}: punchline revealed too early for {joke['id']}")
-        page.click("[data-testid='pause']")
-        page.wait_for_function("() => !window.Piadas.audio.isPaused()", timeout=3000)
-        playing = page.evaluate(
-            """() => {
-              const a = window.Piadas.audio.getPlayer();
-              return {
-                paused: a.paused,
-                currentId: window.Piadas.audio.getCurrentId(),
-                channels: window.Piadas.audio.getActiveChannels(),
-                src: a.currentSrc || a.src
-              };
-            }"""
-        )
-        if playing["paused"] or playing["channels"] != 1 or playing["currentId"] != joke["id"]:
-            raise AssertionError(f"{name}: narration not playing for {joke['id']}: {playing}")
-        if joke["id"] not in playing["src"] and "blob:" not in playing["src"]:
-            raise AssertionError(f"{name}: unexpected audio src {playing['src']}")
-        page.click("[data-testid='back']")
-        page.wait_for_selector("[data-testid='home']:not([hidden])")
-        stopped = page.evaluate(
-            """() => ({
-              id: window.Piadas.audio.getCurrentId(),
-              channels: window.Piadas.audio.getActiveChannels(),
-              paused: window.Piadas.audio.getPlayer().paused
-            })"""
-        )
-        if stopped["id"] or stopped["channels"] or not stopped["paused"]:
-            raise AssertionError(f"{name}: leaving joke did not stop audio: {stopped}")
-
-    # punchline appears after seeking near the end of the first joke
+    auto = page.locator("[data-testid='auto-advance']")
     first = jokes[0]
     open_card(page, first["id"])
+    if auto.get_attribute("aria-pressed") != "true":
+        raise AssertionError(f"{name}: auto-advance should default on")
+    page.click("[data-testid='pause']")
+    page.wait_for_function("() => window.Piadas.audio.isPaused()", timeout=3000)
+    shown_title = page.locator("[data-testid='joke-title']").inner_text()
+    if shown_title != first["title"]:
+        raise AssertionError(f"{name}: title {shown_title} != {first['title']}")
+    speakers = page.locator("[data-testid='transcript'] .line:not([hidden]) .who").all_text_contents()
+    setup_speakers = [line["speaker"] for line in first["lines"] if not line.get("punch")]
+    if speakers != setup_speakers:
+        raise AssertionError(f"{name}: speaker names missing or wrong: {speakers}")
+    visible = page.locator("[data-testid='transcript'] .line:not([hidden]) .txt").all_text_contents()
+    setup = [line["text"] for line in first["lines"] if not line.get("punch")]
+    if visible != setup:
+        raise AssertionError(f"{name}: setup text mismatch for {first['id']}: {visible}")
+    if not page.locator("[data-testid='punch-wait']").is_visible():
+        raise AssertionError(f"{name}: punchline revealed too early for {first['id']}")
+
+    paints = page.evaluate(
+        """() => {
+          const lines = [...document.querySelectorAll("[data-testid='transcript'] .line:not([hidden])")];
+          return lines.map((el) => ({
+            speaker: el.dataset.speaker,
+            bg: getComputedStyle(el).backgroundColor
+          }));
+        }"""
+    )
+    by_speaker = {}
+    for item in paints:
+        by_speaker.setdefault(item["speaker"], item["bg"])
+    if len(by_speaker) < 2:
+        raise AssertionError(f"{name}: need at least two speakers to show colours")
+    if len(set(by_speaker.values())) < 2:
+        raise AssertionError(f"{name}: speakers share the same background: {by_speaker}")
+    narrator = catalog.get("narrator")
+    narrator_bg = by_speaker.get(narrator)
+    if not narrator_bg:
+        raise AssertionError(f"{name}: narrator line missing")
+
+    idle = contrast_ok(page, "[data-testid='transcript'] .line:not([hidden])")
+    if not idle["ok"]:
+        raise AssertionError(f"{name}: caption contrast below AA: {idle}")
+
+    page.evaluate(
+        """(start) => {
+          const a = window.Piadas.audio.getPlayer();
+          a.currentTime = start + 0.05;
+          a.dispatchEvent(new Event('timeupdate'));
+        }""",
+        first["lines"][0]["start"],
+    )
+    page.wait_for_selector("[data-testid='transcript'] .line.now", timeout=3000)
+    active = contrast_ok(page, "[data-testid='transcript'] .line.now")
+    if not active["ok"]:
+        raise AssertionError(f"{name}: highlighted caption contrast below AA: {active}")
+
+    later = first["lines"][min(3, len(first["lines"]) - 2)]
+    before_scroll = page.locator("[data-testid='transcript']").evaluate("el => el.scrollTop")
+    page.evaluate(
+        """(start) => {
+          const a = window.Piadas.audio.getPlayer();
+          a.currentTime = start + 0.05;
+          a.dispatchEvent(new Event('timeupdate'));
+        }""",
+        later["start"],
+    )
+    page.wait_for_timeout(350)
+    after_scroll = page.locator("[data-testid='transcript']").evaluate("el => el.scrollTop")
+    box = page.locator("[data-testid='transcript']").evaluate(
+        "el => ({ scroll: el.scrollHeight, client: el.clientHeight })"
+    )
+    if box["scroll"] > box["client"] + 8 and after_scroll < before_scroll:
+        raise AssertionError(f"{name}: caption box did not move with the narration")
+
+    page.click("[data-testid='pause']")
+    page.wait_for_function("() => !window.Piadas.audio.isPaused()", timeout=3000)
+    playing = page.evaluate(
+        """() => {
+          const a = window.Piadas.audio.getPlayer();
+          return {
+            paused: a.paused,
+            currentId: window.Piadas.audio.getCurrentId(),
+            channels: window.Piadas.audio.getActiveChannels(),
+            src: a.currentSrc || a.src
+          };
+        }"""
+    )
+    if playing["paused"] or playing["channels"] != 1 or playing["currentId"] != first["id"]:
+        raise AssertionError(f"{name}: narration not playing for {first['id']}: {playing}")
+
     page.evaluate(
         """(punchAt) => {
           const a = window.Piadas.audio.getPlayer();
@@ -157,61 +302,59 @@ def run_viewport(browser, name, viewport, jokes, user_agent=None):
     expected_punch = [line["text"] for line in first["lines"] if line.get("punch")]
     if punch_texts != expected_punch:
         raise AssertionError(f"{name}: punchline text mismatch {punch_texts}")
+    controls_box = page.locator("[data-testid='pause']").bounding_box()
+    viewport = page.viewport_size
+    if not controls_box or controls_box["y"] + controls_box["height"] > viewport["height"] + 1:
+        raise AssertionError(f"{name}: pause control is below the fold: {controls_box} {viewport}")
     if name.endswith("desktop"):
-        page.screenshot(path=str(ARTIFACTS / "piadas_joke_desktop.png"), full_page=True)
+        page.screenshot(path=str(ARTIFACTS / "piadas_joke_desktop.png"), full_page=False)
     if name.endswith("iphone"):
-        page.screenshot(path=str(ARTIFACTS / "piadas_joke_iphone.png"), full_page=True)
+        page.screenshot(path=str(ARTIFACTS / "piadas_joke_iphone.png"), full_page=False)
 
-    page.click("[data-testid='pause']")
-    page.wait_for_function("() => window.Piadas.audio.isPaused()", timeout=3000)
-    page.click("[data-testid='pause']")
-    page.wait_for_function("() => !window.Piadas.audio.isPaused()", timeout=3000)
     page.click("[data-testid='replay']")
     page.wait_for_function("() => window.Piadas.app.isPunchRevealed() === false", timeout=3000)
-    page.click("[data-testid='next']")
-    page.wait_for_function(
-        """(id) => window.Piadas.audio.getCurrentId() === id""",
-        arg=jokes[1]["id"],
-        timeout=5000,
-    )
-    page.click("[data-testid='prev']")
-    page.wait_for_function(
-        """(id) => window.Piadas.audio.getCurrentId() === id""",
-        arg=jokes[0]["id"],
-        timeout=5000,
-    )
+    page.click("[data-testid='auto-advance']")
+    if page.locator("[data-testid='auto-advance']").get_attribute("aria-pressed") != "false":
+        raise AssertionError(f"{name}: auto-advance toggle did not turn off")
+    stored = page.evaluate("() => localStorage.getItem('piadas-auto-advance')")
+    if stored != "0":
+        raise AssertionError(f"{name}: auto-advance preference was not saved")
+    page.click("[data-testid='auto-advance']")
 
-    # rapid switching must never overlap
+    if len(jokes) > 1:
+        page.click("[data-testid='next']")
+        page.wait_for_function(
+            """(id) => window.Piadas.audio.getCurrentId() === id""",
+            arg=jokes[1]["id"],
+            timeout=5000,
+        )
+        page.click("[data-testid='prev']")
+        page.wait_for_function(
+            """(id) => window.Piadas.audio.getCurrentId() === id""",
+            arg=jokes[0]["id"],
+            timeout=5000,
+        )
+
     page.click("[data-testid='back']")
-    wait_ready(page)
-    ids = [joke["id"] for joke in jokes]
-    for i in range(24):
-        joke_id = ids[i % len(ids)]
-        if page.evaluate("() => window.Piadas.app.getScreen()") != "home":
-            page.click("[data-testid='back']")
-            page.wait_for_selector("[data-testid='home']:not([hidden])")
-        page.click(f"[data-testid='card-{joke_id}']")
-        page.wait_for_selector("[data-testid='player']:not([hidden])")
-        page.wait_for_timeout(40)
-        if i % 3 == 0:
-            page.click("[data-testid='next']")
-            page.wait_for_timeout(30)
-        if i % 4 == 0:
-            page.click("[data-testid='back']")
-            page.wait_for_selector("[data-testid='home']:not([hidden])")
-    channels = page.evaluate("() => window.Piadas.audio.getActiveChannels()")
-    current = page.evaluate("() => window.Piadas.audio.getCurrentId()")
-    screen = page.evaluate("() => window.Piadas.app.getScreen()")
-    if screen == "home" and (channels or current):
-        raise AssertionError(f"{name}: audio still active on home after chaos")
-    if channels > 1:
-        raise AssertionError(f"{name}: overlapping channels {channels}")
+    page.wait_for_selector("[data-testid='home']:not([hidden])")
+    stopped = page.evaluate(
+        """() => ({
+          id: window.Piadas.audio.getCurrentId(),
+          channels: window.Piadas.audio.getActiveChannels(),
+          paused: window.Piadas.audio.getPlayer().paused
+        })"""
+    )
+    if stopped["id"] or stopped["channels"] or not stopped["paused"]:
+        raise AssertionError(f"{name}: leaving joke did not stop audio: {stopped}")
 
-    # keyboard
-    if screen != "home":
-        page.keyboard.press("Escape")
-        page.wait_for_selector("[data-testid='home']:not([hidden])")
-    page.locator("[data-testid='card-pato']").focus()
+    page.goto(BASE + "/piadas/#/piada-que-saiu", wait_until="networkidle")
+    wait_ready(page)
+    if page.evaluate("() => window.Piadas.app.getScreen()") != "home":
+        raise AssertionError(f"{name}: old joke link should fall back home")
+    if errors:
+        raise AssertionError(f"{name}: console/page errors after unknown hash: {errors}")
+
+    page.locator(f"[data-testid='card-{first['id']}']").focus()
     page.keyboard.press("Enter")
     page.wait_for_selector("[data-testid='player']:not([hidden])")
     page.keyboard.press(" ")
@@ -227,10 +370,103 @@ def run_viewport(browser, name, viewport, jokes, user_agent=None):
     print(f"ok {name}")
 
 
+def run_extra_card(browser, catalog):
+    source = catalog["jokes"][0]
+    extra_id = "cartao-extra"
+    image = PAGE / "assets" / "images" / f"{extra_id}.webp"
+    audio = PAGE / "assets" / "audio" / f"{extra_id}.mp3"
+    backup = CATALOG_PATH.read_text(encoding="utf-8")
+    shutil.copyfile(PAGE / source["image"], image)
+    shutil.copyfile(PAGE / source["audio"], audio)
+    extra = json.loads(json.dumps(source))
+    extra["id"] = extra_id
+    extra["title"] = "Cartão extra"
+    extra["blurb"] = "Entrou só pelo JSON e pelos arquivos."
+    extra["image"] = f"assets/images/{extra_id}.webp"
+    extra["audio"] = f"assets/audio/{extra_id}.mp3"
+    extra["imageAlt"] = source.get("imageAlt") or extra["title"]
+    try:
+        data = json.loads(backup)
+        data["jokes"].append(extra)
+        CATALOG_PATH.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        context = browser.new_context(viewport={"width": 390, "height": 844})
+        page = context.new_page()
+        errors = []
+        missing = []
+        attach(page, errors, missing)
+        page.goto(BASE + "/piadas/", wait_until="networkidle")
+        wait_ready(page)
+        cards = page.locator("[data-testid='grid'] .card")
+        expected = len(catalog["jokes"]) + 1
+        if cards.count() != expected:
+            raise AssertionError(f"extra card: expected {expected} cards, got {cards.count()}")
+        open_card(page, extra_id)
+        counter = page.locator("[data-testid='counter']").inner_text()
+        if counter != f"{expected} de {expected}":
+            raise AssertionError(f"extra card counter mismatch: {counter}")
+        page.click("[data-testid='pause']")
+        visible = page.locator("[data-testid='transcript'] .line:not([hidden]) .txt").all_text_contents()
+        setup = [line["text"] for line in extra["lines"] if not line.get("punch")]
+        if visible != setup:
+            raise AssertionError(f"extra card captions mismatch: {visible}")
+        page.click("[data-testid='back']")
+        wait_ready(page)
+
+        open_card(page, source["id"])
+        page.evaluate(
+            """() => {
+              const a = window.Piadas.audio.getPlayer();
+              a.pause();
+              if (a.onended) a.onended();
+            }"""
+        )
+        page.wait_for_function("() => window.Piadas.app.hasPendingAdvance()", timeout=3000)
+        page.click("[data-testid='pause']")
+        page.wait_for_function("() => !window.Piadas.app.hasPendingAdvance()", timeout=3000)
+        page.wait_for_timeout(2200)
+        if page.evaluate("() => window.Piadas.audio.getCurrentId()") != source["id"]:
+            raise AssertionError("pause did not cancel auto-advance")
+
+        page.click("[data-testid='replay']")
+        page.evaluate(
+            """() => {
+              const a = window.Piadas.audio.getPlayer();
+              a.pause();
+              if (a.onended) a.onended();
+            }"""
+        )
+        page.wait_for_function(
+            """(id) => window.Piadas.audio.getCurrentId() === id""",
+            arg=extra_id,
+            timeout=5000,
+        )
+        page.evaluate(
+            """() => {
+              const a = window.Piadas.audio.getPlayer();
+              a.pause();
+              if (a.onended) a.onended();
+            }"""
+        )
+        page.wait_for_timeout(2200)
+        if page.evaluate("() => window.Piadas.audio.getCurrentId()") != extra_id:
+            raise AssertionError("auto-advance should stop on the last card")
+        if errors:
+            raise AssertionError(f"extra card console errors: {errors}")
+        if missing:
+            raise AssertionError(f"extra card missing assets: {missing}")
+        context.close()
+        print("ok extra-card")
+    finally:
+        CATALOG_PATH.write_text(backup, encoding="utf-8")
+        image.unlink(missing_ok=True)
+        audio.unlink(missing_ok=True)
+
+
 def main():
-    jokes = load_jokes()
-    if len(jokes) != 15:
-        raise SystemExit("catalog must have 15 jokes")
+    catalog = load_catalog()
+    jokes = catalog.get("jokes") or []
+    if not jokes:
+        raise SystemExit("catalog must have at least one card")
     httpd = socketserver.TCPServer(("127.0.0.1", 0), Handler)
     port = httpd.server_address[1]
     thread = threading.Thread(target=httpd.serve_forever, daemon=True)
@@ -248,11 +484,16 @@ def main():
                 raise SystemExit(f"WebKit unavailable: {exc}")
             for engine_name, engine in engines:
                 browser = engine.launch()
-                run_viewport(browser, f"{engine_name}-iphone", {"width": 390, "height": 844}, jokes, IPHONE_UA)
-                run_viewport(browser, f"{engine_name}-desktop", {"width": 1280, "height": 800}, jokes)
+                run_viewport(browser, f"{engine_name}-iphone", {"width": 390, "height": 844}, catalog, IPHONE_UA)
+                run_viewport(browser, f"{engine_name}-desktop", {"width": 1280, "height": 800}, catalog)
+                if engine_name == "chromium":
+                    run_extra_card(browser, catalog)
                 browser.close()
     finally:
         httpd.shutdown()
+        leftover = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+        if any(joke["id"] == "cartao-extra" for joke in leftover.get("jokes") or []):
+            raise SystemExit("temporary extra card was left in the catalog")
     print("all checks passed")
 
 

@@ -1,1032 +1,158 @@
 {
   "title": "Hora da Piada",
+  "lead": "Toque num cartão e a história já começa.",
+  "narrator": "Narradora",
+  "autoAdvanceMs": 1800,
+  "speakers": {
+    "Narradora": {
+      "background": "#F3E0B5",
+      "color": "#2C2118",
+      "activeBackground": "#E4C57A",
+      "activeColor": "#2C2118"
+    }
+  },
+  "palette": [
+    {
+      "background": "#D4E6F5",
+      "color": "#1B2C3A",
+      "activeBackground": "#B7D4EC",
+      "activeColor": "#1B2C3A"
+    },
+    {
+      "background": "#D5EBD8",
+      "color": "#1A2E22",
+      "activeBackground": "#B5DDBB",
+      "activeColor": "#1A2E22"
+    },
+    {
+      "background": "#F6D5E3",
+      "color": "#3A1A28",
+      "activeBackground": "#EBB8CE",
+      "activeColor": "#3A1A28"
+    },
+    {
+      "background": "#E3D8F4",
+      "color": "#241A38",
+      "activeBackground": "#CDBCEA",
+      "activeColor": "#241A38"
+    },
+    {
+      "background": "#F6DFC8",
+      "color": "#3A2414",
+      "activeBackground": "#EBC49A",
+      "activeColor": "#3A2414"
+    },
+    {
+      "background": "#D2EBE7",
+      "color": "#14302C",
+      "activeBackground": "#B3DCD6",
+      "activeColor": "#14302C"
+    },
+    {
+      "background": "#F0E4A4",
+      "color": "#2C2810",
+      "activeBackground": "#E2D27A",
+      "activeColor": "#2C2810"
+    }
+  ],
   "jokes": [
     {
-      "id": "pato",
-      "title": "Não pise nos patos",
-      "blurb": "No céu tem uma regra só. E pato demais.",
-      "image": "assets/images/pato.webp",
-      "imageAlt": "Três amigas no portão dourado do céu, com vários patinhos no gramado",
-      "audio": "assets/audio/pato.mp3",
+      "id": "teste",
+      "title": "Cartão de teste",
+      "blurb": "Duas vozes, um efeito e o final guardado.",
+      "image": "assets/images/teste.webp",
+      "imageAlt": "Uma mulher com um livro e um homem contando uma história numa sala iluminada",
+      "audio": "assets/audio/teste.mp3",
       "lines": [
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "Três amigas muito queridas partiram juntas e chegaram de mãos dadas no céu.",
-          "start": 0.12,
-          "end": 4.63,
+          "text": "Esta é uma piada de teste, bem curtinha, só para conferir o palco.",
+          "start": 0.73,
+          "end": 4.575,
           "punch": false,
-          "pauseAfter": 0.28
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28,
+          "sfx": [
+            {
+              "id": "chime",
+              "when": "before",
+              "gain": 0.14
+            }
+          ]
         },
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "São Pedro, com a chave dourada, sorriu e falou bem clarinho:",
-          "start": 4.91,
-          "end": 8.44,
+          "text": "A narradora apresenta a cena, com calma, e deixa espaço para a outra voz.",
+          "start": 4.855,
+          "end": 9.395,
           "punch": false,
-          "pauseAfter": 0.22
+          "rate": "-6%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.26
         },
         {
-          "speaker": "São Pedro",
-          "voice": "pedro",
-          "text": "Meninas, aqui só tem uma regra: não pise nos patos.",
-          "start": 8.66,
-          "end": 12.528,
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "E eu entro agora, com outra voz, para a legenda mudar de cor.",
+          "start": 9.655,
+          "end": 13.45,
           "punch": false,
-          "pauseAfter": 0.35
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Elas olharam em volta e... gente, tinha pato pra todo lado. Pato no gramado, pato na nuvem, pato até na fila do cafezinho.",
-          "start": 12.878,
-          "end": 20.532,
-          "punch": false,
+          "rate": "-2%",
+          "pitch": "+0Hz",
           "pauseAfter": 0.3
         },
         {
           "speaker": "Narradora",
           "voice": "narrator",
-          "text": "A primeira, distraída, deu um passinho e pisou num pato. O pato reclamou bem alto.",
-          "start": 20.832,
-          "end": 26.164,
+          "text": "João olha para o lado, faz uma pausa e pergunta:",
+          "start": 13.75,
+          "end": 16.75,
           "punch": false,
+          "rate": "-8%",
+          "pitch": "+0Hz",
           "pauseAfter": 0.22
         },
         {
-          "speaker": "São Pedro",
-          "voice": "pedro",
-          "text": "Pronto. Castigo: você fica presa numa corrente, pela eternidade, junto deste senhor.",
-          "start": 26.384,
-          "end": 33.532,
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Qual é o final desta história?",
+          "start": 17.15,
+          "end": 18.675,
           "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "E apareceu um homem tão feio que até o pato desviou o olhar.",
-          "start": 33.732,
-          "end": 37.355,
-          "punch": false,
-          "pauseAfter": 0.32
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "A segunda ficou nervosa, olhou pro lado errado e também pisou. O pato reclamou de novo. Mesmo castigo, outro senhor igualmente difícil de encarar.",
-          "start": 37.675,
-          "end": 47.086,
-          "punch": false,
-          "pauseAfter": 0.3
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "A terceira ficou esperta. Andou na pontinha do pé. Desviou de pato de manhã, de tarde e de noite. Foram meses de cuidado.",
-          "start": 47.386,
-          "end": 55.83,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Um belo dia, São Pedro aparece com um homem lindo, daqueles de novela, e acorrenta os dois.",
-          "start": 56.11,
-          "end": 61.551,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Terceira amiga",
-          "voice": "moca",
-          "text": "Ué... o que eu fiz pra merecer isso?",
-          "start": 61.771,
-          "end": 63.708,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O rapaz suspirou, olhou pro céu e respondeu:",
-          "start": 63.988,
-          "end": 66.701,
-          "punch": false,
+          "rate": "-4%",
+          "pitch": "+2Hz",
+          "pauseBefore": 0.18,
           "pauseAfter": 0.55
         },
         {
-          "speaker": "Rapaz",
-          "voice": "antonio",
-          "text": "Você eu não sei...",
-          "start": 67.251,
-          "end": 68.338,
-          "punch": true,
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O final fica guardado até a hora certa.",
+          "start": 19.225,
+          "end": 21.622,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+1Hz",
           "pauseAfter": 0.7
         },
         {
-          "speaker": "Rapaz",
+          "speaker": "João",
           "voice": "antonio",
-          "text": "mas eu pisei num pato.",
-          "start": 69.038,
-          "end": 70.366,
+          "text": "O final é este: o cartão funcionou!",
+          "start": 22.522,
+          "end": 25.057,
           "punch": true,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "pauseBefore": 0.2,
           "pauseAfter": 0.35
         }
       ],
-      "punchAt": 67.251,
-      "duration": 72.642,
-      "laughAt": 70.896
-    },
-    {
-      "id": "baralho",
-      "title": "O baralho de trinta centímetros",
-      "blurb": "Um baralho enorme, uma lâmpada e um pedido no boteco.",
-      "image": "assets/images/baralho.webp",
-      "imageAlt": "Homem no boteco mostrando um baralho bem alto, com uma lâmpada mágica no balcão",
-      "audio": "assets/audio/baralho.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Um homem entra no boteco com um baralho enorme, de uns trinta centímetros, e coloca em cima do balcão.",
-          "start": 0.12,
-          "end": 6.322,
-          "punch": false,
-          "pauseAfter": 0.25
-        },
-        {
-          "speaker": "Freguês",
-          "voice": "antonio",
-          "text": "Boa noite! Esse baralho aqui foi um gênio da lâmpada que me deu.",
-          "start": 6.572,
-          "end": 11.668,
-          "punch": false,
-          "speak": "Boa noite! Esse baralho aqui foi um gênio, da lâmpada, que me deu.",
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O dono do bar arregala os olhos, pega a lâmpada, esfrega com vontade e pede:",
-          "start": 11.888,
-          "end": 16.766,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Dono do bar",
-          "voice": "garcom",
-          "text": "Gênio, eu quero um milhão em notas!",
-          "start": 16.966,
-          "end": 19.322,
-          "punch": false,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Na hora, o boteco inteiro se enche de bota. Bota no chão, bota na mesa, bota até dentro do copo.",
-          "start": 19.722,
-          "end": 25.988,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Dono do bar",
-          "voice": "garcom",
-          "text": "Uai, esse gênio é surdo?",
-          "start": 26.268,
-          "end": 28.03,
-          "punch": false,
-          "pauseAfter": 0.5
-        },
-        {
-          "speaker": "Freguês",
-          "voice": "antonio",
-          "text": "Claro!",
-          "start": 28.53,
-          "end": 28.985,
-          "punch": true,
-          "pauseAfter": 0.45
-        },
-        {
-          "speaker": "Freguês",
-          "voice": "antonio",
-          "text": "Ou você acha que eu pedi um baralho de trinta centímetros?",
-          "start": 29.585,
-          "end": 33.059,
-          "punch": true,
-          "speak": "Ou você acha que eu pedi um... baralho de trinta centímetros?",
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 28.53,
-      "duration": 35.335,
-      "laughAt": 33.589
-    },
-    {
-      "id": "papagaio",
-      "title": "O papagaio no freezer",
-      "blurb": "Um papagaio folgado e um freezer que resolve conversa.",
-      "image": "assets/images/papagaio.webp",
-      "imageAlt": "Papagaio verde numa cozinha, ao lado de um freezer soltando vapor gelado",
-      "audio": "assets/audio/papagaio.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Um homem comprou um papagaio falante, lindo, verde, de bico amarelo.",
-          "start": 0.12,
-          "end": 4.199,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "No primeiro dia, o papagaio olhou pro dono e disparou:",
-          "start": 4.419,
-          "end": 7.788,
-          "punch": false,
-          "pauseAfter": 0.18
-        },
-        {
-          "speaker": "Papagaio",
-          "voice": "papagaio",
-          "text": "Você é muito atrevido, hein? E esse cabelo então? Tá um ninho!",
-          "start": 7.968,
-          "end": 11.431,
-          "punch": false,
-          "pauseAfter": 0.25
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O homem respirou fundo. No segundo dia, a mesma coisa. No terceiro, ele perdeu a paciência, abriu o freezer e colocou o papagaio lá dentro.",
-          "start": 11.681,
-          "end": 20.673,
-          "punch": false,
-          "pauseAfter": 0.3
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Passou um minutinho. Ele abriu a porta, com o coração mole.",
-          "start": 20.973,
-          "end": 24.498,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Papagaio",
-          "voice": "papagaio",
-          "text": "Desculpa, tá? Eu nunca mais falo assim.",
-          "start": 24.718,
-          "end": 27.038,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O homem sorriu, aliviado. Aí o papagaio inclinou a cabecinha e perguntou:",
-          "start": 27.238,
-          "end": 32.23,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Papagaio",
-          "voice": "papagaio",
-          "text": "Mas... o que foi que o frango fez?",
-          "start": 32.78,
-          "end": 34.668,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 32.78,
-      "duration": 36.944,
-      "laughAt": 35.198
-    },
-    {
-      "id": "sopa",
-      "title": "Mosca na sopa",
-      "blurb": "Um rei minúsculo no prato e um garçom discreto.",
-      "image": "assets/images/sopa.webp",
-      "imageAlt": "Cliente assustado aponta para uma mosquinha sentada na sopa, enquanto o garçom pede silêncio",
-      "audio": "assets/audio/sopa.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "No restaurante chique, o cliente prova a sopa, arregala os olhos e chama o garçom.",
-          "start": 0.12,
-          "end": 5.257,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Cliente",
-          "voice": "antonio",
-          "text": "Garçom! Tem uma mosca na minha sopa!",
-          "start": 5.477,
-          "end": 8.732,
-          "punch": false,
-          "pauseAfter": 0.45
-        },
-        {
-          "speaker": "Garçom",
-          "voice": "garcom",
-          "text": "Fala baixo, por favor...",
-          "start": 9.182,
-          "end": 10.769,
-          "punch": true,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Garçom",
-          "voice": "garcom",
-          "text": "senão todo mundo vai querer.",
-          "start": 11.169,
-          "end": 12.837,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 9.182,
-      "duration": 15.113,
-      "laughAt": 13.367
-    },
-    {
-      "id": "proximo",
-      "title": "Próximo!",
-      "blurb": "Uma consulta rápida demais para quem se sente invisível.",
-      "image": "assets/images/proximo.webp",
-      "imageAlt": "Paciente conversa no consultório enquanto a médica já se vira para a porta",
-      "audio": "assets/audio/proximo.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "A paciente entra no consultório, já sentada, e fala com a voz miúda:",
-          "start": 0.12,
-          "end": 4.381,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Paciente",
-          "voice": "moca",
-          "text": "Doutora, eu tenho a impressão de que ninguém me escuta. Parece que eu sou invisível.",
-          "start": 4.581,
-          "end": 9.152,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Médica",
-          "voice": "narrator",
-          "text": "Próximo!",
-          "start": 9.702,
-          "end": 10.25,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 9.702,
-      "duration": 12.526,
-      "laughAt": 10.78
-    },
-    {
-      "id": "peixes",
-      "title": "Quem troca a água",
-      "blurb": "Dois peixinhos pensativos dentro do aquário.",
-      "image": "assets/images/peixes.webp",
-      "imageAlt": "Dois peixinhos dourados se olham dentro de um aquário redondo na janela",
-      "audio": "assets/audio/peixes.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Dois peixinhos nadavam quietinhos no aquário da sala.",
-          "start": 0.12,
-          "end": 3.333,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Peixinho menor",
-          "voice": "moca",
-          "text": "Amigo, você acredita em alguma coisa maior que a gente?",
-          "start": 3.553,
-          "end": 7.039,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Peixinho maior",
-          "voice": "antonio",
-          "text": "Acredito, sim.",
-          "start": 7.319,
-          "end": 8.564,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Peixinho menor",
-          "voice": "moca",
-          "text": "E por quê?",
-          "start": 8.784,
-          "end": 9.379,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Peixinho maior",
-          "voice": "antonio",
-          "text": "Ora... quem você acha que troca a nossa água?",
-          "start": 9.929,
-          "end": 12.583,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 9.929,
-      "duration": 14.859,
-      "laughAt": 13.113
-    },
-    {
-      "id": "geladeira",
-      "title": "Elefante na geladeira",
-      "blurb": "Uma charada de cozinha com visita grandona.",
-      "image": "assets/images/geladeira.webp",
-      "imageAlt": "Elefantinho simpático ao lado de uma geladeira pequena, com uma girafa espiando a porta",
-      "audio": "assets/audio/geladeira.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Vamos de charada de cozinha. Como é que se coloca um elefante na geladeira?",
-          "start": 0.12,
-          "end": 4.837,
-          "punch": false,
-          "pauseAfter": 0.7
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Abre a porta, põe o elefante e fecha a porta.",
-          "start": 5.537,
-          "end": 8.241,
-          "punch": false,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Tá. E como é que se coloca uma girafa na geladeira?",
-          "start": 8.641,
-          "end": 11.979,
-          "punch": false,
-          "pauseAfter": 0.7
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Abre a porta...",
-          "start": 12.679,
-          "end": 13.545,
-          "punch": true,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "tira o elefante, põe a girafa e fecha a porta.",
-          "start": 13.825,
-          "end": 16.648,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 12.679,
-      "duration": 18.924,
-      "laughAt": 17.178
-    },
-    {
-      "id": "memoria",
-      "title": "Remédio pra memória",
-      "blurb": "Na farmácia, o pedido some no meio do caminho.",
-      "image": "assets/images/memoria.webp",
-      "imageAlt": "Cliente pensativa no balcão da farmácia enquanto a farmacêutica segura um pacotinho",
-      "audio": "assets/audio/memoria.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "A cliente entra na farmácia, coça a cabeça e pergunta:",
-          "start": 0.12,
-          "end": 3.514,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Cliente",
-          "voice": "moca",
-          "text": "Bom dia! Vocês têm alguma coisa pra memória?",
-          "start": 3.714,
-          "end": 6.632,
-          "punch": false,
-          "pauseAfter": 0.5
-        },
-        {
-          "speaker": "Farmacêutica",
-          "voice": "narrator",
-          "text": "Temos, sim. Mas a senhora vai ter que lembrar",
-          "start": 7.132,
-          "end": 10.021,
-          "punch": true,
-          "pauseAfter": 0.35
-        },
-        {
-          "speaker": "Farmacêutica",
-          "voice": "narrator",
-          "text": "de voltar aqui pra buscar.",
-          "start": 10.371,
-          "end": 11.887,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 7.132,
-      "duration": 14.163,
-      "laughAt": 12.417
-    },
-    {
-      "id": "nadar",
-      "title": "Eu também não sei nadar",
-      "blurb": "Dois banhistas, um pedido de socorro e muita sinceridade.",
-      "image": "assets/images/nadar.webp",
-      "imageAlt": "Uma criança chama ajuda no lago enquanto a outra flutua tranquila de costas",
-      "audio": "assets/audio/nadar.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "No lago, um menino bate os braços e grita:",
-          "start": 0.12,
-          "end": 2.791,
-          "punch": false,
-          "pauseAfter": 0.18
-        },
-        {
-          "speaker": "Menino",
-          "voice": "crianca",
-          "text": "Socorro! Eu não sei nadar!",
-          "start": 2.971,
-          "end": 4.758,
-          "punch": false,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O amigo, boiando de boa ao lado, responde com a maior calma:",
-          "start": 5.158,
-          "end": 8.925,
-          "punch": false,
-          "pauseAfter": 0.5
-        },
-        {
-          "speaker": "Amigo",
-          "voice": "antonio",
-          "text": "Eu também não sei...",
-          "start": 9.425,
-          "end": 10.527,
-          "punch": true,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Amigo",
-          "voice": "antonio",
-          "text": "e não tô gritando.",
-          "start": 10.927,
-          "end": 12.059,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 9.425,
-      "duration": 14.335,
-      "laughAt": 12.589
-    },
-    {
-      "id": "urso",
-      "title": "O urso no bar",
-      "blurb": "Um cliente educado, um preço salgado e uma surpresa.",
-      "image": "assets/images/urso.webp",
-      "imageAlt": "Urso simpático sentado no balcão enquanto o bartender guaxinim se espanta",
-      "audio": "assets/audio/urso.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Um urso entra no bar, senta no banquinho e pede com educação:",
-          "start": 0.12,
-          "end": 4.009,
-          "punch": false,
-          "pauseAfter": 0.18
-        },
-        {
-          "speaker": "Urso",
-          "voice": "urso",
-          "text": "Uma cerveja, por favor.",
-          "start": 4.189,
-          "end": 6.069,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O guaxinim do balcão serve, o urso paga e vai embora quietinho.",
-          "start": 6.289,
-          "end": 10.296,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Guaxinim",
-          "voice": "garcom",
-          "text": "Gente... eu nunca tinha visto um urso falante!",
-          "start": 10.516,
-          "end": 13.51,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "No dia seguinte o urso volta. O guaxinim não se aguenta:",
-          "start": 14.06,
-          "end": 17.812,
-          "punch": false,
-          "pauseAfter": 0.18
-        },
-        {
-          "speaker": "Guaxinim",
-          "voice": "garcom",
-          "text": "Como é que um urso aprendeu a falar?",
-          "start": 17.992,
-          "end": 20.037,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Urso",
-          "voice": "urso",
-          "text": "Com esses preços...",
-          "start": 20.587,
-          "end": 21.821,
-          "punch": true,
-          "pauseAfter": 0.45
-        },
-        {
-          "speaker": "Urso",
-          "voice": "urso",
-          "text": "qualquer um aprende a reclamar.",
-          "start": 22.271,
-          "end": 23.983,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 20.587,
-      "duration": 26.259,
-      "laughAt": 24.513
-    },
-    {
-      "id": "cavalo",
-      "title": "O cavalo no bar",
-      "blurb": "Um freguês de crina e uma pergunta no balcão.",
-      "image": "assets/images/cavalo.webp",
-      "imageAlt": "Cavalo sentado no banquinho do bar, conversando com o bartender",
-      "audio": "assets/audio/cavalo.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Um cavalo entra no bar, sobe no banquinho e pede um suco.",
-          "start": 0.12,
-          "end": 3.661,
-          "punch": false,
-          "pauseAfter": 0.22
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O bartender, curioso, apoia os cotovelos no balcão e pergunta:",
-          "start": 3.881,
-          "end": 8.074,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Bartender",
-          "voice": "garcom",
-          "text": "Por que essa cara tão comprida, amigo?",
-          "start": 8.274,
-          "end": 10.507,
-          "punch": false,
-          "pauseAfter": 0.6
-        },
-        {
-          "speaker": "Cavalo",
-          "voice": "cavalo",
-          "text": "Ué...",
-          "start": 11.107,
-          "end": 11.442,
-          "punch": true,
-          "pauseAfter": 0.45
-        },
-        {
-          "speaker": "Cavalo",
-          "voice": "cavalo",
-          "text": "eu sou um cavalo.",
-          "start": 11.892,
-          "end": 13.127,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 11.107,
-      "duration": 15.403,
-      "laughAt": 13.657
-    },
-    {
-      "id": "wifi",
-      "title": "A senha da internet",
-      "blurb": "Dois amigos, um notebook e uma senha impossível.",
-      "image": "assets/images/wifi.webp",
-      "imageAlt": "Dois amigos no sofá tentam conectar o notebook, com o sinal de internet brilhando acima",
-      "audio": "assets/audio/wifi.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Dois amigos tentam conectar o notebook na casa nova.",
-          "start": 0.12,
-          "end": 3.474,
-          "punch": false,
-          "speak": "Dois amigos tentam conectar o notebook na casa nova.",
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Amigo",
-          "voice": "antonio",
-          "text": "Qual é a senha do Wi-Fi?",
-          "start": 3.674,
-          "end": 5.108,
-          "punch": false,
-          "speak": "Qual é a senha do uai fai?",
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Dono da casa",
-          "voice": "garcom",
-          "text": "Tem que colocar a senha.",
-          "start": 5.388,
-          "end": 6.575,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Amigo",
-          "voice": "antonio",
-          "text": "Tá, mas qual é a senha?",
-          "start": 6.855,
-          "end": 8.483,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Dono da casa",
-          "voice": "garcom",
-          "text": "Eu já falei: tem que colocar a senha.",
-          "start": 8.763,
-          "end": 10.987,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Amigo",
-          "voice": "antonio",
-          "text": "Você tá de brincadeira?",
-          "start": 11.267,
-          "end": 12.564,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Dono da casa",
-          "voice": "garcom",
-          "text": "Não! O nome da rede é visita.",
-          "start": 13.114,
-          "end": 15.877,
-          "punch": true,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Dono da casa",
-          "voice": "garcom",
-          "text": "E a senha é... tem que colocar a senha.",
-          "start": 16.157,
-          "end": 18.514,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 13.114,
-      "duration": 20.79,
-      "laughAt": 19.044
-    },
-    {
-      "id": "placa",
-      "title": "A placa da escola",
-      "blurb": "Um atraso no trabalho e uma justificativa caprichada.",
-      "image": "assets/images/placa.webp",
-      "imageAlt": "Motorista dirige com calma perto da escola enquanto o chefe espera na porta olhando o relógio",
-      "audio": "assets/audio/placa.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O funcionário chega atrasado de novo. O chefe cruza os braços:",
-          "start": 0.12,
-          "end": 4.428,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Chefe",
-          "voice": "garcom",
-          "text": "De novo atrasado? Qual é a desculpa de hoje?",
-          "start": 4.628,
-          "end": 8.171,
-          "punch": false,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Funcionário",
-          "voice": "antonio",
-          "text": "Chefe, eu cheguei o mais rápido que pude...",
-          "start": 8.571,
-          "end": 11.031,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Funcionário",
-          "voice": "antonio",
-          "text": "mas na rua da escola a placa mandava ir bem devagar.",
-          "start": 11.311,
-          "end": 14.318,
-          "punch": false,
-          "pauseAfter": 0.55
-        },
-        {
-          "speaker": "Chefe",
-          "voice": "garcom",
-          "text": "E você obedeceu a placa?",
-          "start": 14.868,
-          "end": 16.33,
-          "punch": false,
-          "pauseAfter": 0.5
-        },
-        {
-          "speaker": "Funcionário",
-          "voice": "antonio",
-          "text": "Obedeci.",
-          "start": 16.83,
-          "end": 17.515,
-          "punch": true,
-          "pauseAfter": 0.35
-        },
-        {
-          "speaker": "Funcionário",
-          "voice": "antonio",
-          "text": "Tinha criança olhando. E eu não quis dar mau exemplo, nem multa.",
-          "start": 17.865,
-          "end": 22.569,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 16.83,
-      "duration": 24.845,
-      "laughAt": 23.099
-    },
-    {
-      "id": "livro",
-      "title": "O livro de matemática",
-      "blurb": "Um livro triste na escrivaninha, cheio de sentimento.",
-      "image": "assets/images/livro.webp",
-      "imageAlt": "Livro de matemática com carinha triste, abraçado, em cima da escrivaninha",
-      "audio": "assets/audio/livro.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Por que o livro de matemática estava tão triste?",
-          "start": 0.12,
-          "end": 3.005,
-          "punch": false,
-          "pauseAfter": 0.75
-        },
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "Porque ele tinha muitos problemas.",
-          "start": 3.755,
-          "end": 5.609,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 3.755,
-      "duration": 7.885,
-      "laughAt": 6.139
-    },
-    {
-      "id": "computador",
-      "title": "O computador no médico",
-      "blurb": "Uma consulta diferente, com termômetro e estetoscópio.",
-      "image": "assets/images/computador.webp",
-      "imageAlt": "Computador com carinha de doente no consultório, enquanto a médica usa o estetoscópio",
-      "audio": "assets/audio/computador.mp3",
-      "lines": [
-        {
-          "speaker": "Narradora",
-          "voice": "narrator",
-          "text": "O computador chega ao consultório, meio murcho, e a médica pergunta:",
-          "start": 0.12,
-          "end": 4.393,
-          "punch": false,
-          "pauseAfter": 0.2
-        },
-        {
-          "speaker": "Médica",
-          "voice": "moca",
-          "text": "O que você está sentindo?",
-          "start": 4.593,
-          "end": 5.988,
-          "punch": false,
-          "pauseAfter": 0.28
-        },
-        {
-          "speaker": "Computador",
-          "voice": "pc",
-          "text": "Doutora, acho que eu peguei um vírus.",
-          "start": 6.268,
-          "end": 8.488,
-          "punch": false,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Médica",
-          "voice": "moca",
-          "text": "Hum. E desde quando?",
-          "start": 8.888,
-          "end": 10.496,
-          "punch": false,
-          "pauseAfter": 0.5
-        },
-        {
-          "speaker": "Computador",
-          "voice": "pc",
-          "text": "Desde que eu abri aquele anexo...",
-          "start": 10.996,
-          "end": 12.8,
-          "punch": true,
-          "pauseAfter": 0.4
-        },
-        {
-          "speaker": "Computador",
-          "voice": "pc",
-          "text": "que prometia foto de gatinho.",
-          "start": 13.2,
-          "end": 14.751,
-          "punch": true,
-          "pauseAfter": 0.35
-        }
-      ],
-      "punchAt": 10.996,
-      "duration": 17.027,
-      "laughAt": 15.281
+      "punchAt": 22.522,
+      "duration": 26.937
     }
   ]
 }

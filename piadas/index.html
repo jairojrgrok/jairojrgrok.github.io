@@ -15,7 +15,7 @@
     <header class="hero" id="hero">
       <p class="kicker">Um presente em voz alta</p>
       <h1>Hora da Piada</h1>
-      <p class="lead">Quinze piadas pra ouvir, rir e contar de novo. Toque num cartão e a história já começa.</p>
+      <p class="lead" id="lead" data-testid="lead">Toque num cartão e a história já começa.</p>
     </header>
 
     <main id="conteudo">
@@ -26,7 +26,7 @@
       <section id="player" class="player" data-testid="player" hidden aria-live="polite">
         <div class="player-bar">
           <button type="button" class="ghost" id="btn-back" data-testid="back">Voltar às piadas</button>
-          <p class="counter" id="counter" data-testid="counter">1 de 15</p>
+          <p class="counter" id="counter" data-testid="counter"></p>
         </div>
         <article class="stage">
           <img id="joke-image" class="joke-image" alt="" width="800" height="800">
@@ -34,7 +34,9 @@
             <h2 id="joke-title" data-testid="joke-title"></h2>
             <p class="hint" id="status" data-testid="status">Preparando a narração…</p>
             <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
-            <div id="transcript" class="transcript" data-testid="transcript"></div>
+            <div class="caption-shell">
+              <div id="transcript" class="transcript" data-testid="transcript" tabindex="0" aria-label="Legendas da piada"></div>
+            </div>
             <p class="punch-wait" id="punch-wait" data-testid="punch-wait">O final fica guardado até a hora certa.</p>
           </div>
         </article>
@@ -44,6 +46,7 @@
           <button type="button" id="btn-replay" data-testid="replay">Ouvir de novo</button>
           <button type="button" id="btn-next" data-testid="next">Próxima</button>
         </div>
+        <button type="button" class="auto-toggle" id="btn-auto" data-testid="auto-advance" aria-pressed="true">Avanço automático: ligado</button>
       </section>
     </main>
   </div>
