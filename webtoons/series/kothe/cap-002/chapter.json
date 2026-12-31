@@ -1,0 +1,39 @@
+{
+  "number": 2,
+  "title": "A Lanterna Baixa",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "img/01.webp",
+      "alt": "Uma lanterna baixa iluminando pedras úmidas num vale de brasa.",
+      "layout": "full"
+    },
+    {
+      "type": "text",
+      "text": "A descida era curta e, ainda assim, parecia durar a noite inteira. Cada degrau devolvia um eco que o vale engolia antes de chegar ao fundo."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Se a luz apagar, não corra — disse alguém atrás dele. — O escuro daqui conhece pressa."
+    },
+    {
+      "type": "emphasis",
+      "text": "Kothe não se virou."
+    },
+    {
+      "type": "image",
+      "src": "img/02.webp",
+      "alt": "Um vão de pedra com luz quente saindo de uma porta baixa.",
+      "layout": "panel",
+      "caption": "A porta não tinha fechadura. Tinha espera."
+    },
+    {
+      "type": "text",
+      "text": "No fim da trilha havia uma porta baixa, entreaberta, e o cheiro de cera queimada. Ele baixou a lanterna, como quem pede licença a uma casa que ainda não escolheu o próprio nome."
+    },
+    {
+      "type": "end",
+      "text": "Fim do Capítulo 2"
+    }
+  ]
+}
