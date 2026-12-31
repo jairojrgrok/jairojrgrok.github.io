@@ -1,157 +1,354 @@
 {
   "number": 1,
-  "title": "O Peso do Silêncio",
+  "title": "A Sétima Linha",
   "blocks": [
     {
-      "type": "image",
-      "src": "img/01.webp",
-      "alt": "Estilo webtoon dark fantasy, iluminação dramática. Uma sala de aula comum no Japão sendo engolida por um círculo mágico gigante de luz dourada e azulada gravado no chão. Alunos assustados cobrindo o rosto com os braços. No fundo, perto da janela, um jovem de cabelos escuros e olhar calmo (Kothe) observa a luz sem entrar em pânico.",
-      "layout": "hero"
-    },
-    {
-      "type": "emphasis",
-      "text": "Ninguém avisa quando o mundo que você conhece vai acabar."
+      "type": "text",
+      "text": "A luz da tarde cortava a sala de aula do terceiro ano em fatias alaranjadas, fazendo a poeira de giz dançar no ar. Sentado na penúltima carteira da fileira da janela, Kothe apoiava o queixo na mão esquerda enquanto o professor desenhava equações no quadro. Ele já havia resolvido o problema de cabeça cinco minutos antes, mas não levantou a mão."
     },
     {
       "type": "text",
-      "text": "Num segundo, o zumbido preguiçoso do ventilador da sala de aula e a voz monótona do professor eram tudo o que existia."
+      "text": "Na fileira do meio, Renji ria baixo com os amigos do clube de atletismo, exibindo a confiança natural de quem sempre teve o mundo aplaudindo seus passos. Um pouco à frente, Ayaka anotava tudo com uma caligrafia impecável, cercada por colegas que a adoravam. Kothe os observava em silêncio, analisando a postura, o ritmo da respiração, a facilidade com que ocupavam espaço. Eu conseguiria correr tão rápido quanto ele se treinasse. Conseguiria gabaritar essa prova sem esforço. O pensamento não vinha carregado de inveja, apenas de uma constatação fria e antiga. Desde que o pai fora embora, anos atrás, Kothe aprendera que chamar atenção dava trabalho demais — e que o silêncio era um escudo muito mais confortável."
+    },
+    {
+      "type": "image",
+      "src": "img/01.webp",
+      "alt": "Sala de aula do terceiro ano na luz alaranjada da tarde. Kothe apoia o queixo na mão esquerda junto à janela, enquanto Renji ri com os amigos e Ayaka anota no caderno.",
+      "layout": "hero"
+    },
+    {
+      "type": "text",
+      "text": "Foi então que o som do giz parou."
+    },
+    {
+      "type": "text",
+      "text": "O ar da sala ficou subitamente pesado, como antes de uma tempestade elétrica. Kothe piscou, e antes mesmo que pudesse reagir, linhas geométricas de um azul prateado rasgaram o piso de madeira sob suas carteiras. Alguém gritou. Renji tentou se levantar, derrubando a cadeira. A luz explodiu de baixo para cima, engolindo o cheiro de papel, o calor da tarde e o próprio chão sob os pés deles."
     },
     {
       "type": "image",
       "src": "img/02.webp",
-      "alt": "Sala de aula comum no Japão, antes do clarão: ventilador girando, professor no quadro, alunos sonolentos e Kothe quieto junto à janela.",
-      "layout": "panel"
+      "alt": "Linhas geométricas de um azul prateado rasgam o piso de madeira da sala. Renji tenta se levantar e derruba a cadeira, enquanto Kothe permanece de pé, calmo, com as mãos nos bolsos.",
+      "layout": "full"
     },
     {
       "type": "text",
-      "text": "No seguinte, o chão desapareceu sob um clarão branco e dourado que arrancou o ar dos pulmões de toda a turma. Não houve som de explosão — apenas um puxão violento no estômago, como cair de um prédio alto no escuro."
+      "text": "Quando a claridade cedeu, o primeiro choque foi o frio."
+    },
+    {
+      "type": "text",
+      "text": "Kothe abriu os olhos e sentiu mármore polido sob as palmas das mãos. O teto acima não era mais o forro branco da escola, mas abóbadas de pedra altíssimas, sustentadas por pilares esculpidos onde cristais azuis flutuavam, banhando o salão em uma luz firme e artificial. O ar cheirava a incenso, cera antiga e ozônio."
     },
     {
       "type": "image",
       "src": "img/03.webp",
-      "alt": "Um clarão branco e dourado apaga o chão da sala e puxa a turma para baixo, como uma queda no escuro, sem fogo de explosão.",
+      "alt": "Salão de mármore com abóbadas altíssimas e cristais azuis flutuando junto aos pilares esculpidos. Sacerdotes de túnica branca bordada a ouro baixam os cajados diante dos alunos ajoelhados.",
       "layout": "full"
     },
     {
       "type": "text",
-      "text": "Quando a luz cedeu, o cheiro de giz e asfalto molhado tinha sido substituído por incenso pesado, pedra fria e ozônio."
+      "text": "Ao redor dele, seus vinte e oito colegas tossiam, gemiam ou olhavam em pânico para os próprios uniformes escolares. À frente deles, um círculo de homens e mulheres em túnicas brancas bordadas a ouro baixava os cajados, alguns ofegando de exaustão. Mais adiante, no topo de uma escadaria curta, havia um trono."
     },
     {
       "type": "text",
-      "text": "Estávamos ajoelhados sobre um piso de mármore branco, cercados por colunas altíssimas e vitrais que filtravam uma luz pálida demais para ser o sol de Tóquio. Ao nosso redor, dezenas de homens vestidos com mantos cinzentos da Igreja e armaduras prateadas da guarda real apontavam lanças e cajados em silêncio absoluto."
+      "text": "Um homem de meia-idade, barba bem aparada e coroa de prata ergueu-se com uma solenidade ensaiada. Ao seu lado, guardas em armaduras completas repousavam as mãos nos punhos das espadas — não em ameaça direta, mas em prontidão absoluta."
     },
     {
       "type": "image",
       "src": "img/04.webp",
-      "alt": "Após a luz, os colegas ajoelham no mármore branco, cercados por incenso, vitrais pálidos, homens de manto cinzento e guardas de armadura prateada com lanças e cajados.",
+      "alt": "O Rei Aldric, de barba aparada e coroa de prata, ergue-se do trono. Ao lado dele, guardas de armadura completa repousam as mãos nos punhos das espadas.",
       "layout": "full"
     },
     {
       "type": "dialogue",
-      "text": "— Sejam bem-vindos, Heróis de Outro Mundo — ecoou uma voz grave vinda do alto da escadaria."
+      "text": "— Bem-vindos, jovens de outro mundo — a voz do rei ecoou pelo salão com uma clareza estranha, traduzida diretamente na mente de todos, embora os lábios dele se movessem em um idioma desconhecido. — Eu sou Aldric, Rei de Aurelia. Perdoem a brusquidão do chamado, mas Vaelor enfrenta sua hora mais sombria. A raça demoníaca despertou além das montanhas do norte, e apenas almas invocadas de fora da nossa Trama possuem o potencial para deter a calamidade."
+    },
+    {
+      "type": "text",
+      "text": "Enquanto alguns alunos começavam a chorar e outros murmuravam em choque, a mente de Kothe já estava trabalhando em alta velocidade. Tradução automática. Magia de invocação. Reino humano contra demônios. Ele passou os olhos discretamente pelos guardas, pela qualidade do tecido das vestes dos sacerdotes e pelas expressões contidas dos nobres nas galerias superiores. Isso não é um sonho. E eles não nos trouxeram aqui por bondade."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Antes que sejam acomodados e instruídos — continuou o Rei Aldric, fazendo um gesto para um sacerdote idoso que carregava uma almofada de veludo —, precisamos conhecer as bênçãos que a Trama concedeu a cada um de vocês. Aproximem-se do Cristal de Afinidade, um por um."
+    },
+    {
+      "type": "text",
+      "text": "Um cristal translúcido, do tamanho de um punho fechado, flutuou acima do pedestal no centro do salão."
     },
     {
       "type": "image",
       "src": "img/05.webp",
-      "alt": "Salão medieval monumental em Aurelia. No topo de uma escadaria de mármore, o Grão-Chanceler (homem mais velho, expressão fria, mantos luxuosos) e sacerdotes da Torre Cinzenta observam de cima um grupo de jovens japoneses confusos ajoelhados no centro de um círculo rúnico que ainda brilha fraco.",
-      "layout": "full"
+      "alt": "Um cristal translúcido flutua acima do pedestal no centro do salão, observado pelos alunos e pelos sacerdotes.",
+      "layout": "panel"
     },
     {
       "type": "text",
-      "text": "Não demorou cinco minutos para eu entender que não éramos salvadores. Éramos ferramentas."
-    },
-    {
-      "type": "text",
-      "text": "O discurso sobre a guerra no norte contra o Império, os generais inimigos que esmagavam a fronteira e a \"bênção sagrada\" da invocação era bonito demais para ser verdade. Enquanto meus colegas — gente que eu via todo dia nos corredores, como Takumi, Renji e Sora — choravam, faziam perguntas desesperadas ou se empolgavam com a ideia de ganhar magia, eu fiquei quieto no fundo do grupo, observando os olhos do Grão-Chanceler."
-    },
-    {
-      "type": "text",
-      "text": "Ele não olhava para nós como quem recebe aliados. Olhava como um mercador avaliando gado novo."
-    },
-    {
-      "type": "text",
-      "text": "Logo vieram os cristais de avaliação. Um por um, meus colegas encostaram a mão na pedra translúcida. Luzes douradas, vermelhas e verdes explodiram pelo salão: Espadachim Sagrado, Alquimista, Artífice de Campo, Mago Elemental. A cada classe rara que aparecia, os sacerdotes da Torre Cinzenta anotavam nomes com sorrisos satisfeitos."
+      "text": "Renji foi o primeiro a dar um passo à frente, movido por aquela mistura de coragem e necessidade de protagonismo. Assim que sua mão tocou a superfície fria, o cristal explodiu em um dourado ofuscante que fez os sacerdotes caírem de joelhos."
     },
     {
       "type": "image",
       "src": "img/06.webp",
-      "alt": "Colegas encostam a mão em cristais translúcidos; luzes douradas, vermelhas e verdes explodem no salão enquanto sacerdotes da Torre Cinzenta observam, satisfeitos.",
+      "alt": "Renji toca o cristal e a pedra explode em um dourado ofuscante. Os sacerdotes caem de joelhos, e o rei observa do trono.",
       "layout": "full"
     },
     {
-      "type": "emphasis",
-      "text": "Quando chegou a minha vez, o salão inteiro esfriou."
+      "type": "dialogue",
+      "text": "— Herói! — gritou o avaliador real, a voz tremendo de euforia. — Um verdadeiro Herói! Os céus nos abençoaram!"
+    },
+    {
+      "type": "text",
+      "text": "O salão inteiro irrompeu em murmúrios exaltados. Logo depois, Ayaka tocou o cristal e uma luz branca, quente e serena envolveu o pedestal. Santa. Mais dois colegas despertaram classes raras — um Cavaleiro Sagrado e uma Arquimaga. A cada anúncio grandioso, o sorriso do Rei Aldric se alargava, e os nobres nas sacadas trocavam olhares satisfeitos."
     },
     {
       "type": "image",
       "src": "img/07.webp",
-      "alt": "A mão de Kothe encostada em um cristal de avaliação mágico. Em vez de brilhar em cores vivas, o cristal racha por dentro e emite uma fumaça escura e silenciosa, quase transparente. Os olhos de Kothe permanecem frios e serenos enquanto o sacerdote ao lado recua com expressão de nojo e alarme.",
-      "layout": "full"
+      "alt": "Ayaka toca o cristal e uma luz branca, quente e serena, envolve o pedestal.",
+      "layout": "panel"
     },
     {
       "type": "text",
-      "text": "Não houve explosão de luz. O cristal apenas vibrou num som surdo, abriu uma fissura fina no centro e apagou."
+      "text": "A fila foi diminuindo. A maioria dos outros alunos recebia classes sólidas, mas comuns: Espadachim, Arqueiro, Mago Elemental, Lanceiro. Os aplausos ficaram mais educados, mais mecânicos."
     },
     {
-      "type": "dialogue",
-      "text": "— Anomalia — murmurou o sacerdote, limpando a mão no manto como se tivesse tocado em podridão. — Sem afinidade elemental. Canal instável. Inútil para a linha de frente."
+      "type": "text",
+      "text": "Quando chegou a vez de Kothe, o salão já estava disperso, com boa parte dos nobres cochichando e apontando para o grupo de Renji. Kothe caminhou sem pressa, as mãos nos bolsos da calça do uniforme, e pousou a palma direita sobre o cristal."
+    },
+    {
+      "type": "text",
+      "text": "Um brilho azul-pálido, estável e completamente sem drama, acendeu-se no núcleo da pedra."
     },
     {
       "type": "image",
       "src": "img/08.webp",
-      "alt": "O sacerdote limpa a mão no manto cinzento, como se tivesse tocado em podridão, enquanto Kothe permanece imóvel e frio.",
+      "alt": "Kothe, com uma das mãos no bolso, pousa a palma direita sobre o cristal. Um brilho azul-pálido, estável e sem drama, acende-se no núcleo da pedra.",
       "layout": "panel"
     },
     {
       "type": "text",
-      "text": "O Grão-Chanceler nem se deu ao trabalho de perguntar o meu nome. Apenas fez um gesto curto com dois dedos para os guardas."
+      "text": "O avaliador real — um homem magro de olhos semicerrados que claramente usava alguma habilidade de leitura — franziu a testa por meio segundo, conferiu o brilho e anunciou em tom protocolar:"
+    },
+    {
+      "type": "dialogue",
+      "text": "— Kothe. Classe: Combatente."
     },
     {
       "type": "text",
-      "text": "Para a coroa de Aurelia, um invocado defeituoso era pior do que um inimigo: era um desperdício de mana que não podia voltar para casa nem ficar solto na capital falando demais. Antes que qualquer um da minha turma entendesse o que estava acontecendo, fui arrastado pelos corredores de pedra fria para longe do salão iluminado."
+      "text": "Nenhum suspiro. Nenhum aplauso. Apenas um aceno educado do sacerdote indicando que ele podia voltar para a fila. Uma classe básica de combate corpo a corpo, versátil com punhos ou lâminas comuns, mas nada que fizesse um rei se inclinar no trono. Kothe sentiu um alívio imediato ao sair do foco de luz, mas também aquela pontada familiar no peito — a certeza silenciosa de que, mesmo ali, ninguém fazia ideia do que ele era capaz."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Agora, concentrem-se — instruiu o sumo sacerdote para toda a turma assim que o último aluno terminou. — Pensem na palavra \"Status\". Apenas vocês podem ver sua própria janela. Ela é o reflexo da sua existência em Vaelor."
+    },
+    {
+      "type": "text",
+      "text": "Kothe recuou até a borda do grupo, longe dos olhares, e mentalizou o comando."
+    },
+    {
+      "type": "text",
+      "text": "Um painel semitransparente, nítido como vidro polido, materializou-se diante dos seus olhos, invisível para os colegas ao lado."
+    },
+    {
+      "type": "status",
+      "title": "STATUS",
+      "rows": [
+        {
+          "label": "Nome",
+          "value": "Kothe"
+        },
+        {
+          "label": "Raça",
+          "value": "Humano (Invocado)"
+        },
+        {
+          "label": "Classe",
+          "value": "Combatente"
+        },
+        {
+          "label": "Nível",
+          "value": "1"
+        },
+        {
+          "label": "HP",
+          "value": "130 / 130",
+          "bar": 1.0
+        },
+        {
+          "label": "MP",
+          "value": "60 / 60",
+          "bar": 1.0
+        },
+        {
+          "label": "Stamina",
+          "value": "140 / 140",
+          "bar": 1.0
+        },
+        {
+          "label": "Força (FOR)",
+          "value": "18"
+        },
+        {
+          "label": "Vitalidade (VIT)",
+          "value": "16"
+        },
+        {
+          "label": "Agilidade (AGI)",
+          "value": "17"
+        },
+        {
+          "label": "Destreza (DES)",
+          "value": "16"
+        },
+        {
+          "label": "Inteligência (INT)",
+          "value": "15"
+        },
+        {
+          "label": "Sabedoria (SAB)",
+          "value": "14"
+        },
+        {
+          "label": "Sorte (Único)",
+          "value": "15"
+        }
+      ],
+      "sections": [
+        {
+          "title": "Habilidades",
+          "items": [
+            "Combate Desarmado (Nv. 1)",
+            "Manejo de Armas Básicas (Nv. 1)",
+            "Golpe Preciso (Nv. 1)"
+          ]
+        }
+      ],
+      "highlight": [
+        "Sorte (Único)"
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Os olhos de Kothe percorreram os números rapidamente. Ele não tinha parâmetro exato ainda, mas a sensação de leveza e força contida em seus músculos deixava claro que aquele corpo já não era o de um adolescente comum do Japão. Mesmo com uma classe básica, a invocação o tornara muito mais forte do que um civil normal."
+    },
+    {
+      "type": "text",
+      "text": "Então, seu olhar travou na última linha dos atributos."
+    },
+    {
+      "type": "emphasis",
+      "text": "Sorte (Único): 15."
+    },
+    {
+      "type": "text",
+      "text": "Ao redor dele, alguns alunos comparavam seus atributos em voz alta, empolgados ou confusos — \"Minha Força é 14!\", \"Nossa, minha Inteligência veio 22!\". Ninguém, absolutamente ninguém, mencionou nada além dos seis atributos padrão. E o avaliador real, minutos atrás, havia olhado diretamente para Kothe sem demonstrar a menor surpresa."
+    },
+    {
+      "type": "text",
+      "text": "Eles não viram, percebeu Kothe, fechando a janela de status com um pensamento rápido antes que alguém notasse seu silêncio prolongado."
+    },
+    {
+      "type": "text",
+      "text": "À frente, o Rei Aldric bateu palmas duas vezes, encerrando o burburinho."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Meus servos os guiarão até a ala de hóspedes para que descansem e troquem essas vestes estranhas. Amanhã começará o treinamento com nossos cavaleiros — disse o rei, mas seus olhos estavam fixos quase exclusivamente em Renji e Ayaka. — Herói, Santa... e os detentores das classes sagradas, por favor, fiquem um momento. Gostaria de conversar em particular sobre o futuro do reino."
+    },
+    {
+      "type": "text",
+      "text": "Os guardas abriram as pesadas portas duplas de carvalho no fundo do salão, e os servos começaram a conduzir o restante da turma — os \"comuns\" — para fora."
+    },
+    {
+      "type": "text",
+      "text": "O corredor que levava à ala de hóspedes era largo o suficiente para quatro carruagens passarem lado a lado. Tapeçarias imensas, bordadas com brasões de leões dourados e espadas cruzadas, pendiam das paredes de pedra cinzenta. A cada passo, o som dos tênis escolares no piso polido parecia absurdamente fora de lugar."
     },
     {
       "type": "image",
       "src": "img/09.webp",
-      "alt": "Guardas de armadura prateada arrastam Kothe pelos corredores de pedra fria do palácio, para longe do salão iluminado.",
+      "alt": "Corredor largo do palácio, com tapeçarias de leões dourados e espadas cruzadas. Os alunos caminham de tênis escolares sobre o piso polido.",
       "layout": "tall"
     },
     {
       "type": "text",
-      "text": "O destino era simples: o descarte. O fundo escuro das catacumbas abaixo do palácio — um poço esquecido onde jogavam o que a Igreja queria apagar da história."
+      "text": "Isso realmente aconteceu, pensou Kothe, sentindo o peso estranho da realidade se assentar no estômago. Quantas vezes ele já não havia virado a noite lendo mangás e novels exatamente sobre isso? Um círculo mágico na sala de aula, um rei desesperado, um cristal brilhante. Na ficção, parecia empolgante. Na prática, enquanto caminhava no meio do rebanho de \"figurantes\" dispensados pelo rei, o gosto na boca era mais amargo do que ele gostaria de admitir."
     },
     {
-      "type": "break"
+      "type": "text",
+      "text": "Não era que ele quisesse a atenção toda para si — a ideia de ter nobres bajulando cada passo seu lhe dava calafrios —, mas havia uma frustração surda, incômoda, por ficar de fora mais uma vez. Enquanto Renji e Ayaka permaneciam na sala do trono discutindo o destino do mundo, ele era apenas um Combatente. Pelo menos é uma classe de luta, consolou-se, cerrando os dedos dentro do bolso. E tem aquilo..."
+    },
+    {
+      "type": "text",
+      "text": "Sua mente voltou imediatamente para a sétima linha da janela de status. Sorte (Único). O que diabos um atributo único fazia na prática? Por que o avaliador não tinha visto?"
+    },
+    {
+      "type": "dialogue",
+      "text": "— Ei, Kothe."
+    },
+    {
+      "type": "text",
+      "text": "A voz o tirou dos pensamentos. Ao lado dele, ajustando a gravata do uniforme com um ar meio nervoso, estava Kurt. Eles não eram amigos de verdade — no Japão, mal trocavam algumas palavras nos intervalos ou quando caíam no mesmo grupo de algum trabalho —, mas Kurt sempre fora do tipo que tentava puxar assunto com todo mundo quando estava ansioso."
     },
     {
       "type": "image",
       "src": "img/10.webp",
-      "alt": "Visão de baixo para cima no fundo de um poço escuro e úmido de pedra antiga. Muito lá no alto, uma fresta minúscula de luz se fecha. No chão, cercado pela escuridão total, Kothe se levanta devagar, limpando o sangue do rosto, com um brilho sutil e ameaçador despertando nos olhos — a primeira faísca da sua mente fria e do seu poder real.",
-      "layout": "tall"
+      "alt": "Kurt ajusta a gravata com um ar nervoso ao lado de Kothe, sob os cristais de luz no teto do corredor.",
+      "layout": "panel"
+    },
+    {
+      "type": "dialogue",
+      "text": "— Que loucura, né? — Kurt soltou uma risada curta, sem humor, olhando para os cristais de luz no teto. — Parece que a gente caiu dentro de um RPG. Ei... por curiosidade, como vieram os seus atributos?"
     },
     {
       "type": "text",
-      "text": "A grade pesada se fechou lá em cima, cortando o último fio de luz. Para os registros do palácio, eu já estava morto."
+      "text": "Kothe diminuiu o ritmo por uma fração de segundo, lançando um olhar lateral e analítico para o colega. A postura de Kurt estava tensa; ele não estava perguntando por maldade, mas para medir onde se encaixava na nova hierarquia da turma."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Só falo se você falar os seus primeiro — respondeu Kothe, com a voz baixa e neutra de sempre."
+    },
+    {
+      "type": "text",
+      "text": "Kurt piscou, deu de ombros e soltou um suspiro."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Justo. Eu peguei Espadachim. Minha Força veio 19, Vitalidade 17, Agilidade 15 e Destreza 16. A Inteligência ficou em 13 e a Sabedoria em 12. Não é nenhum absurdo como o Renji deve ter, mas... acho que dá para sobreviver, né?"
+    },
+    {
+      "type": "text",
+      "text": "Kothe escutou em silêncio, registrando cada palavra. Seis atributos. Nenhuma menção à Sorte. Nem uma dúvida, nem uma hesitação. A confirmação bateu fria e clara na sua mente: o atributo era mesmo só dele. E, em um mundo desconhecido onde um rei os havia arrancado de casa sem pedir permissão, uma carta na manga só tinha valor enquanto ninguém soubesse que ela existia."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Os meus vieram um pouco abaixo dos seus — mentiu Kothe com naturalidade, mantendo o olhar fixo no corredor à frente. — Força 16, Vitalidade 15, Agilidade 14, Destreza 14. Inteligência e Sabedoria ficaram ali pelos 12 e 13. Nada demais."
+    },
+    {
+      "type": "text",
+      "text": "Ele observou pelo canto do olho os ombros de Kurt relaxarem quase imperceptivelmente. Não era arrogância, apenas o alívio humano de não estar na base da pirâmide."
+    },
+    {
+      "type": "dialogue",
+      "text": "— É, faz sentido, a gente pegou classes básicas — disse Kurt, dando um tapinha leve no ombro de Kothe antes de acelerar um pouco o passo para alcançar dois outros garotos que conversavam mais à frente. — Mas ei, pelo menos a gente sabe lutar. Vamos dar um jeito."
+    },
+    {
+      "type": "text",
+      "text": "Kothe apenas assentiu em silêncio. Ficar abaixo do radar. Observar primeiro, agir depois. Era o único jeito inteligente de jogar aquele jogo."
+    },
+    {
+      "type": "text",
+      "text": "Minutos depois, o grupo chegou à ala de hóspedes — um corredor espaçoso com portas de madeira escura alinhadas de ambos os lados. Uma mulher de meia-idade com uniforme impecável de governanta parou diante da turma e fez uma reverência rápida."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Estes são os seus aposentos. Cada quarto acomoda duas pessoas, mas há quartos vagos o suficiente caso alguém prefira ficar sozinho por esta noite — anunciou ela com eficiência profissional. — Sobre as camas encontrarão mudas de roupas adequadas ao clima de Aurelia. O jantar será servido no salão ao fim do corredor dentro de uma hora. Após a refeição, recomendamos descanso: o Capitão da Guarda os espera no pátio de treinamento ao amanhecer."
+    },
+    {
+      "type": "text",
+      "text": "Os alunos começaram a se espalhar rapidamente, formando duplas entre amigos próximos e abrindo as portas com curiosidade. Kothe notou um quarto no fundo do"
     },
     {
       "type": "image",
       "src": "img/11.webp",
-      "alt": "Vista do fundo do poço: a grade pesada se fecha lá em cima e corta o último fio de luz.",
-      "layout": "panel"
-    },
-    {
-      "type": "emphasis",
-      "text": "Eles só cometeram um erro fatal ao me jogar no escuro."
-    },
-    {
-      "type": "text",
-      "text": "Ali embaixo, longe dos olhos da coroa, sem ninguém para ditar regras ou medir o meu valor num cristal barato, o ruído do mundo finalmente calou. E, no silêncio absoluto do fundo do poço, alguma coisa dentro de mim abriu os olhos pela primeira vez."
-    },
-    {
-      "type": "image",
-      "src": "img/12.webp",
-      "alt": "Close de Kothe no escuro total do poço: o rosto calmo, um brilho sutil no olho, como se alguma coisa dentro dele abrisse os olhos pela primeira vez.",
-      "layout": "panel"
+      "alt": "Na ala de hóspedes, portas de madeira escura se alinham dos dois lados. A governanta faz uma reverência enquanto os alunos se separam em duplas, e Kothe observa um quarto no fundo do corredor.",
+      "layout": "full"
     },
     {
       "type": "end",

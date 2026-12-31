@@ -1,16 +1,16 @@
 {
   "id": "kothe",
   "title": "Kothe",
-  "subtitle": "O Peso do Silêncio",
-  "synopsis": "Kothe é um estudante japonês arrancado da sala de aula junto com a turma e levado ao reino de Aurelia. Recebidos como heróis de outro mundo, os jovens encontram uma corte de mármore, vitrais e silêncio, onde o discurso sagrado pesa menos do que o olhar de quem os avalia. Neste primeiro capítulo, Kothe observa — e entende cedo demais o preço de não servir.",
+  "subtitle": "A Sétima Linha",
+  "synopsis": "Kothe é um estudante japonês invocado com a turma para Vaelor, no reino de Aurelia. Enquanto Renji e Ayaka despertam classes que fazem o rei sorrir, ele recebe Combatente e descobre, sozinho, uma sétima linha na janela de status: Sorte (Único). Neste primeiro capítulo, o silêncio continua sendo o escudo — e a carta na manga só vale enquanto ninguém souber que ela existe.",
   "cover": "cover.webp",
   "chapters": [
     {
       "number": 1,
       "id": "cap-001",
-      "title": "O Peso do Silêncio",
+      "title": "A Sétima Linha",
       "file": "cap-001/chapter.json",
-      "publishedAt": "2026-12-31T14:22:00-03:00"
+      "publishedAt": "2026-12-31T17:50:00-03:00"
     },
     {
       "number": 2,
