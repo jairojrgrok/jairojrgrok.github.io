@@ -46,6 +46,7 @@
     saveTimer: 0,
     currentSeries: null,
     currentChapterMeta: null,
+    materializeObserver: null,
   };
 
   function escapeHtml(value) {
@@ -245,7 +246,15 @@
     for (const block of blocks) {
       if (!block || typeof block !== "object") continue;
       if (block.type === "image") images += 1;
+      if (block.type === "status") images += 1;
       if (typeof block.text === "string") words += block.text.trim().split(/\s+/).filter(Boolean).length;
+      if (block.type === "status") {
+        const rows = Array.isArray(block.rows) ? block.rows : [];
+        for (const row of rows) {
+          const chunk = `${row?.label || ""} ${row?.value || ""}`.trim();
+          if (chunk) words += chunk.split(/\s+/).length;
+        }
+      }
     }
     const minutes = Math.max(1, Math.round(words / WORDS_PER_MIN + images * 0.12));
     return minutes;
@@ -421,7 +430,128 @@
         </figure>
       `;
     }
+    if (type === "system") {
+      const text = String(block.text || "").trim();
+      if (!text) return "";
+      return `
+        <div class="system-toast" data-testid="block-system" data-materialize>
+          <span class="system-toast-mark" aria-hidden="true">!</span>
+          <p>${escapeHtml(text)}</p>
+        </div>
+      `;
+    }
+    if (type === "status") {
+      return renderStatus(block);
+    }
     return "";
+  }
+
+  function clampBar(value) {
+    const num = Number(value);
+    if (!Number.isFinite(num)) return null;
+    return Math.min(1, Math.max(0, num));
+  }
+
+  function highlightSet(block) {
+    const list = Array.isArray(block.highlight) ? block.highlight : [];
+    return new Set(list.map((item) => String(item)));
+  }
+
+  function renderStatus(block) {
+    const title = String(block.title || "STATUS");
+    const rows = Array.isArray(block.rows) ? block.rows : [];
+    const sections = Array.isArray(block.sections) ? block.sections : [];
+    const highlights = highlightSet(block);
+    const note = typeof block.note === "string" ? block.note.trim() : "";
+    const rowHtml = rows
+      .map((row, index) => {
+        if (!row || typeof row !== "object") return "";
+        const label = String(row.label ?? "");
+        const value = String(row.value ?? "");
+        if (!label && !value) return "";
+        const bar = clampBar(row.bar);
+        const flagged = highlights.has(label) || highlights.has(value);
+        const barHtml =
+          bar == null
+            ? ""
+            : `<span class="status-bar" aria-hidden="true"><span style="--bar:${(bar * 100).toFixed(1)}%"></span></span>`;
+        return `
+          <div class="status-row${flagged ? " is-highlight" : ""}" style="--i:${index}" data-testid="status-row"${flagged ? ' data-highlight="true"' : ""}>
+            <dt>${escapeHtml(label)}</dt>
+            <dd>${escapeHtml(value)}${barHtml}</dd>
+          </div>
+        `;
+      })
+      .join("");
+    const sectionHtml = sections
+      .map((section) => {
+        if (!section || typeof section !== "object") return "";
+        const items = Array.isArray(section.items) ? section.items : [];
+        return `
+          <section class="status-section" data-testid="status-section">
+            <h3>${escapeHtml(section.title || "")}</h3>
+            <ul>${items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
+          </section>
+        `;
+      })
+      .join("");
+    return `
+      <aside class="status-window" data-testid="block-status" data-materialize>
+        <span class="status-grid" aria-hidden="true"></span>
+        <span class="status-scan" aria-hidden="true"></span>
+        <span class="status-corner tl" aria-hidden="true"></span>
+        <span class="status-corner tr" aria-hidden="true"></span>
+        <span class="status-corner bl" aria-hidden="true"></span>
+        <span class="status-corner br" aria-hidden="true"></span>
+        <header class="status-head">
+          <span class="status-kicker">SYSTEM</span>
+          <h2 class="status-title">${escapeHtml(title)}</h2>
+        </header>
+        <dl class="status-rows">${rowHtml}</dl>
+        ${sectionHtml}
+        ${note ? `<p class="status-note">${escapeHtml(note)}</p>` : ""}
+      </aside>
+    `;
+  }
+
+  function materialize(el) {
+    if (!el || el.classList.contains("is-visible")) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.classList.add("is-visible");
+    if (reduce) {
+      el.classList.add("is-live");
+      return;
+    }
+    el.classList.add("is-glitch");
+    window.setTimeout(() => {
+      el.classList.remove("is-glitch");
+      el.classList.add("is-live");
+    }, 460);
+  }
+
+  function bindMaterialize(root) {
+    if (state.materializeObserver) {
+      state.materializeObserver.disconnect();
+      state.materializeObserver = null;
+    }
+    const nodes = [...root.querySelectorAll("[data-materialize]")];
+    if (!nodes.length) return;
+    if (!("IntersectionObserver" in window)) {
+      nodes.forEach(materialize);
+      return;
+    }
+    state.materializeObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            materialize(entry.target);
+            state.materializeObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.28, rootMargin: "0px 0px -8% 0px" }
+    );
+    nodes.forEach((node) => state.materializeObserver.observe(node));
   }
 
   function fillChapterJump(series, current) {
@@ -471,6 +601,7 @@
       </article>
     `;
     bindLazyImages(els.chapter);
+    bindMaterialize(els.chapter);
     fillChapterJump(series, meta);
     els.prev.disabled = !prev;
     els.next.disabled = !next;
