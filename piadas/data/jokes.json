@@ -58,6 +58,197 @@
   ],
   "jokes": [
     {
+      "id": "ceu-carros",
+      "title": "Os carros do céu",
+      "blurb": "No céu, cada um ganhou um transporte. O melhor carro não deixou o dono feliz.",
+      "image": "assets/images/ceu-carros.webp",
+      "imageAlt": "São Pedro, de barba branca, recebe três homens adultos diante do portão dourado do céu, entre nuvens",
+      "audio": "assets/audio/ceu-carros.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Três homens morrem e chegam à porta do céu. São Pedro os recebe e explica a regra do lugar. E São Pedro diz:",
+          "start": 0.73,
+          "end": 7.801,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32,
+          "sfx": [
+            {
+              "id": "chime",
+              "when": "before",
+              "gain": 0.11
+            }
+          ]
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Aqui o céu é imenso, então cada um ganha um meio de transporte para se locomover. O modelo depende de quantas vezes vocês traíram a esposa na Terra.",
+          "start": 8.121,
+          "end": 16.53,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-8Hz",
+          "pauseAfter": 0.24
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O primeiro se adianta e diz:",
+          "start": 16.77,
+          "end": 18.445,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "antonio",
+          "text": "Olha, São Pedro, fui casado por trinta anos e, sendo sincero, dei umas dez escapadinhas.",
+          "start": 18.745,
+          "end": 25.003,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "São Pedro bate palmas e aparece um Fusca 74, todo enferrujado. E o segundo chega perto e diz:",
+          "start": 25.483,
+          "end": 32.336,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "clap",
+              "when": "before",
+              "gain": 0.15
+            },
+            {
+              "id": "fusca",
+              "when": "during",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "Segundo",
+          "voice": "filho",
+          "text": "Fui casado por quarenta anos e só fraquejei uma única vez, num carnaval.",
+          "start": 32.636,
+          "end": 37.057,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+6Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "São Pedro estala os dedos e entrega as chaves de um Corolla zero quilômetro. E o terceiro estufa o peito, todo orgulhoso, e diz:",
+          "start": 37.407,
+          "end": 45.211,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "snap",
+              "when": "before",
+              "gain": 0.15
+            }
+          ]
+        },
+        {
+          "speaker": "Terceiro",
+          "voice": "pedro",
+          "text": "Fui casado por cinquenta anos e nunca sequer olhei para outra mulher!",
+          "start": 45.511,
+          "end": 49.459,
+          "punch": false,
+          "rate": "-5%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "São Pedro sorri, impressionado, e entrega a ele uma Ferrari vermelha conversível, impecável. Uma semana depois, os dois primeiros estão passeando quando encontram o dono da Ferrari encostado no capô, chorando copiosamente. Eles param para consolar o amigo, e um deles pergunta:",
+          "start": 50.419,
+          "end": 67.349,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3,
+          "sfx": [
+            {
+              "id": "ferrari",
+              "when": "before",
+              "gain": 0.11
+            }
+          ]
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "antonio",
+          "text": "Ué, cara, o que houve? Você tem o melhor carro do céu!",
+          "start": 67.649,
+          "end": 72.557,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Ele enxuga as lágrimas e responde:",
+          "start": 72.757,
+          "end": 74.776,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.75
+        },
+        {
+          "speaker": "Terceiro",
+          "voice": "pedro",
+          "text": "Eu acabei de ver minha mulher passando de patinete.",
+          "start": 75.676,
+          "end": 78.586,
+          "punch": true,
+          "rate": "-8%",
+          "pitch": "-4Hz",
+          "pauseBefore": 0.15,
+          "pauseAfter": 0.28,
+          "sfx": [
+            {
+              "id": "scooter",
+              "when": "after",
+              "gain": 0.12
+            }
+          ]
+        }
+      ],
+      "punchAt": 75.676,
+      "duration": 80.996,
+      "addedAt": "2026-12-31T09:53:31-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O final saiu claro, com pausa antes da resposta. Os três homens ainda usam a mesma voz de base, com tons diferentes.",
+        "provisional": true
+      }
+    },
+    {
       "id": "joao-galinha",
       "title": "O João que queria voltar",
       "blurb": "No céu, São Pedro recebeu o João de braços abertos. O João tinha outros planos.",
