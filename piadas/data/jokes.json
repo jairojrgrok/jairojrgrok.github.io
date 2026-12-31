@@ -3,6 +3,7 @@
   "lead": "Toque num cartão e a história já começa.",
   "narrator": "Narradora",
   "autoAdvanceMs": 1800,
+  "newForDays": 7,
   "speakers": {
     "Narradora": {
       "background": "#F3E0B5",

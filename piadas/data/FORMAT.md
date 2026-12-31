@@ -34,6 +34,7 @@ A página lê só este arquivo. Um cartão novo entra com a entrada JSON, a narr
 - `palette`: cores usadas quando um falante ainda não tem cor própria. A escolha é estável pelo nome, então um falante novo não pede CSS nem JS.
 - Cada cor precisa de contraste WCAG AA (4.5:1) com o texto, inclusive no estado `active`.
 - `autoAdvanceMs`: pausa depois do fim, antes do próximo cartão.
+- `newForDays`: quantos dias o selo “Nova piada” fica visível. Se faltar, a página usa 7.
 
 Um cartão pode trazer `speakers` só para aquele conto. A cor da narradora continua a do catálogo.
 
@@ -72,6 +73,8 @@ Um cartão pode trazer `speakers` só para aquele conto. A cor da narradora cont
 Campos de entrega (`speak`, `rate`, `pitch`, `volume`, pausas, `sfx`) ficam no JSON. `start`, `end`, `punchAt` e `duration` são gravados pelo script de áudio.
 
 `voice` pode ser um apelido (`narrator`, `antonio`, `genio`…) ou o nome neural completo, como `pt-BR-AntonioNeural`.
+
+`addedAt` é a data-hora ISO da inclusão, preenchida por `add_card.py`. Cartão sem `addedAt` conta como antigo. `new`: `true` ou `false` força o selo ligado ou desligado, mesmo fora da janela de `newForDays`.
 
 ## Efeitos
 

@@ -91,6 +91,58 @@
     el.textContent = "Qualidade do áudio " + starText(stars) + " " + qualityWord(stars);
   }
 
+  function addedTime(joke) {
+    if (!joke || joke.addedAt == null || joke.addedAt === "") return null;
+    var time = Date.parse(String(joke.addedAt));
+    return isFinite(time) ? time : null;
+  }
+
+  function newForDays() {
+    var days = Number(catalog.newForDays);
+    if (!isFinite(days) || days < 0) return 7;
+    return days;
+  }
+
+  function isNewJoke(joke, now) {
+    if (!joke) return false;
+    if (joke.new === true) return true;
+    if (joke.new === false) return false;
+    var time = addedTime(joke);
+    if (time == null) return false;
+    var age = (now == null ? Date.now() : now) - time;
+    return age < newForDays() * 24 * 60 * 60 * 1000;
+  }
+
+  function sortJokes(list) {
+    return (list || []).map(function (joke, index) {
+      return { joke: joke, index: index, time: addedTime(joke) };
+    }).sort(function (a, b) {
+      var aDated = a.time != null;
+      var bDated = b.time != null;
+      if (aDated && bDated && a.time !== b.time) return b.time - a.time;
+      if (aDated !== bDated) return aDated ? -1 : 1;
+      return a.index - b.index;
+    }).map(function (item) {
+      return item.joke;
+    });
+  }
+
+  function makeNewBadge(testid) {
+    var badge = document.createElement("span");
+    badge.className = "new-badge";
+    badge.dataset.testid = testid;
+    badge.textContent = "Nova piada";
+    return badge;
+  }
+
+  function fillPlayerNewBadge(joke) {
+    var host = titleEl.parentNode;
+    if (!host) return;
+    var current = host.querySelector(".new-badge");
+    if (current) current.remove();
+    if (isNewJoke(joke)) host.insertBefore(makeNewBadge("player-new-badge"), titleEl);
+  }
+
   function paintFor(joke, speaker) {
     var narrator = catalog.narrator || "Narradora";
     if (speaker === narrator && catalog.speakers && catalog.speakers[narrator]) {
@@ -150,13 +202,15 @@
       btn.className = "card";
       btn.dataset.testid = "card-" + joke.id;
       btn.dataset.id = joke.id;
-      btn.setAttribute("aria-label", "Ouvir a piada " + joke.title);
-      btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span></span><em class="quality" hidden></em>';
+      var fresh = isNewJoke(joke);
+      btn.setAttribute("aria-label", "Ouvir a piada " + joke.title + (fresh ? ". Nova piada" : ""));
+      btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span class="blurb"></span><em class="quality" hidden></em>';
       btn.querySelector("img").src = joke.image;
       btn.querySelector("img").alt = joke.imageAlt || joke.title;
       btn.querySelector("strong").textContent = joke.title;
-      btn.querySelector("span").textContent = joke.blurb;
+      btn.querySelector(".blurb").textContent = joke.blurb;
       fillQuality(btn.querySelector(".quality"), joke);
+      if (fresh) btn.insertBefore(makeNewBadge("new-badge-" + joke.id), btn.querySelector("strong"));
       btn.addEventListener("click", function () {
         openJoke(index, true);
       });
@@ -297,6 +351,7 @@
     heroEl.hidden = true;
     document.body.dataset.screen = "player";
     titleEl.textContent = joke.title;
+    fillPlayerNewBadge(joke);
     fillQuality(document.getElementById("player-quality"), joke);
     imageEl.src = joke.image;
     imageEl.alt = joke.imageAlt || joke.title;
@@ -468,6 +523,8 @@
   window.Piadas.app = {
     getJokes: function () { return jokes.slice(); },
     getCatalog: function () { return catalog; },
+    isNewJoke: isNewJoke,
+    sortJokes: sortJokes,
     getCurrentIndex: function () { return currentIndex; },
     isPunchRevealed: function () { return revealedPunch; },
     getScreen: function () { return document.body.dataset.screen || "home"; },
@@ -481,7 +538,7 @@
 
   function start(data) {
     catalog = data || {};
-    jokes = catalog.jokes || [];
+    jokes = sortJokes(catalog.jokes || []);
     if (catalog.lead) leadEl.textContent = catalog.lead;
     if (catalog.title) document.title = catalog.title;
     renderGrid();
