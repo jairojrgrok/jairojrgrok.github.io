@@ -1,0 +1,268 @@
+{
+  "chapters": [
+    {
+      "number": 2,
+      "id": "cap-002",
+      "title": "O Quarto e o Manual",
+      "file": "texto/cap-002.txt",
+      "words": 4205,
+      "summary": "Kothe escolhe um quarto vazio, estuda a janela de status e descobre que Sorte é um atributo só dele. À noite invade a biblioteca, encontra o Manual do Invocado escrito em japonês e passa a madrugada lendo as regras reais de Vaelor."
+    },
+    {
+      "number": 3,
+      "id": "cap-003",
+      "title": "Cem Golpes no Pátio",
+      "file": "texto/cap-003.txt",
+      "words": 2874,
+      "summary": "No primeiro treino, Kothe finge mediocridade enquanto estuda o próprio corpo e o piloto automático da classe. Depois de perder de propósito para Kurt, desperta Percepção de Mana e força a janela de status a virar Visão da Trama."
+    },
+    {
+      "number": 4,
+      "id": "cap-004",
+      "title": "O Erudito Real",
+      "file": "texto/cap-004.txt",
+      "words": 2805,
+      "summary": "Na aula de Mestre Varen, Kothe aprende que a classe não é uma prisão. Depois da aula, aborda o erudito, fala do mundo sem Trama e começa a negociar conhecimento em troca de acesso e método."
+    },
+    {
+      "number": 5,
+      "id": "cap-005",
+      "title": "A Biblioteca e a Primeira Semana",
+      "file": "texto/cap-005.txt",
+      "words": 2958,
+      "summary": "Varen concede o passe da Biblioteca Real. Kothe lê até despertar habilidades mentais, passa a primeira semana em rotina secreta de treino e estudo, e termina ainda no Nível 1, mas muito acima da eficiência comum."
+    },
+    {
+      "number": 6,
+      "id": "cap-006",
+      "title": "A Praça e o Anão",
+      "file": "texto/cap-006.txt",
+      "words": 3902,
+      "summary": "A turma visita Aurelia e a Guilda. Kothe encontra Borin, reconhece um anel espacial morto e oferece ao anão o projeto dos rolamentos de esferas, abrindo a primeira sociedade comercial."
+    },
+    {
+      "number": 7,
+      "id": "cap-007",
+      "title": "O Anel Morto",
+      "file": "texto/cap-007.txt",
+      "words": 3894,
+      "summary": "Sozinho no quarto, Kothe restaura o anel com Manipulação de Mana e encontra prata antiga no subespaço. Na sequência desperta Memória Fotográfica, Palácio Mental e Processamento Paralelo, e Garrick dispensa quem não serve ao castelo."
+    },
+    {
+      "number": 8,
+      "id": "cap-008",
+      "title": "A Agenda Livre",
+      "file": "texto/cap-008.txt",
+      "words": 3497,
+      "summary": "Com a agenda livre, Kothe caminha pelo castelo e volta a Varen. Oferece conhecimento da Terra e fecha um trato: cadernos de ciência em troca de equipamento de viagem."
+    },
+    {
+      "number": 9,
+      "id": "cap-009",
+      "title": "Seis Cadernos",
+      "file": "texto/cap-009.txt",
+      "words": 3020,
+      "summary": "Kothe escreve os seis cadernos, entrega o conhecimento a Varen e recebe habilidades novas, inclusive Sono Eficiente e Culinária. A última semana no castelo começa com os negócios pessoais ainda por resolver."
+    },
+    {
+      "number": 10,
+      "id": "cap-010",
+      "title": "A Dispensa",
+      "file": "texto/cap-010.txt",
+      "words": 4224,
+      "summary": "Kothe assina o contrato com Borin, recusa adiantamentos e prepara a saída. Na dispensa pública, encena o teatro que constrange o rei e arranca ouro, equipamento e um contrato de não interferência, depois se despede de Varen."
+    },
+    {
+      "number": 11,
+      "id": "cap-011",
+      "title": "A Lanterna Clara",
+      "file": "texto/cap-011.txt",
+      "words": 3674,
+      "summary": "Livre do castelo, Kothe se instala na Estalagem da Lanterna Clara, registra-se na Guilda e entra na Gruta de Musgo-Azul. O primeiro combate real termina com slimes e morcegos abatidos e a respiração ainda pesada na câmara."
+    },
+    {
+      "number": 12,
+      "id": "cap-012",
+      "title": "Os Túneis e o Hobgoblin",
+      "file": "texto/cap-012.txt",
+      "words": 5180,
+      "summary": "Kothe limpa os túneis, enfrenta goblins e o Hobgoblin Campeão, e sai da gruta no Nível 10 com ferro-pálido, núcleos e a Erva-Lunar. A masmorra deixa de ser teoria e vira ofício."
+    },
+    {
+      "number": 13,
+      "id": "cap-013",
+      "title": "Rank e Guilda",
+      "file": "texto/cap-013.txt",
+      "words": 2932,
+      "summary": "De volta a Aurelia, Kothe entrega as missões, vende espólios e aceita escoltar Toren até Oakhaven. O dia livre antes da partida fecha com a cidade ainda aberta diante dele."
+    },
+    {
+      "number": 14,
+      "id": "cap-014",
+      "title": "As Adagas e a Partida",
+      "file": "texto/cap-014.txt",
+      "words": 2347,
+      "summary": "Kothe encomenda as futuras adagas, recusa gastar o ouro da Coroa em conforto e se prepara para a estrada. Na madrugada seguinte, já está de pé para encontrar Toren."
+    },
+    {
+      "number": 15,
+      "id": "cap-015",
+      "title": "Lobos na Ponte Velha",
+      "file": "texto/cap-015.txt",
+      "words": 3291,
+      "summary": "Na estrada sul, a matilha de lobos ataca a carroça. Kothe quebra a emboscada, protege os cavalos e começa a limpar a carne dos predadores para a fogueira."
+    },
+    {
+      "number": 16,
+      "id": "cap-016",
+      "title": "A Fogueira e Clara",
+      "file": "texto/cap-016.txt",
+      "words": 2870,
+      "summary": "Na fogueira, Clara aparece sem o disfarce e conversa com Kothe sem a máscara social. A escolta de ida se fecha com a promessa de um reencontro e a vila ainda adiante."
+    },
+    {
+      "number": 17,
+      "id": "cap-017",
+      "title": "A Botica Prometida",
+      "file": "texto/cap-017.txt",
+      "words": 3239,
+      "summary": "Em Oakhaven, Kothe propõe financiar a botica de Clara com contrato vinculante. A caçada nos arredores sobe o nível dele, e Clara o recebe de volta na varanda."
+    },
+    {
+      "number": 18,
+      "id": "cap-018",
+      "title": "As Twin Blades",
+      "file": "texto/cap-018.txt",
+      "words": 4787,
+      "summary": "Kothe volta a Aurelia, recebe as Twin Blades, passa no exame de Rank E e parte para as Galerias de Raiz-Funda com suprimentos guardados no espaço dimensional."
+    },
+    {
+      "number": 19,
+      "id": "cap-019",
+      "title": "Galerias de Raiz-Funda",
+      "file": "texto/cap-019.txt",
+      "words": 3389,
+      "summary": "Nas galerias, Kothe estreia as Twin Blades, mapeia o primeiro trecho e sente que o território deixou de ser Rank E. A descida seguinte já não perdoa erro."
+    },
+    {
+      "number": 20,
+      "id": "cap-020",
+      "title": "O Segundo Andar",
+      "file": "texto/cap-020.txt",
+      "words": 4041,
+      "summary": "No segundo andar e nas ruínas profundas, Kothe enfrenta predadores antigos, bebe a água de mana e começa a absorver sementes de essência. Cada luta cobra o corpo e devolve poder permanente."
+    },
+    {
+      "number": 21,
+      "id": "cap-021",
+      "title": "O Banquete e o Chefe",
+      "file": "texto/cap-021.txt",
+      "words": 4427,
+      "summary": "Kothe cozinha o lince, desce até o chefe das ruínas e sai da exploração com a Sorte elevada e os atributos reequilibrados. O banquete deixa de ser sobrevivência e vira método."
+    },
+    {
+      "number": 22,
+      "id": "cap-022",
+      "title": "Sessenta Dias Depois",
+      "file": "texto/cap-022.txt",
+      "words": 3209,
+      "summary": "Depois de sessenta dias fora, Kothe volta a Aurelia irreconhecível, confere ouro, espólios e a evolução máxima do Processamento Paralelo, e encerra a noite antes de seguir viagem."
+    },
+    {
+      "number": 23,
+      "id": "cap-023",
+      "title": "A Sócia de Oakhaven",
+      "file": "texto/cap-023.txt",
+      "words": 3454,
+      "summary": "Em Oakhaven, Clara já fez a Botica da Lua prosperar. Kothe vê a vila, o banco novo e o Velho Moinho do Riacho, e começa a desenhar a base comercial do sul."
+    },
+    {
+      "number": 24,
+      "id": "cap-024",
+      "title": "O Moinho do Riacho",
+      "file": "texto/cap-024.txt",
+      "words": 3403,
+      "summary": "Kothe compra o plano do moinho, fecha sociedade com Toren e Dain e sela o contrato. O riacho passa a ser a oficina que a estrada do sul precisava."
+    },
+    {
+      "number": 25,
+      "id": "cap-025",
+      "title": "Mirella",
+      "file": "texto/cap-025.txt",
+      "words": 3542,
+      "summary": "De volta a Aurelia, Kothe recruta Mirella para a taberna de Oakhaven e deixa a capital com ouro, contratos e a certeza de que a vila o espera."
+    },
+    {
+      "number": 26,
+      "id": "cap-026",
+      "title": "Valen na Poeira",
+      "file": "texto/cap-026.txt",
+      "words": 3196,
+      "summary": "Valen chega a Oakhaven para esmagar Clara. Kothe quebra a ameaça, transforma o herdeiro em informante e mantém, para a vila, a fachada do aventureiro calado."
+    },
+    {
+      "number": 27,
+      "id": "cap-027",
+      "title": "A Estrela do Sul",
+      "file": "texto/cap-027.txt",
+      "words": 5430,
+      "summary": "A Estrela do Sul abre, o moinho gira e Kothe passa duas semanas com Clara. A vida comum dura pouco: a segunda-feira traz ouro, relatório e a próxima ameaça."
+    },
+    {
+      "number": 28,
+      "id": "cap-028",
+      "title": "O Herói e as Galerias",
+      "file": "texto/cap-028.txt",
+      "words": 5389,
+      "summary": "Kothe volta a Aurelia, enfrenta Corvus, reencontra Renji e fecha a aliança secreta. Depois protege Oakhaven e passa três meses nas Galerias de Quartzo Negro até despertar a classe Ruptor de Éter."
+    },
+    {
+      "number": 29,
+      "id": "cap-029",
+      "title": "O Poço",
+      "file": "texto/cap-029.txt",
+      "words": 2231,
+      "summary": "Kothe sai do poço no Nível 214, com a humanidade quase perdida e a guerra já visível no norte. Aurelia o sente antes de entendê-lo, e ele segue para a forja."
+    },
+    {
+      "number": 30,
+      "id": "cap-030",
+      "title": "A Forja e Clara",
+      "file": "texto/cap-030.txt",
+      "words": 3081,
+      "summary": "Borin reconhece o predador que voltou. Kothe se lava, corta o cabelo, recupera o controle e reencontra Clara, enquanto a forja começa a trabalhar os materiais do abismo."
+    },
+    {
+      "number": 31,
+      "id": "cap-031",
+      "title": "As Presas do Silêncio",
+      "file": "texto/cap-031.txt",
+      "words": 4079,
+      "summary": "As Presas do Silêncio ficam prontas. Kothe ouve de Renji o estado da guerra e dos colegas, passa a noite planejando e amanhece com o mapa da rede já fechado."
+    },
+    {
+      "number": 32,
+      "id": "cap-032",
+      "title": "O Banco e a Caçada",
+      "file": "texto/cap-032.txt",
+      "words": 5384,
+      "summary": "Kothe usa Nadia, o banco de Alistair e a crise da capital para montar crédito, armazéns e escuta. A caçada ao colega invocado abre a estrada do oeste."
+    },
+    {
+      "number": 33,
+      "id": "cap-033",
+      "title": "Pedra Seca",
+      "file": "texto/cap-033.txt",
+      "words": 4155,
+      "summary": "Em Pedra Seca, Kothe espera o último minuto, destrói o esquadrão real e resgata Takumi. O artífice pergunta para onde vão, e a peça nova ainda não tem destino."
+    },
+    {
+      "number": 34,
+      "id": "cap-034",
+      "title": "O Eco e os Galpões",
+      "file": "texto/cap-034.txt",
+      "words": 5395,
+      "summary": "Kothe absorve o eco do comandante, leva Takumi a Aurelia e apresenta o artífice a Borin. Os galpões entram em operação, a rede é delegada e as Placas de Mana ficam quase prontas."
+    }
+  ]
+}
