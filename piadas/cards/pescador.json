@@ -1,0 +1,84 @@
+{
+  "id": "pescador",
+  "title": "O peixe e o relógio",
+  "blurb": "Dois amigos aumentam a pescaria até um deles pedir trégua.",
+  "imageAlt": "Duas raposas no píer ao pôr do sol: uma abre os braços contando vantagem e a outra escuta de braços cruzados, com vara e balde de peixes",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Dois amigos conversavam sobre pescaria, cada um querendo contar a maior vantagem.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Bento",
+      "voice": "pedro",
+      "text": "Rapaz, semana passada eu pesquei um peixe de quarenta quilos!",
+      "rate": "+1%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Caio",
+      "voice": "filho",
+      "text": "Isso não é nada. Eu pesquei um tão grande que precisei de três homens para tirar da água.",
+      "rate": "+2%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Bento",
+      "voice": "pedro",
+      "text": "Ah, para de aumentar a história.",
+      "rate": "-1%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Caio",
+      "voice": "filho",
+      "text": "E quando eu abri a barriga dele, encontrei um relógio funcionando!",
+      "rate": "+3%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Bento",
+      "voice": "pedro",
+      "text": "Funcionando?",
+      "rate": "+2%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Caio",
+      "voice": "filho",
+      "text": "Sim. Marcava exatamente meia-noite e quinze.",
+      "rate": "+1%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Bento pensou um pouco, respirou fundo e fez uma proposta.",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Bento",
+      "voice": "pedro",
+      "text": "Olha, eu diminuo meu peixe de quarenta para dez quilos. Mas você apaga essa história do relógio.",
+      "rate": "-4%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.66,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

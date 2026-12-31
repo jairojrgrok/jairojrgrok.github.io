@@ -190,6 +190,19 @@ def run_viewport(browser, name, viewport, catalog, user_agent=None):
     lazy = page.locator("[data-testid='grid'] img").first.get_attribute("loading")
     if lazy != "lazy":
         raise AssertionError(f"{name}: card images should lazy-load")
+    rated = page.locator("[data-testid='grid'] .quality:not([hidden])")
+    expected_rated = sum(1 for joke in jokes if joke.get("quality") and joke["quality"].get("stars") is not None)
+    if rated.count() != expected_rated:
+        raise AssertionError(f"{name}: expected {expected_rated} audio ratings, got {rated.count()}")
+    if expected_rated:
+        label = rated.first.get_attribute("aria-label") or ""
+        if "Qualidade do áudio" not in label:
+            raise AssertionError(f"{name}: rating is not accessible: {label}")
+    page_text = page.locator("body").inner_text()
+    for joke in jokes:
+        note = ((joke.get("quality") or {}).get("note") or "").strip()
+        if note and note in page_text:
+            raise AssertionError(f"{name}: quality note leaked onto the page for {joke['id']}")
     assert_no_overflow(page, name + " home")
     if name.endswith("desktop"):
         page.screenshot(path=str(ARTIFACTS / "piadas_home_desktop.png"), full_page=False)
@@ -335,6 +348,67 @@ def run_viewport(browser, name, viewport, catalog, user_agent=None):
             timeout=5000,
         )
 
+    if first.get("quality"):
+        player_quality = page.locator("[data-testid='player-quality']")
+        if player_quality.is_hidden() or "Qualidade do áudio" not in (player_quality.inner_text() or ""):
+            raise AssertionError(f"{name}: player is missing the audio rating")
+
+    page.click("[data-testid='back']")
+    page.wait_for_selector("[data-testid='home']:not([hidden])")
+
+    for joke in jokes:
+        open_card(page, joke["id"])
+        page.click("[data-testid='pause']")
+        visible = page.locator("[data-testid='transcript'] .line:not([hidden]) .txt").all_text_contents()
+        setup = [line["text"] for line in joke["lines"] if not line.get("punch")]
+        if visible != setup:
+            raise AssertionError(f"{name}: setup text mismatch for {joke['id']}: {visible}")
+        if not page.locator("[data-testid='punch-wait']").is_visible():
+            raise AssertionError(f"{name}: punchline revealed too early for {joke['id']}")
+        page.click("[data-testid='pause']")
+        page.evaluate("() => { window.Piadas.audio.getPlayer().playbackRate = 8; }")
+        page.wait_for_function(
+            """() => {
+              const a = window.Piadas.audio.getPlayer();
+              a.playbackRate = 8;
+              return a.ended || (a.duration && a.currentTime >= a.duration - 0.25);
+            }""",
+            timeout=20000,
+        )
+        channels = page.evaluate("() => window.Piadas.audio.getActiveChannels()")
+        if channels > 1:
+            raise AssertionError(f"{name}: overlapping audio on {joke['id']}")
+        page.click("[data-testid='back']")
+        page.wait_for_selector("[data-testid='home']:not([hidden])")
+        print(f"{name}: played {joke['id']}", flush=True)
+
+    open_card(page, jokes[0]["id"])
+    for index, joke in enumerate(jokes):
+        page.wait_for_function(
+            """(id) => window.Piadas.audio.getCurrentId() === id""",
+            arg=joke["id"],
+            timeout=8000,
+        )
+        page.evaluate("() => { window.Piadas.audio.getPlayer().playbackRate = 8; }")
+        page.wait_for_function(
+            """() => {
+              const a = window.Piadas.audio.getPlayer();
+              a.playbackRate = 8;
+              return a.ended || (a.duration && a.currentTime >= a.duration - 0.3);
+            }""",
+            timeout=20000,
+        )
+        if index < len(jokes) - 1:
+            page.wait_for_function(
+                """(id) => window.Piadas.audio.getCurrentId() === id""",
+                arg=jokes[index + 1]["id"],
+                timeout=6000,
+            )
+        else:
+            page.wait_for_timeout(2200)
+            if page.evaluate("() => window.Piadas.audio.getCurrentId()") != joke["id"]:
+                raise AssertionError(f"{name}: auto-advance should stop on the last joke")
+
     page.click("[data-testid='back']")
     page.wait_for_selector("[data-testid='home']:not([hidden])")
     stopped = page.evaluate(
@@ -427,7 +501,9 @@ def run_extra_card(browser, catalog):
         if page.evaluate("() => window.Piadas.audio.getCurrentId()") != source["id"]:
             raise AssertionError("pause did not cancel auto-advance")
 
-        page.click("[data-testid='replay']")
+        page.click("[data-testid='back']")
+        wait_ready(page)
+        open_card(page, catalog["jokes"][-1]["id"])
         page.evaluate(
             """() => {
               const a = window.Piadas.audio.getPlayer();

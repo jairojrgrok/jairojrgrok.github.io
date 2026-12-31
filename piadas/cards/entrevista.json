@@ -1,0 +1,112 @@
+{
+  "id": "entrevista",
+  "title": "A situação mais perigosa",
+  "blurb": "Na entrevista de segurança, a calma impressiona. O perigo verdadeiro, também.",
+  "imageAlt": "Um candidato sorridente numa entrevista, diante de uma entrevistadora com prancheta, numa sala clara com planta e caneca",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem foi fazer entrevista para trabalhar como segurança.",
+      "rate": "-8%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "speak": "Um homem foi fazer uma entrevista, para trabalhar como segurança."
+    },
+    {
+      "speaker": "Entrevistadora",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Você tem experiência em situações perigosas?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Candidato",
+      "voice": "antonio",
+      "text": "Muita.",
+      "rate": "-1%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Entrevistadora",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Já enfrentou algum criminoso?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Candidato",
+      "voice": "antonio",
+      "text": "Já enfrentei vários, sim.",
+      "speak": "Já enfrentei vários, sim.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Entrevistadora",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "E como você reagiu?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Candidato",
+      "voice": "antonio",
+      "text": "Sempre mantive a calma e procurei evitar qualquer confronto.",
+      "rate": "-4%",
+      "pitch": "-1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "A entrevistadora ficou impressionada e fez a última pergunta.",
+      "rate": "-8%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "speak": "A entrevistadora ficou impressionada e fez a última pergunta."
+    },
+    {
+      "speaker": "Entrevistadora",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Muito bom. E qual foi a situação mais perigosa que você já enfrentou?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Candidato",
+      "voice": "antonio",
+      "text": "Uma vez minha sogra ficou trancada comigo dentro de casa durante três dias.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "pauseBefore": 0.2,
+      "pauseAfter": 0.38
+    },
+    {
+      "speaker": "Entrevistadora",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "E você conseguiu sair?",
+      "rate": "-6%",
+      "pitch": "+6Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.42
+    },
+    {
+      "speaker": "Candidato",
+      "voice": "antonio",
+      "text": "Não. Mas ela conseguiu sair.",
+      "speak": "Não. Mas ela conseguiu sair.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "pauseBefore": 0.64,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

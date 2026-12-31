@@ -34,3 +34,17 @@ Os efeitos são sínteses originais deste repositório (`scripts/sfx.py`): sino,
 O Safari do iPhone destrava o som no `click`, define `navigator.audioSession.type = "playback"` e reusa o mesmo `<audio playsinline>` no avanço automático.
 
 O crítico segue `CRITIC.md` antes de um cartão entrar no catálogo.
+
+Cada cartão pode trazer `quality.stars` (de 1 a 5, com meio ponto) e `quality.note`. A nota fica só no JSON e neste README: a página mostra apenas “Qualidade do áudio”, as estrelas e uma palavra tirada do número. Essas notas são provisórias, porque a revisão usou transcrição e medidas, sem escuta direta. Um cartão sem `quality` continua funcionando e não mostra estrelas.
+
+Para medir uma narração sem depender só do ouvido:
+
+```bash
+python3 piadas/scripts/measure_card.py teste
+```
+
+O arquivo offline, com catálogo, imagens e áudio embutidos, sai em `/opt/cursor/artifacts/piadas-narradas.html`:
+
+```bash
+python3 piadas/scripts/build_offline.py
+```

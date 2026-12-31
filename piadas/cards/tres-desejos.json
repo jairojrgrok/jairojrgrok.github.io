@@ -1,0 +1,131 @@
+{
+  "id": "tres-desejos",
+  "title": "O terceiro desejo",
+  "blurb": "Três amigos, uma lâmpada e um desejo que ninguém esperava.",
+  "imageAlt": "Três amigos numa estrada ao entardecer ao lado de um gênio azul que sai da lâmpada dourada, com uma cesta de frutas no chão",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Três amigos estavam viajando quando encontraram uma lâmpada mágica no caminho.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Esfregaram a lâmpada, e um gênio apareceu.",
+      "rate": "-5%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.24,
+      "sfx": [
+        {
+          "id": "lamp",
+          "when": "before",
+          "gain": 0.14
+        }
+      ]
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Vocês terão direito a um desejo cada um.",
+      "rate": "-8%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.3,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "speaker": "Primeiro amigo",
+      "voice": "antonio",
+      "text": "Quero ser o homem mais bonito do mundo!",
+      "rate": "-4%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio estalou os dedos e realizou o desejo.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "speaker": "Segundo amigo",
+      "voice": "filho",
+      "text": "Quero ser o homem mais rico do mundo!",
+      "rate": "+6%",
+      "pitch": "+12Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio também realizou. O terceiro amigo começou a rir.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.11
+        }
+      ]
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "E você? Qual é o seu desejo?",
+      "rate": "-7%",
+      "pitch": "-3Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Terceiro amigo",
+      "voice": "pedro",
+      "text": "Quero que meus dois amigos voltem ao normal.",
+      "rate": "-8%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Mas por que eu faria uma coisa dessas?",
+      "rate": "-14%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.4,
+      "speak": "Mas por que eu faria uma coisa dessas?"
+    },
+    {
+      "speaker": "Terceiro amigo",
+      "voice": "pedro",
+      "text": "Porque agora eles estão tão bonitos e ricos que não vão mais pagar minha cerveja.",
+      "speak": "Porque agora eles estão tão bonitos e ricos... que não vão mais pagar minha cerveja.",
+      "rate": "-10%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.66,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

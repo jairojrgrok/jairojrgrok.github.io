@@ -1,0 +1,112 @@
+{
+  "id": "aeroporto",
+  "title": "O avião que não caísse",
+  "blurb": "Na primeira visita ao aeroporto, a curiosidade foi maior que o preço da passagem.",
+  "imageAlt": "Um homem e uma funcionária do aeroporto observam pela janela um avião branco na pista, ao pôr do sol",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um visitante foi ao aeroporto pela primeira vez e ficou encantado com os aviões.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Chegou perto de uma funcionária e perguntou com toda educação:",
+      "rate": "-7%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Visitante",
+      "voice": "antonio",
+      "text": "Moça, quanto custa este avião?",
+      "speak": "Moça, quanto custa este avião?",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Funcionária",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Depende do modelo. Alguns custam milhões.",
+      "rate": "-2%",
+      "pitch": "+7Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Visitante",
+      "voice": "antonio",
+      "text": "Tudo isso para voar?",
+      "rate": "+1%",
+      "pitch": "+2Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Funcionária",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Sim, senhor.",
+      "rate": "-3%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Ele ficou olhando o avião, pensativo, e continuou a conversa.",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Visitante",
+      "voice": "antonio",
+      "text": "E se o avião precisar de conserto?",
+      "speak": "E se o avião precisar de conserto?",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Funcionária",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Aí precisa de manutenção.",
+      "rate": "-2%",
+      "pitch": "+7Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Visitante",
+      "voice": "antonio",
+      "text": "Mas me fala uma coisa...",
+      "rate": "-5%",
+      "pitch": "+0Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Funcionária",
+      "voice": "pt-PT-RaquelNeural",
+      "text": "Pois não?",
+      "rate": "-1%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Visitante",
+      "voice": "antonio",
+      "text": "Não era mais barato fazer um avião que não caísse?",
+      "speak": "Não era mais barato fazer um avião que não caísse?",
+      "rate": "-10%",
+      "pitch": "+2Hz",
+      "volume": 1.15,
+      "pauseBefore": 0.7,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

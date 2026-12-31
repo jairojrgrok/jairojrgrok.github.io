@@ -1,0 +1,100 @@
+{
+  "id": "heranca",
+  "title": "A senha da conta",
+  "blurb": "O pai promete a herança ao filho mais esperto. A conta tem outra dona.",
+  "imageAlt": "Um senhor de cabelos brancos conversa na poltrona com os três filhos, numa sala com envelope lacrado sobre a mesinha",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um senhor muito rico chamou os três filhos e fez um anúncio.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Pai",
+      "voice": "pedro",
+      "text": "Filhos, quero deixar minha herança para quem for mais inteligente.",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Primeiro filho",
+      "voice": "filho",
+      "text": "Pai, quanto o senhor tem?",
+      "rate": "+3%",
+      "pitch": "+4Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Pai",
+      "voice": "pedro",
+      "text": "Dez milhões.",
+      "rate": "-11%",
+      "pitch": "-7Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Segundo filho",
+      "voice": "antonio",
+      "text": "E onde está o dinheiro?",
+      "rate": "-2%",
+      "pitch": "-2Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Pai",
+      "voice": "pedro",
+      "text": "Guardado no banco.",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O terceiro filho ficou pensativo e fez a pergunta que ninguém tinha feito.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Terceiro filho",
+      "voice": "filho",
+      "text": "Pai, qual é a senha da conta?",
+      "rate": "-4%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.34
+    },
+    {
+      "speaker": "Pai",
+      "voice": "pedro",
+      "text": "Finalmente apareceu alguém inteligente nesta família.",
+      "rate": "-8%",
+      "pitch": "-5Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Terceiro filho",
+      "voice": "filho",
+      "text": "Obrigado, pai. Agora pode me dizer a senha?",
+      "rate": "-4%",
+      "pitch": "+8Hz",
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Pai",
+      "voice": "pedro",
+      "text": "Não faço a menor ideia. Essa conta está no nome da sua mãe.",
+      "rate": "-12%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.68,
+      "pauseAfter": 0.38,
+      "punch": true,
+      "speak": "Não faço a menor ideia. Essa conta está no nome da sua mãe."
+    }
+  ]
+}

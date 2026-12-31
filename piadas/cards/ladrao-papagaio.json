@@ -1,0 +1,109 @@
+{
+  "id": "ladrao-papagaio",
+  "title": "O papagaio da madrugada",
+  "blurb": "De madrugada, uma voz na sala escura avisa o ladrão.",
+  "imageAlt": "Um ladrão com lanterna encara um papagaio numa gaiola, numa sala escura durante a madrugada",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um ladrão entrou numa casa durante a madrugada e começou a procurar dinheiro nos armários.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "sfx": [
+        {
+          "id": "door",
+          "when": "before",
+          "gain": 0.13
+        }
+      ]
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Jesus está vendo você!",
+      "rate": "+2%",
+      "pitch": "+18Hz",
+      "pauseBefore": 0.2,
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O ladrão congelou. Olhou para todos os lados e não viu ninguém. Mesmo assim, continuou a busca.",
+      "rate": "-7%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Jesus está vendo você!",
+      "rate": "+2%",
+      "pitch": "+18Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Com o coração apertado, ele acendeu a lanterna e encontrou um papagaio numa gaiola.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Ladrão",
+      "voice": "ladrao",
+      "text": "Foi você que falou?",
+      "rate": "+1%",
+      "pitch": "-2Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Fui!",
+      "rate": "+2%",
+      "pitch": "+18Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Ladrão",
+      "voice": "ladrao",
+      "text": "Ah, então está bem. Qual é o seu nome?",
+      "rate": "-1%",
+      "pitch": "-3Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Moisés.",
+      "rate": "+2%",
+      "pitch": "+18Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Ladrão",
+      "voice": "ladrao",
+      "text": "Moisés? Que nome diferente para um papagaio.",
+      "rate": "+2%",
+      "pitch": "-1Hz",
+      "pauseBefore": 0.1,
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "O mesmo dono colocou o nome de Jesus no cão que está atrás de você.",
+      "rate": "-2%",
+      "pitch": "+18Hz",
+      "pauseBefore": 0.7,
+      "pauseAfter": 0.4,
+      "punch": true,
+      "speak": "O mesmo dono colocou o nome de Jesus no cão que está atrás de você."
+    }
+  ]
+}

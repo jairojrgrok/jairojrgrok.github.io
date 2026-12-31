@@ -1,0 +1,92 @@
+{
+  "id": "pato",
+  "title": "Não pise nos patos",
+  "blurb": "No céu, a regra era simples. O castigo, nem tanto.",
+  "imageAlt": "Três mulheres sorridentes diante do portão dourado do céu, com São Pedro, patinhos amarelos e nuvens",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Três amigas chegaram juntas à porta do céu.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28,
+      "sfx": [{ "id": "chime", "when": "before", "gain": 0.12 }]
+    },
+    {
+      "speaker": "São Pedro",
+      "voice": "pedro",
+      "text": "Sejam bem-vindas. Aqui só existe uma regra: não pise nos patos.",
+      "speak": "Sejam bem-vindas. Aqui só existe uma regra: não pise nos patos.",
+      "rate": "-10%",
+      "pitch": "-6Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O jardim estava cheio de patinhos. A primeira, ainda distraída, pisou num deles.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.26,
+      "sfx": [{ "id": "quack", "when": "after", "gain": 0.14 }]
+    },
+    {
+      "speaker": "São Pedro",
+      "voice": "pedro",
+      "text": "Você quebrou a regra. O castigo é ficar presa numa corrente, para sempre, ao lado deste homem.",
+      "speak": "Você quebrou a regra. O castigo é ficar presa numa corrente, para sempre, ao lado deste homem.",
+      "rate": "-9%",
+      "pitch": "-5Hz",
+      "pauseBefore": 0.16,
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Era o homem mais feio que ela já tinha visto. Dias depois, a segunda pisou num pato e recebeu o mesmo castigo.",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "pauseAfter": 0.28,
+      "sfx": [{ "id": "quack", "when": "after", "gain": 0.12 }]
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "A terceira passou a andar olhando o chão, passo por passo. Meses se foram sem um único deslize.",
+      "rate": "-7%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um dia, São Pedro apareceu com o homem mais bonito que ela já tinha visto e prendeu os dois na mesma corrente, sem dizer palavra.",
+      "rate": "-5%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.36
+    },
+    {
+      "speaker": "Clara",
+      "voice": "moca",
+      "text": "Ué, o que foi que eu fiz pra ganhar este homem?",
+      "speak": "Ué, o que foi que eu fiz pra ganhar este homem?",
+      "rate": "-8%",
+      "pitch": "+10Hz",
+      "pauseBefore": 0.18,
+      "pauseAfter": 0.42
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "filho",
+      "text": "Você, eu não sei não. Mas eu pisei num pato.",
+      "speak": "Você, eu não sei não. Mas eu pisei num pato.",
+      "rate": "-10%",
+      "pitch": "+2Hz",
+      "pauseBefore": 0.68,
+      "pauseAfter": 0.38,
+      "punch": true
+    }
+  ]
+}

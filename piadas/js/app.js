@@ -54,6 +54,40 @@
     return Math.abs(hash);
   }
 
+  function qualityWord(stars) {
+    if (stars < 3) return "Precisa melhorar";
+    if (stars < 4) return "Mais ou menos";
+    if (stars < 4.5) return "Boa";
+    if (stars < 5) return "Top";
+    return "Ótima";
+  }
+
+  function starText(stars) {
+    var full = Math.floor(stars);
+    var half = stars - full >= 0.5;
+    var out = "";
+    for (var i = 0; i < 5; i++) {
+      if (i < full) out += "★";
+      else if (i === full && half) out += "½";
+      else out += "☆";
+    }
+    return out;
+  }
+
+  function fillQuality(el, joke) {
+    var stars = joke && joke.quality ? Number(joke.quality.stars) : NaN;
+    if (!el) return;
+    if (!isFinite(stars)) {
+      el.hidden = true;
+      el.textContent = "";
+      return;
+    }
+    var label = "Qualidade do áudio: " + String(stars).replace(".", ",") + " de 5. " + qualityWord(stars);
+    el.hidden = false;
+    el.setAttribute("aria-label", label);
+    el.textContent = "Qualidade do áudio " + starText(stars) + " " + qualityWord(stars);
+  }
+
   function paintFor(joke, speaker) {
     var narrator = catalog.narrator || "Narradora";
     if (speaker === narrator && catalog.speakers && catalog.speakers[narrator]) {
@@ -111,11 +145,12 @@
       btn.dataset.testid = "card-" + joke.id;
       btn.dataset.id = joke.id;
       btn.setAttribute("aria-label", "Ouvir a piada " + joke.title);
-      btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span></span>';
+      btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span></span><em class="quality" hidden></em>';
       btn.querySelector("img").src = joke.image;
       btn.querySelector("img").alt = joke.imageAlt || joke.title;
       btn.querySelector("strong").textContent = joke.title;
       btn.querySelector("span").textContent = joke.blurb;
+      fillQuality(btn.querySelector(".quality"), joke);
       btn.addEventListener("click", function () {
         openJoke(index, true);
       });
@@ -218,6 +253,7 @@
     heroEl.hidden = true;
     document.body.dataset.screen = "player";
     titleEl.textContent = joke.title;
+    fillQuality(document.getElementById("player-quality"), joke);
     imageEl.src = joke.image;
     imageEl.alt = joke.imageAlt || joke.title;
     counterEl.textContent = (index + 1) + " de " + jokes.length;
@@ -372,27 +408,33 @@
 
   writeAutoAdvance(readAutoAdvance());
 
-  fetch("data/jokes.json")
-    .then(function (res) {
-      if (!res.ok) throw new Error("catalog");
-      return res.json();
-    })
-    .then(function (data) {
-      catalog = data || {};
-      jokes = catalog.jokes || [];
-      if (catalog.lead) leadEl.textContent = catalog.lead;
-      if (catalog.title) document.title = catalog.title;
-      renderGrid();
-      document.body.dataset.ready = "true";
-      var id = parseHash();
-      var index = jokeById(id);
-      if (index >= 0) openJoke(index, false);
-      else {
-        if (id) setHash("", true);
-        document.body.dataset.screen = "home";
-      }
-    })
-    .catch(function () {
-      gridEl.textContent = "Não deu para abrir as piadas agora.";
-    });
+  function start(data) {
+    catalog = data || {};
+    jokes = catalog.jokes || [];
+    if (catalog.lead) leadEl.textContent = catalog.lead;
+    if (catalog.title) document.title = catalog.title;
+    renderGrid();
+    document.body.dataset.ready = "true";
+    var id = parseHash();
+    var index = jokeById(id);
+    if (index >= 0) openJoke(index, false);
+    else {
+      if (id) setHash("", true);
+      document.body.dataset.screen = "home";
+    }
+  }
+
+  if (window.PIADAS_CATALOG) {
+    start(window.PIADAS_CATALOG);
+  } else {
+    fetch("data/jokes.json")
+      .then(function (res) {
+        if (!res.ok) throw new Error("catalog");
+        return res.json();
+      })
+      .then(start)
+      .catch(function () {
+        gridEl.textContent = "Não deu para abrir as piadas agora.";
+      });
+  }
 })();

@@ -1,0 +1,87 @@
+{
+  "id": "cachorro-fala",
+  "title": "O cachorro que falava",
+  "blurb": "O anúncio prometia um cão falante e barato. O motivo do preço vem depois.",
+  "imageAlt": "Um menino se debruça no portão do quintal enquanto um cão de lenço vermelho sorri e a dona observa de braços cruzados",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um rapaz viu um anúncio de um cachorro que fala, vendido por apenas quinhentos reais.",
+      "speak": "Um rapaz viu um anúncio de um cachorro que fala, vendido por apenas quinhentos reais.",
+      "rate": "-8%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Achou estranho, mas foi até a casa da vendedora. No quintal, perguntou ao cachorro:",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Você realmente fala, cachorro?",
+      "speak": "Você realmente fala, cachorro?",
+      "rate": "-8%",
+      "pitch": "+6Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Cachorro",
+      "voice": "cao",
+      "text": "Claro que eu falo!",
+      "rate": "-2%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.26,
+      "speak": "Claro que eu falo!"
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Então conte a sua história.",
+      "rate": "+0%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Cachorro",
+      "voice": "cao",
+      "text": "Já trabalhei para a polícia, ajudei a encontrar pessoas desaparecidas, viajei pelo mundo e até participei de operações secretas.",
+      "rate": "-6%",
+      "pitch": "-9Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O rapaz ficou maravilhado e se virou para a dona.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Por que a senhora está vendendo um cachorro desses por apenas quinhentos reais?",
+      "rate": "+1%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.38
+    },
+    {
+      "speaker": "Dona",
+      "voice": "moca",
+      "text": "Porque ele mente demais. Nunca saiu do quintal.",
+      "speak": "Porque ele mente demais. Nunca saiu do quintal.",
+      "rate": "-14%",
+      "pitch": "+12Hz",
+      "pauseBefore": 0.72,
+      "pauseAfter": 0.38,
+      "punch": true,
+      "volume": 1.12
+    }
+  ]
+}

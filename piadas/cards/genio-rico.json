@@ -1,0 +1,132 @@
+{
+  "id": "genio-rico",
+  "title": "Ficar rico, disse o gênio",
+  "blurb": "Um pedido no deserto, um gênio literal e uma segunda chance.",
+  "imageAlt": "Um menino segura uma lanterna no deserto à noite, diante de um gênio de turbante, com uma moeda brilhando na areia",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um rapaz encontrou uma lâmpada mágica no deserto e chamou o gênio.",
+      "rate": "-6%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.24,
+      "sfx": [
+        {
+          "id": "lamp",
+          "when": "after",
+          "gain": 0.14
+        }
+      ]
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Você pode pedir qualquer coisa.",
+      "rate": "-8%",
+      "pitch": "-4Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.3,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Quero ficar rico!",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Muito bem.",
+      "rate": "-9%",
+      "pitch": "-3Hz",
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio fez um estalo com os dedos e deixou o rapaz com cara de rico.",
+      "rate": "-5%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.32,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.13
+        }
+      ]
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Mas eu continuo sem dinheiro!",
+      "rate": "+1%",
+      "pitch": "+6Hz",
+      "pauseBefore": 0.14,
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Você pediu para ficar rico. Não pediu para ter dinheiro.",
+      "rate": "-7%",
+      "pitch": "-4Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Então eu quero ter dinheiro!",
+      "rate": "+2%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.26
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O gênio fez outro estalo com os dedos e colocou uma nota de dois reais na mão dele.",
+      "speak": "O gênio fez outro estalo, com os dedos, e colocou uma nota de dois reais na mão dele.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3,
+      "sfx": [
+        {
+          "id": "magic",
+          "when": "before",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "speaker": "Rapaz",
+      "voice": "antonio",
+      "text": "Mas isso é muito pouco!",
+      "rate": "+2%",
+      "pitch": "+7Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.4
+    },
+    {
+      "speaker": "Gênio",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "E você queria que eu começasse por milhões? Sou gênio, não sou um banco.",
+      "speak": "E você queria que eu começasse por milhões? Sou gênio, não sou um banco.",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "pauseBefore": 0.68,
+      "pauseAfter": 0.38,
+      "punch": true,
+      "volume": 1.18
+    }
+  ]
+}
