@@ -1,0 +1,83 @@
+{
+  "id": "consulta-caipira",
+  "title": "A consulta do caipira",
+  "blurb": "O médico perguntou o que ele tinha. A resposta veio com galinha e quiabo.",
+  "imageAlt": "Um homem de chapéu de palha conversa com um médico de jaleco branco numa clínica simples",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira foi numa consulta. O médico perguntou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34,
+      "sfx": [{ "id": "farm", "when": "before", "gain": 0.08 }]
+    },
+    {
+      "speaker": "Médico",
+      "voice": "medico",
+      "text": "O que o senhor tem?",
+      "rate": "-3%",
+      "pitch": "-2Hz",
+      "pauseAfter": 0.82
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Uma muié, uma vaca e uma galinha...",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.85
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O médico explicou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Médico",
+      "voice": "medico",
+      "text": "Não é isso. O que o senhor está sentindo?",
+      "rate": "-3%",
+      "pitch": "-2Hz",
+      "pauseAfter": 0.82
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira pensou e falou:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.7
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ah, tá!",
+      "rate": "-14%",
+      "pitch": "-8Hz",
+      "pauseAfter": 1.05
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Vontade de largá a muié, vendê a vaca e comê a galinha com quiabo!",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}

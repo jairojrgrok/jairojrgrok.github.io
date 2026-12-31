@@ -108,6 +108,23 @@ def prepare(card: dict) -> dict:
     }
     if card.get("speakers"):
         joke["speakers"] = card["speakers"]
+    genres = card.get("genres")
+    if genres is None and card.get("genre"):
+        genres = [card.get("genre")]
+    if genres is not None:
+        if isinstance(genres, str):
+            genres = [genres]
+        if not isinstance(genres, list):
+            fail("genres precisa ser uma lista de ids, por exemplo [\"caipira\"]")
+        cleaned_genres = []
+        for item in genres:
+            genre_id = str(item or "").strip().lower()
+            if not genre_id or not genre_id.replace("-", "").isalnum():
+                fail("cada gênero precisa ser um id minúsculo, como caipira")
+            if genre_id not in cleaned_genres:
+                cleaned_genres.append(genre_id)
+        if cleaned_genres:
+            joke["genres"] = cleaned_genres
     return joke
 
 

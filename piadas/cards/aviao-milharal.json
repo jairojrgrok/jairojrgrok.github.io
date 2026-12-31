@@ -1,0 +1,76 @@
+{
+  "id": "aviao-milharal",
+  "title": "O avião de perto",
+  "blurb": "Um caipira disse que já tinha visto um avião bem de perto.",
+  "imageAlt": "Dois homens de chapéu de palha olham um avião passar sobre um milharal",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Dois caipiras conversavam na beira da estrada, quando um viu um avião no céu. Aí o primeiro falou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34,
+      "sfx": [{ "id": "airplane", "when": "before", "gain": 0.1 }]
+    },
+    {
+      "speaker": "Primeiro",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Olha só, um avião!",
+      "rate": "-14%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.85
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O segundo respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Segundo",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ah, isso num é nada. Eu já vi um desses bem de perto.",
+      "rate": "-16%",
+      "pitch": "-11Hz",
+      "pauseAfter": 0.85
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O primeiro ficou impressionado e perguntou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Primeiro",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Sério? Como foi isso?",
+      "rate": "-14%",
+      "pitch": "-6Hz",
+      "pauseAfter": 0.85
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "E o segundo caipira respondeu:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.95
+    },
+    {
+      "speaker": "Segundo",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Bem... ele caiu no meu milharal.",
+      "rate": "-18%",
+      "pitch": "-11Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}

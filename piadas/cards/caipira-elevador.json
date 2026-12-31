@@ -1,0 +1,60 @@
+{
+  "id": "caipira-elevador",
+  "title": "O botão do geral",
+  "blurb": "No elevador, o caipira achou um botão escrito G e quis saber o que ele fazia.",
+  "imageAlt": "Um homem de chapéu de palha aponta para os botões de um elevador, ao lado de um passageiro de terno",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um caipira entrou num elevador pela primeira vez, olhou os botões e perguntou pro passageiro:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34,
+      "sfx": [{ "id": "ding", "when": "before", "gain": 0.12 }]
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ocê sabe pra que serve esse G aí?",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.8
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O passageiro respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Passageiro",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "É o botão do geral. Leva todo mundo.",
+      "rate": "-2%",
+      "pitch": "+3Hz",
+      "pauseAfter": 0.8
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira olhou de novo e falou:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.9
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Uai, então aperta aí o particular, uai.",
+      "rate": "-12%",
+      "pitch": "-10Hz",
+      "pauseBefore": 0.15,
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}

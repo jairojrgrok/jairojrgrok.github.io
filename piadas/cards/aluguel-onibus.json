@@ -1,0 +1,84 @@
+{
+  "id": "aluguel-onibus",
+  "title": "O ônibus da porta",
+  "blurb": "O homem quis saber se passava ônibus na porta da casa. O caipira lembrou de outras coisas.",
+  "imageAlt": "Um homem da cidade conversa com um caipira de chapéu de palha diante de uma casa, com geladeira e sofá na calçada",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um sujeito procurava casa pra alugar e perguntou pra um caipira na rua:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.34,
+      "sfx": [{ "id": "rooster", "when": "before", "gain": 0.09 }]
+    },
+    {
+      "speaker": "Sujeito",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Moço, você sabe quanto está o aluguel dessa casa?",
+      "rate": "-2%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.82
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Tá setecentos e cinquenta reais.",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.9
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O sujeito perguntou de novo:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Sujeito",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "E passa ônibus aqui na porta?",
+      "rate": "-2%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.82
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira respondeu:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.7
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Rapaiz!",
+      "rate": "-12%",
+      "pitch": "-8Hz",
+      "pauseAfter": 0.95
+    },
+    {
+      "speaker": "Caipira",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Já vi passá geladeira, fogão, sofá... Mas ônibus, nunca vi passá não.",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseBefore": 0.2,
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}

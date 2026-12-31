@@ -16,6 +16,8 @@ O comando gera `assets/audio/<id>.mp3`, grava os tempos das legendas, valida o c
 
 Na primeira inclusão, o script grava `addedAt` com a hora atual em America/Sao_Paulo. Se o cartão já existia, esse valor permanece. A página mostra os cartões com `addedAt` primeiro, do mais novo para o mais antigo; os sem data ficam depois, na ordem do arquivo. O selo “Nova piada” aparece por `newForDays` dias (padrão 7). Um cartão pode forçar o selo com `"new": true` ou escondê-lo com `"new": false`.
 
+Um cartão pode trazer `"genres": ["caipira"]`. O id é minúsculo e estável, para um filtro depois. O texto da etiqueta vem de `genreLabels` no catálogo. Sem `genres`, o cartão não mostra etiqueta. O selo “Nova piada” e a etiqueta de gênero podem aparecer juntos.
+
 Para refazer só o que mudou:
 
 ```bash
@@ -31,7 +33,7 @@ python3 piadas/tests/test_piadas.py
 
 A narradora usa `pt-BR-FranciscaNeural`. O personagem masculino usa `pt-BR-AntonioNeural`. Cada linha pode mudar `rate`, `pitch`, pausas e o texto falado (`speak`).
 
-Os efeitos são sínteses originais deste repositório (`scripts/sfx.py`): sino, lâmpada, magia, ondas, tempestade, porta, grasnado e batida. Licença: obra original do projeto, livre para uso nesta página. O rimshot do final também é original. Eles entram no MP3, em volume baixo, e não devem cobrir a fala.
+Os efeitos são sínteses originais deste repositório (`scripts/sfx.py`): sino, lâmpada, magia, ondas, tempestade, porta, grasnado, batida, palma, estalo, motores, sanfona, campainha de elevador, papagaio, galo, terreiro e avião. Licença: obra original do projeto, livre para uso nesta página. O rimshot do final também é original. Eles entram no MP3, em volume baixo, e não devem cobrir a fala.
 
 O Safari do iPhone destrava o som no `click`, define `navigator.audioSession.type = "playback"` e reusa o mesmo `<audio playsinline>` no avanço automático. O áudio da próxima piada fica pronto antes do fim da atual. Se o Safari recusar o `play()`, aparece o botão “Toque para continuar”.
 

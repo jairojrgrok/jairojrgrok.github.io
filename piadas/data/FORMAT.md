@@ -76,13 +76,15 @@ Campos de entrega (`speak`, `rate`, `pitch`, `volume`, pausas, `sfx`) ficam no J
 
 `addedAt` é a data-hora ISO da inclusão, preenchida por `add_card.py`. Cartão sem `addedAt` conta como antigo. `new`: `true` ou `false` força o selo ligado ou desligado, mesmo fora da janela de `newForDays`.
 
+`genres` é opcional: uma lista de ids minúsculos e estáveis, por exemplo `["caipira"]`. O rótulo visível vem de `genreLabels` no catálogo (`"caipira": "Caipira"`). Cartão sem `genres` não mostra etiqueta. O id fica no JSON para um filtro futuro; a página ainda não filtra.
+
 ## Efeitos
 
 Cada linha pode ter `sfx`, uma lista de momentos:
 
 | Campo | Uso |
 | --- | --- |
-| `id` | `chime`, `lamp`, `magic`, `waves`, `storm`, `door`, `quack`, `knock`, `clap`, `snap`, `fusca`, `ferrari`, `scooter` |
+| `id` | `chime`, `lamp`, `magic`, `waves`, `storm`, `door`, `quack`, `knock`, `clap`, `snap`, `fusca`, `ferrari`, `scooter`, `sanfona`, `ding`, `parrot`, `rooster`, `farm`, `airplane` |
 | `when` | `before`, `during` ou `after` a fala |
 | `gain` | volume baixo, para não cobrir a voz |
 

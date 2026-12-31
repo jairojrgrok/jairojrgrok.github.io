@@ -140,6 +140,69 @@ def scooter() -> np.ndarray:
     return _engine(210, 0.55, 2.4, 41)
 
 
+def sanfona() -> np.ndarray:
+    n = int(SR * 1.15)
+    t = np.arange(n, dtype=np.float32) / SR
+    bellows = 0.55 + 0.45 * np.sin(2 * np.pi * 5.5 * t)
+    chord = (
+        np.sin(2 * np.pi * 196 * t)
+        + 0.7 * np.sin(2 * np.pi * 247 * t)
+        + 0.55 * np.sin(2 * np.pi * 294 * t)
+        + 0.25 * np.sin(2 * np.pi * 392 * t)
+    )
+    env = np.minimum(1.0, t * 10) * np.exp(-t * 1.1)
+    return _norm((chord * bellows * env).astype(np.float32), 0.42)
+
+
+def ding() -> np.ndarray:
+    t = np.arange(int(SR * 0.7), dtype=np.float32) / SR
+    tone = np.sin(2 * np.pi * 988 * t) * np.exp(-t * 4.5)
+    tone += 0.35 * np.sin(2 * np.pi * 1480 * t) * np.exp(-t * 6)
+    return _norm(tone.astype(np.float32), 0.48)
+
+
+def parrot() -> np.ndarray:
+    t = np.arange(int(SR * 0.32), dtype=np.float32) / SR
+    freq = 920 + 280 * np.sin(2 * np.pi * 18 * t)
+    body = np.sin(2 * np.pi * freq * t) * np.exp(-t * 7)
+    rasp = np.sin(2 * np.pi * freq * 1.7 * t) * 0.4 * np.exp(-t * 9)
+    one = (body + rasp).astype(np.float32)
+    gap = np.zeros(int(SR * 0.07), dtype=np.float32)
+    return _norm(np.concatenate([one, gap, one * 0.8]), 0.44)
+
+
+def rooster() -> np.ndarray:
+    n = int(SR * 0.85)
+    t = np.arange(n, dtype=np.float32) / SR
+    freq = 420 + 180 * np.minimum(t / 0.25, 1.0) - 90 * np.clip((t - 0.45) / 0.3, 0, 1)
+    body = np.sin(2 * np.pi * freq * t)
+    buzz = 0.3 * np.sin(2 * np.pi * freq * 2 * t)
+    env = np.minimum(1.0, t * 14) * np.exp(-np.clip(t - 0.35, 0, None) * 4)
+    return _norm(((body + buzz) * env).astype(np.float32), 0.42)
+
+
+def farm() -> np.ndarray:
+    rng = np.random.default_rng(53)
+    n = int(SR * 1.3)
+    t = np.arange(n, dtype=np.float32) / SR
+    noise = rng.standard_normal(n).astype(np.float32)
+    noise = np.convolve(noise, np.ones(40, dtype=np.float32) / 40, mode="same")
+    chirp = np.sin(2 * np.pi * (1800 + 400 * np.sin(2 * np.pi * 9 * t)) * t) * (np.sin(2 * np.pi * 3 * t) > 0.6)
+    env = np.minimum(1.0, t * 6) * np.exp(-t * 0.8)
+    return _norm(((noise * 0.35 + chirp * 0.25) * env).astype(np.float32), 0.32)
+
+
+def airplane() -> np.ndarray:
+    rng = np.random.default_rng(61)
+    n = int(SR * 1.4)
+    t = np.arange(n, dtype=np.float32) / SR
+    noise = rng.standard_normal(n).astype(np.float32)
+    noise = np.convolve(noise, np.ones(24, dtype=np.float32) / 24, mode="same")
+    drone = np.sin(2 * np.pi * (90 + 40 * t) * t)
+    env = np.minimum(1.0, t * 3) * np.exp(-t * 0.9)
+    return _norm(((noise * 0.7 + drone * 0.35) * env).astype(np.float32), 0.4)
+
+
 def rimshot() -> np.ndarray:
     t = np.arange(int(SR * 1.15), dtype=np.float32) / SR
     out = np.zeros_like(t)
@@ -180,6 +243,12 @@ EFFECTS = {
     "fusca": fusca,
     "ferrari": ferrari,
     "scooter": scooter,
+    "sanfona": sanfona,
+    "ding": ding,
+    "parrot": parrot,
+    "rooster": rooster,
+    "farm": farm,
+    "airplane": airplane,
 }
 
 

@@ -135,6 +135,45 @@
     return badge;
   }
 
+  function jokeGenres(joke) {
+    var raw = joke && joke.genres;
+    if (!raw) return [];
+    if (typeof raw === "string") raw = [raw];
+    if (!Array.isArray(raw)) return [];
+    var out = [];
+    raw.forEach(function (id) {
+      id = String(id || "").trim().toLowerCase();
+      if (id && out.indexOf(id) < 0) out.push(id);
+    });
+    return out;
+  }
+
+  function genreLabel(id) {
+    var labels = catalog.genreLabels || {};
+    if (labels[id]) return String(labels[id]);
+    return id.charAt(0).toUpperCase() + id.slice(1);
+  }
+
+  function makeGenreTag(id, testid) {
+    var tag = document.createElement("span");
+    tag.className = "genre-tag";
+    tag.dataset.testid = testid;
+    tag.dataset.genre = id;
+    tag.textContent = genreLabel(id);
+    return tag;
+  }
+
+  function fillPlayerGenres(joke) {
+    var host = titleEl.parentNode;
+    if (!host) return;
+    var old = host.querySelectorAll(".genre-tag");
+    for (var i = 0; i < old.length; i++) old[i].remove();
+    jokeGenres(joke).forEach(function (id, index) {
+      var tag = makeGenreTag(id, index === 0 ? "player-genre" : "player-genre-" + id);
+      host.insertBefore(tag, titleEl);
+    });
+  }
+
   function fillPlayerNewBadge(joke) {
     var host = titleEl.parentNode;
     if (!host) return;
@@ -203,13 +242,18 @@
       btn.dataset.testid = "card-" + joke.id;
       btn.dataset.id = joke.id;
       var fresh = isNewJoke(joke);
-      btn.setAttribute("aria-label", "Ouvir a piada " + joke.title + (fresh ? ". Nova piada" : ""));
+      var genres = jokeGenres(joke);
+      var genreNames = genres.map(genreLabel).join(", ");
+      btn.setAttribute("aria-label", "Ouvir a piada " + joke.title + (genreNames ? ". " + genreNames : "") + (fresh ? ". Nova piada" : ""));
       btn.innerHTML = '<img alt="" loading="lazy" decoding="async"><strong></strong><span class="blurb"></span><em class="quality" hidden></em>';
       btn.querySelector("img").src = joke.image;
       btn.querySelector("img").alt = joke.imageAlt || joke.title;
       btn.querySelector("strong").textContent = joke.title;
       btn.querySelector(".blurb").textContent = joke.blurb;
       fillQuality(btn.querySelector(".quality"), joke);
+      genres.forEach(function (id) {
+        btn.insertBefore(makeGenreTag(id, "genre-" + joke.id + "-" + id), btn.querySelector("strong"));
+      });
       if (fresh) btn.insertBefore(makeNewBadge("new-badge-" + joke.id), btn.querySelector("strong"));
       btn.addEventListener("click", function () {
         openJoke(index, true);
@@ -352,6 +396,7 @@
     document.body.dataset.screen = "player";
     titleEl.textContent = joke.title;
     fillPlayerNewBadge(joke);
+    fillPlayerGenres(joke);
     fillQuality(document.getElementById("player-quality"), joke);
     imageEl.src = joke.image;
     imageEl.alt = joke.imageAlt || joke.title;

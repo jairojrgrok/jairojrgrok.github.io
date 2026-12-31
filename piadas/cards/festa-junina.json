@@ -1,0 +1,60 @@
+{
+  "id": "festa-junina",
+  "title": "O ensaio do bolo",
+  "blurb": "A festa ainda não tinha música. Os dois amigos acharam o que ensaiar.",
+  "imageAlt": "Dois homens adultos de chapéu de palha numa festa junina, com bolo de milho na mesa e sanfoneiros ao fundo",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Dois amigos chegaram cedo na festa junina. Um olhou em volta e perguntou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.32,
+      "sfx": [{ "id": "sanfona", "when": "before", "gain": 0.1 }]
+    },
+    {
+      "speaker": "Primeiro",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Uai, cadê a música?",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.78
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O outro respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Segundo",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ainda tá no ensaio.",
+      "rate": "-14%",
+      "pitch": "-5Hz",
+      "pauseAfter": 0.8
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O primeiro pensou um pouco e falou:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.85
+    },
+    {
+      "speaker": "Primeiro",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Então vamo ensaiar comer o bolo.",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseBefore": 0.2,
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}
