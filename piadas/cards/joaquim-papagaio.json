@@ -1,0 +1,140 @@
+{
+  "id": "joaquim-papagaio",
+  "title": "O papagaio de greve",
+  "blurb": "O Joaquim comprou um papagaio que contava piada. Em casa, o bicho mudou de ideia.",
+  "imageAlt": "Um homem de chapéu de palha ri com um papagaio verde numa loja, enquanto o vendedor observa ao fundo",
+  "genres": ["caipira"],
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O caipira Joaquim entrou numa loja da cidade, viu um papagaio e perguntou pro vendedor:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.32,
+      "sfx": [{ "id": "parrot", "when": "before", "gain": 0.1 }]
+    },
+    {
+      "speaker": "Joaquim",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ô moço, o que esse papagaio sabe falá?",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.78
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O vendedor respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Vendedor",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ele fala cinco idiomas e ainda conta piada.",
+      "rate": "-1%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.78
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O Joaquim pediu uma. O papagaio olhou pra ele e perguntou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.3
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Por que o caipira atravessou a estrada?",
+      "rate": "+6%",
+      "pitch": "+14Hz",
+      "pauseAfter": 0.75
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O Joaquim respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Joaquim",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Sei não. Por quê?",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.75
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O papagaio falou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Pra ver o frango ir pro outro lado!",
+      "rate": "+6%",
+      "pitch": "+14Hz",
+      "pauseAfter": 0.7
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O Joaquim riu e comprou o papagaio na hora. Em casa, pediu outra piada. O papagaio respondeu:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.32
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "Peraí. Hoje eu tô de greve. Só trabalho de segunda a sexta.",
+      "rate": "+4%",
+      "pitch": "+14Hz",
+      "pauseAfter": 0.78
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O Joaquim estranhou e falou:",
+      "rate": "-3%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.28
+    },
+    {
+      "speaker": "Joaquim",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ocê num me disse isso lá na loja!",
+      "rate": "-16%",
+      "pitch": "-10Hz",
+      "pauseAfter": 0.8
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "E o papagaio respondeu:",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "pauseAfter": 0.95
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "papagaio",
+      "text": "E você não me perguntou dos meus direitos trabalhistas!",
+      "rate": "+2%",
+      "pitch": "+12Hz",
+      "pauseBefore": 0.12,
+      "pauseAfter": 0.28,
+      "punch": true
+    }
+  ]
+}

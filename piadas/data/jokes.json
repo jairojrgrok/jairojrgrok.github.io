@@ -4,6 +4,9 @@
   "narrator": "Narradora",
   "autoAdvanceMs": 1800,
   "newForDays": 7,
+  "genreLabels": {
+    "caipira": "Caipira"
+  },
   "speakers": {
     "Narradora": {
       "background": "#F3E0B5",
@@ -57,6 +60,773 @@
     }
   ],
   "jokes": [
+    {
+      "id": "festa-junina",
+      "title": "O ensaio do bolo",
+      "blurb": "A festa ainda não tinha música. Os dois amigos acharam o que ensaiar.",
+      "image": "assets/images/festa-junina.webp",
+      "imageAlt": "Dois homens adultos de chapéu de palha numa festa junina, com bolo de milho na mesa e sanfoneiros ao fundo",
+      "audio": "assets/audio/festa-junina.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Dois amigos chegaram cedo na festa junina. Um olhou em volta e perguntou:",
+          "start": 1.33,
+          "end": 5.997,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32,
+          "sfx": [
+            {
+              "id": "sanfona",
+              "when": "before",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Uai, cadê a música?",
+          "start": 6.317,
+          "end": 8.121,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.78
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O outro respondeu:",
+          "start": 8.901,
+          "end": 9.99,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Segundo",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ainda tá no ensaio.",
+          "start": 10.29,
+          "end": 11.674,
+          "punch": false,
+          "rate": "-14%",
+          "pitch": "-5Hz",
+          "pauseAfter": 0.8
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O primeiro pensou um pouco e falou:",
+          "start": 12.474,
+          "end": 14.354,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.85
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Então vamo ensaiar comer o bolo.",
+          "start": 15.404,
+          "end": 17.65,
+          "punch": true,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseBefore": 0.2,
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 15.404,
+      "duration": 19.46,
+      "addedAt": "2026-12-31T12:33:22-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "Narração curta e o final saiu claro. Os dois amigos usam a mesma voz de base, com tons diferentes.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "caipira-elevador",
+      "title": "O botão do geral",
+      "blurb": "No elevador, o caipira achou um botão escrito G e quis saber o que ele fazia.",
+      "image": "assets/images/caipira-elevador.webp",
+      "imageAlt": "Um homem de chapéu de palha aponta para os botões de um elevador, ao lado de um passageiro de terno",
+      "audio": "assets/audio/caipira-elevador.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um caipira entrou num elevador pela primeira vez, olhou os botões e perguntou pro passageiro:",
+          "start": 0.88,
+          "end": 6.094,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.34,
+          "sfx": [
+            {
+              "id": "ding",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ocê sabe pra que serve esse G aí?",
+          "start": 6.434,
+          "end": 8.791,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.8
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O passageiro respondeu:",
+          "start": 9.591,
+          "end": 10.999,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Passageiro",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "É o botão do geral. Leva todo mundo.",
+          "start": 11.299,
+          "end": 14.611,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+3Hz",
+          "pauseAfter": 0.8
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira olhou de novo e falou:",
+          "start": 15.411,
+          "end": 17.269,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.9
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Uai, então aperta aí o particular, uai.",
+          "start": 18.319,
+          "end": 21.46,
+          "punch": true,
+          "rate": "-12%",
+          "pitch": "-10Hz",
+          "pauseBefore": 0.15,
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 18.319,
+      "duration": 23.27,
+      "addedAt": "2026-12-31T12:33:21-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O contraste entre o passageiro e o caipira ficou audível, e o final saiu claro.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "joaquim-papagaio",
+      "title": "O papagaio de greve",
+      "blurb": "O Joaquim comprou um papagaio que contava piada. Em casa, o bicho mudou de ideia.",
+      "image": "assets/images/joaquim-papagaio.webp",
+      "imageAlt": "Um homem de chapéu de palha ri com um papagaio verde numa loja, enquanto o vendedor observa ao fundo",
+      "audio": "assets/audio/joaquim-papagaio.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira Joaquim entrou numa loja da cidade, viu um papagaio e perguntou pro vendedor:",
+          "start": 0.89,
+          "end": 6.014,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32,
+          "sfx": [
+            {
+              "id": "parrot",
+              "when": "before",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "Joaquim",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ô moço, o que esse papagaio sabe falá?",
+          "start": 6.334,
+          "end": 9.423,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.78
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O vendedor respondeu:",
+          "start": 10.203,
+          "end": 11.48,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Vendedor",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ele fala cinco idiomas e ainda conta piada.",
+          "start": 11.78,
+          "end": 14.385,
+          "punch": false,
+          "rate": "-1%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.78
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O Joaquim pediu uma. O papagaio olhou pra ele e perguntou:",
+          "start": 15.165,
+          "end": 19.087,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Por que o caipira atravessou a estrada?",
+          "start": 19.387,
+          "end": 21.297,
+          "punch": false,
+          "rate": "+6%",
+          "pitch": "+14Hz",
+          "pauseAfter": 0.75
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O Joaquim respondeu:",
+          "start": 22.047,
+          "end": 23.329,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Joaquim",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Sei não. Por quê?",
+          "start": 23.609,
+          "end": 25.911,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.75
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O papagaio falou:",
+          "start": 26.661,
+          "end": 27.763,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Pra ver o frango ir pro outro lado!",
+          "start": 28.043,
+          "end": 29.803,
+          "punch": false,
+          "rate": "+6%",
+          "pitch": "+14Hz",
+          "pauseAfter": 0.7
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O Joaquim riu e comprou o papagaio na hora. Em casa, pediu outra piada. O papagaio respondeu:",
+          "start": 30.503,
+          "end": 36.834,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.32
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "Peraí. Hoje eu tô de greve. Só trabalho de segunda a sexta.",
+          "start": 37.154,
+          "end": 41.116,
+          "punch": false,
+          "rate": "+4%",
+          "pitch": "+14Hz",
+          "pauseAfter": 0.78
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O Joaquim estranhou e falou:",
+          "start": 41.896,
+          "end": 43.515,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.28
+        },
+        {
+          "speaker": "Joaquim",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ocê num me disse isso lá na loja!",
+          "start": 43.795,
+          "end": 46.223,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.8
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "E o papagaio respondeu:",
+          "start": 47.023,
+          "end": 48.48,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.95
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "papagaio",
+          "text": "E você não me perguntou dos meus direitos trabalhistas!",
+          "start": 49.55,
+          "end": 52.344,
+          "punch": true,
+          "rate": "+2%",
+          "pitch": "+12Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 49.55,
+      "duration": 54.154,
+      "addedAt": "2026-12-31T12:33:20-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O papagaio ficou mais agudo que o Joaquim. A história ficou mais curta que a fonte, com o final da greve.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "consulta-caipira",
+      "title": "A consulta do caipira",
+      "blurb": "O médico perguntou o que ele tinha. A resposta veio com galinha e quiabo.",
+      "image": "assets/images/consulta-caipira.webp",
+      "imageAlt": "Um homem de chapéu de palha conversa com um médico de jaleco branco numa clínica simples",
+      "audio": "assets/audio/consulta-caipira.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira foi numa consulta. O médico perguntou:",
+          "start": 1.48,
+          "end": 4.628,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.34,
+          "sfx": [
+            {
+              "id": "farm",
+              "when": "before",
+              "gain": 0.08
+            }
+          ]
+        },
+        {
+          "speaker": "Médico",
+          "voice": "medico",
+          "text": "O que o senhor tem?",
+          "start": 4.968,
+          "end": 5.992,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "-2Hz",
+          "pauseAfter": 0.82
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira respondeu:",
+          "start": 6.812,
+          "end": 8.04,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Uma muié, uma vaca e uma galinha...",
+          "start": 8.34,
+          "end": 10.944,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.85
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O médico explicou:",
+          "start": 11.794,
+          "end": 12.958,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Médico",
+          "voice": "medico",
+          "text": "Não é isso. O que o senhor está sentindo?",
+          "start": 13.258,
+          "end": 16.534,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "-2Hz",
+          "pauseAfter": 0.82
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira pensou e falou:",
+          "start": 17.354,
+          "end": 18.919,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.7
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ah, tá!",
+          "start": 19.619,
+          "end": 20.53,
+          "punch": false,
+          "rate": "-14%",
+          "pitch": "-8Hz",
+          "pauseAfter": 1.05
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Vontade de largá a muié, vendê a vaca e comê a galinha com quiabo!",
+          "start": 21.58,
+          "end": 26.329,
+          "punch": true,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 21.58,
+      "duration": 28.139,
+      "addedAt": "2026-12-31T12:33:19-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O médico fala em tom normal e o caipira mais arrastado. O final saiu claro, com pausa depois do 'Ah, tá'.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "aviao-milharal",
+      "title": "O avião de perto",
+      "blurb": "Um caipira disse que já tinha visto um avião bem de perto.",
+      "image": "assets/images/aviao-milharal.webp",
+      "imageAlt": "Dois homens de chapéu de palha olham um avião passar sobre um milharal",
+      "audio": "assets/audio/aviao-milharal.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Dois caipiras conversavam na beira da estrada, quando um viu um avião no céu. Aí o primeiro falou:",
+          "start": 1.58,
+          "end": 7.37,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.34,
+          "sfx": [
+            {
+              "id": "airplane",
+              "when": "before",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Olha só, um avião!",
+          "start": 7.71,
+          "end": 9.536,
+          "punch": false,
+          "rate": "-14%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.85
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O segundo respondeu:",
+          "start": 10.386,
+          "end": 11.606,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Segundo",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ah, isso num é nada. Eu já vi um desses bem de perto.",
+          "start": 11.906,
+          "end": 16.842,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-11Hz",
+          "pauseAfter": 0.85
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O primeiro ficou impressionado e perguntou:",
+          "start": 17.692,
+          "end": 20.043,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Primeiro",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Sério? Como foi isso?",
+          "start": 20.343,
+          "end": 22.983,
+          "punch": false,
+          "rate": "-14%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.85
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "E o segundo caipira respondeu:",
+          "start": 23.833,
+          "end": 25.63,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.95
+        },
+        {
+          "speaker": "Segundo",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Bem... ele caiu no meu milharal.",
+          "start": 26.7,
+          "end": 29.046,
+          "punch": true,
+          "rate": "-18%",
+          "pitch": "-11Hz",
+          "pauseBefore": 0.12,
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 26.7,
+      "duration": 30.856,
+      "addedAt": "2026-12-31T12:33:18-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "Os dois caipiras ficaram próximos no timbre, com o segundo um pouco mais grave. O final saiu claro.",
+        "provisional": true
+      }
+    },
+    {
+      "id": "aluguel-onibus",
+      "title": "O ônibus da porta",
+      "blurb": "O homem quis saber se passava ônibus na porta da casa. O caipira lembrou de outras coisas.",
+      "image": "assets/images/aluguel-onibus.webp",
+      "imageAlt": "Um homem da cidade conversa com um caipira de chapéu de palha diante de uma casa, com geladeira e sofá na calçada",
+      "audio": "assets/audio/aluguel-onibus.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um sujeito procurava casa pra alugar e perguntou pra um caipira na rua:",
+          "start": 1.03,
+          "end": 5.136,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.34,
+          "sfx": [
+            {
+              "id": "rooster",
+              "when": "before",
+              "gain": 0.09
+            }
+          ]
+        },
+        {
+          "speaker": "Sujeito",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Moço, você sabe quanto está o aluguel dessa casa?",
+          "start": 5.476,
+          "end": 8.464,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.82
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira respondeu:",
+          "start": 9.284,
+          "end": 10.511,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Tá setecentos e cinquenta reais.",
+          "start": 10.811,
+          "end": 13.15,
+          "punch": false,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseAfter": 0.9
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O sujeito perguntou de novo:",
+          "start": 14.05,
+          "end": 15.781,
+          "punch": false,
+          "rate": "-3%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.3
+        },
+        {
+          "speaker": "Sujeito",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "E passa ônibus aqui na porta?",
+          "start": 16.081,
+          "end": 17.841,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.82
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O caipira respondeu:",
+          "start": 18.661,
+          "end": 19.897,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.7
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Rapaiz!",
+          "start": 20.597,
+          "end": 21.384,
+          "punch": false,
+          "rate": "-12%",
+          "pitch": "-8Hz",
+          "pauseAfter": 0.95
+        },
+        {
+          "speaker": "Caipira",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Já vi passá geladeira, fogão, sofá... Mas ônibus, nunca vi passá não.",
+          "start": 22.534,
+          "end": 29.445,
+          "punch": true,
+          "rate": "-16%",
+          "pitch": "-10Hz",
+          "pauseBefore": 0.2,
+          "pauseAfter": 0.28
+        }
+      ],
+      "genres": [
+        "caipira"
+      ],
+      "punchAt": 22.534,
+      "duration": 31.255,
+      "addedAt": "2026-12-31T12:33:17-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O sujeito fala em tom normal e o caipira mais arrastado. A pausa antes do final ficou marcada.",
+        "provisional": true
+      }
+    },
     {
       "id": "ceu-carros",
       "title": "Os carros do céu",
