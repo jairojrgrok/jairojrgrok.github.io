@@ -1,0 +1,220 @@
+[DIREÇÃO DE ARTE 1 — hero]
+
+Plano hero: Quando finalmente apaguei o fogareiro pela última vez e olhei para o caminho de volta rumo à superfície, haviam se passado exatamente 60 dia
+
+Quando finalmente apaguei o fogareiro pela última vez e olhei para o caminho de volta rumo à superfície, haviam se passado exatamente 60 dias (2 meses) desde que eu cruzara o Portão Norte de Aurelia.
+
+Abri a Visão da Trama no silêncio azulado da câmara final para ver o resultado completo de toda essa jornada:
+
+[DIREÇÃO DE ARTE 2 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+=== STATUS COMPLETO DE KOTHE (FIM DA EXPLORAÇÃO — 60 DIAS FORA) ===
+Nome: Kothe | Classe: Combatente (Nível 25)
+HP: 1.180 / 1.180 | MP: 2.450 / 2.450 | Stamina: 1.050 / 1.050
+Força: 66 | Agilidade: 66 | Vitalidade: 66 | Destreza: 66
+Inteligência: 70 | Sabedoria (Percepção): 68
+Sorte (Único): 100 (Limiar Máximo Atingido)
+=== HABILIDADES PRINCIPAIS E EVOLUÇÕES === Núcleo Mental e Físico: [Processamento Paralelo (Nv. 2 — 94% para o Nv. 3)],
+[Corpo de Canal Puro (Nv. 3)], [Banquete da Essência (Nv. 3 — Forma Final)],
+[Coração de Éter (Nv. 2)], [Resistência à Dor (Nv. 4)], [Sono Eficiente].
+[/STATUS]
+
+Combate e Mobilidade: [Combate com Adagas Duplas (Nv. 8)], [Passo de Vento
+(Nv. 6)], [Passo Relâmpago (Nv. 4)], [Aderência de Rocha (Nv. 5)], [Reflexo
+Cristalino (Nv. 4)], [Corte de Refração (Nv. 4)], [Corte de Sombra (Nv. 3)],
+[Ocultação de Presença (Nv. 4)], [Pressão do Predador (Nv. 2)].
+Magia e Defesa: [Manipulação de Mana (Nv. 10 — Máximo)], [Magia Elemental
+Básica (Nv. 9)], [Escama Ancestral (Nv. 3)], [Agulha de Mana (Nv. 6)], [Fio de Mana
+(Nv. 5)], [Descarga Estática (Nv. 4)], [Sopro de Éter Condensado (Nv. 3)].
+Sentidos e Utilitárias: [Visão Penumbra (Nv. 5)], [Sentido de Vibração (Nv. 5)],
+[Percepção de Mana], [Cartografia Mental], [Desmanche Gastronômico (Nv. 5)],
+[Primeiros Socorros].
+
+[DIREÇÃO DE ARTE 3 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+=== ESPÓLIOS PRINCIPAIS NO ARMAZENAMENTO === Núcleo de Éter do Wyrm Ancestral (Rank S) e escamas intactas de basalto-cristal. Dezenas de núcleos de Rank D a A-, seda de Tecelã-de-Vidro, quitina de Ceifador-de-Obsidiana e grandes veios de Cristal-Azul Puro. Estoque massivo de Água Cristalina Pura preservada e grande quantidade de Musgo-Prateado, Raiz-de-Ferro e extratos raros para a botica de Clara. Mapa completo das Galerias de Raiz-Funda (os 2 andares oficiais + registro separado e privado das ruínas).
+[/STATUS]
+
+Eu já tinha guardado o fogareiro e dado o primeiro passo de volta pelo corredor de basalto quando parei.
+
+Aquele número solto na minha visão — 94% — ficou coçando na minha cabeça. Depois de dois meses inteiros sangrando, cozinhando e reconstruindo o meu próprio corpo no escuro, sair dali deixando a minha habilidade mais importante a um único passo do limite parecia um trabalho inacabado.
+
+Soltei um suspiro baixo, olhei uma última vez para a escuridão das galerias laterais que eu ainda não havia limpado por completo e dei meia-volta. Mais dois dias não fariam diferença para quem já tinha sumido por dois meses.
+
+Eu sabia exatamente o que o Processamento Paralelo precisava para quebrar a última barreira: não era apenas matar um monstro forte. Era sobrecarga tática. Ele precisava ser forçado a lidar com mais variáveis simultâneas do que quatro linhas conseguiam sustentar.
+
+Nos dois dias seguintes, fui atrás das piores combinações que ainda restavam nos corredores fundos.
+
+Primeiro, provoquei uma ninhada inteira de Rastejadores-de-Cobalto numa ponte estreita, lutando contra cinco deles ao mesmo tempo sem usar o Sopro de Éter para limpar o caminho. Depois, no fim do segundo dia, encontrei exatamente o teste que eu procurava numa galeria estreita tomada por cristais escuros: dois Ceifadores-de-Obsidiana (Rank B) caçando em silêncio ao lado de uma Centopeia-de-Éter (Rank C+) que patrulhava o teto.
+
+Três predadores antigos, de estilos completamente diferentes, num espaço apertado.
+
+[DIREÇÃO DE ARTE 4 — hero]
+
+Plano hero: Entrei na câmara sem me esconder. Quando os três avançaram ao mesmo tempo, não tentei resolver na força bruta. Eu me obriguei a segurar tudo
+
+Entrei na câmara sem me esconder. Quando os três avançaram ao mesmo tempo, não tentei resolver na força bruta. Eu me obriguei a segurar tudo no ar de uma só vez: uma linha mental acompanhando o rastro silencioso dos dois Ceifadores pelo Sentido de Vibração; a segunda vigiando os arcos elétricos da Centopeia no teto; a terceira mantendo a Escama Ancestral moldada apenas nos pontos de impacto para economizar MP; a quarta tentando coordenar as Twin Blades, o Passo Relâmpago e os quatro elementos básicos ao mesmo tempo.
+
+Em menos de dois minutos, a velha dor de cabeça voltou — não tão desesperadora quanto na floresta, porque o Corpo de Canal Puro e o Coração de Éter sustentavam o fluxo sem quebrar, mas afiada o bastante para fazer um fio fino de sangue escorrer do meu nariz.
+
+Um dos Ceifadores riscou a manga do meu sobretudo; a descarga da Centopeia passou raspando pelo meu ombro esquerdo, deixando o braço formigando. O mundo inteiro virou um borrão de lâminas negras, faíscas azuis e pedra estilhaçada. Quatro braços mentais não davam conta de segurar seis frentes ao mesmo tempo.
+
+Mais espaço, pensei, recusando-me a recuar. Eu preciso de mais espaço.
+
+No exato segundo em que os dois Ceifadores fecharam em tesoura contra o meu peito enquanto a Centopeia despencava do teto sobre a minha cabeça, o limite cedeu.
+
+Não houve explosão nem clarão. Foi um estalo silencioso e limpo dentro da minha mente, como a superfície de um lago parado se expandindo até o horizonte. Cada uma das quatro ramificações se abriu em duas com uma naturalidade assustadora.
+
+Oito linhas paralelas. Nove, contando comigo no centro.
+
+O caos da batalha simplesmente desapareceu. O tempo não parou, mas a minha cabeça ficou tão ampla e silenciosa que eu conseguia enxergar cada detalhe sem esforço nenhum. Uma linha manteve o Reflexo Cristalino; duas cuidaram exclusivamente da adaga esquerda e da direita; outra teceu Fios de Mana invisíveis entre as colunas para travar a queda da Centopeia; outra disparou uma rajada de vento sob meus calcanhares; outra moldou a Escama Ancestral no meu antebraço; duas monitoraram os pontos cegos e o ritmo cardíaco dos três predadores.
+
+[DIREÇÃO DE ARTE 5 — panel]
+
+Painel: E a minha consciência principal ficou apenas observando, calma, decidindo o fim.
+
+E a minha consciência principal ficou apenas observando, calma, decidindo o fim.
+
+Deslizei por baixo do corte cruzado dos Ceifadores num único arco do Passo Relâmpago, usei o Corte de Refração para abrir a guarda do primeiro e deixei a Ressonância Gêmea puxar a lâmina direita direto para o núcleo do segundo. Antes que a Centopeia conseguisse se soltar dos fios de mana que a prenderam no ar, saltei pela coluna com Aderência de Rocha e encerrei o combate com dois cortes secos e limpos.
+
+Quando meus pés tocaram o basalto novamente, o silêncio era absoluto. Eu mal estava ofegante.
+
+O som cristalino de vidro tocando vidro ecoou longo e sereno na minha mente:
+
+[DIREÇÃO DE ARTE 6 — hero]
+
+Aviso da Trama em caixa holográfica, painel hero, luz fria sobre o rosto de Kothe.
+
+[SISTEMA] Aviso da Trama: Limiar Cognitivo Supremo Atingido! [Processamento Paralelo] evoluiu para o Nível 3 (Máximo) (Ramificação Óctupla — 1 Consciência Principal + 8 Linhas Paralelas Independentes). Descrição: Permite orquestrar simultaneamente múltiplas habilidades físicas, mágicas, sensoriais e táticas com fluidez orgânica e custo cognitivo reduzido.
+
+Sentei-me ali mesmo, limpei o fio de sangue seco sob o nariz e preparei a minha última refeição naquelas profundezas — um corte limpo do Ceifador com alho, sal grosso e as últimas folhas de ervas secas que me restavam. Como eu já havia absorvido a essência daquelas espécies antes, a carne não trouxe habilidades novas, mas ainda rendeu um calor bom e um último ajuste fino nos meus reflexos (Destreza +1 → 67; Sabedoria +1 → 69).
+
+No silêncio que se seguiu, apenas fiquei ali por alguns minutos, sentindo a vastidão quieta da minha própria mente. Não havia pressa, nem peso, nem aquela sensação antiga de ser um fardo esperando permissão para existir.
+
+Apaguei o fogareiro, guardei tudo no espaço dimensional e comecei a longa subida de volta.
+
+Passei pelo salão do lago agora silencioso, pelas pontes quebradas, pelo átrio da nascente cristalina — onde recolhi um último cantil de água pura — e cruzei novamente a fenda de basalto. O cheiro de terra úmida e seiva antiga das Galerias de Raiz-Funda me recebeu como um velho conhecido. Subi o segundo e o primeiro andar sem encontrar um único obstáculo, passando pelas minhas próprias marcas de giz branco já meio apagadas pela umidade.
+
+[DIREÇÃO DE ARTE 7 — panel]
+
+Painel: Quando finalmente empurrei o ar frio da entrada e pisei fora da caverna, tive que erguer a mão na frente dos olhos.
+
+Quando finalmente empurrei o ar frio da entrada e pisei fora da caverna, tive que erguer a mão na frente dos olhos.
+
+A luz do sol da manhã me cegou por alguns segundos. O vento morno balançou a barra gasta do meu Sobretudo de Couro de Wyvern, trazendo o cheiro vivo de grama, folhas verdes e terra aquecida. Sessenta e dois dias depois, eu estava de volta à superfície.
+
+A estrada de cinco horas até o Portão Norte de Aurelia se abria à minha frente. Eu precisava passar na Estalagem da Lanterna Clara para acertar a diferença do segundo mês de hospedagem e tomar um banho quente de verdade, entregar o mapa oficial dos dois primeiros andares na Guilda dos Aventureiros (mantendo o segredo das ruínas profundas, se assim eu preferisse), ver como estava a minha conta no Banco da Guilda Dourada e os negócios com Borin — e, claro, finalmente pegar a estrada para Oakhaven e ver como Clara tinha se saído com a botica.
+
+A caminhada de cinco horas de volta a Aurelia foi diferente de qualquer outra que eu já havia feito. O sol batia quente nos meus ombros, o vento balançava as árvores à beira da estrada e, pela primeira vez, eu não sentia o peso do cansaço nas pernas.
+
+Só percebi o quanto eu tinha mudado quando passei por uma fonte de pedra logo depois de cruzar o Portão Norte e vi o meu próprio reflexo na água parada.
+
+Eu parei por um segundo, encarando o garoto que me olhava de volta. Não era um estranho — ainda era eu mesmo, com os mesmos traços e o mesmo olhar quieto. Mas a versão antiga, frágil e meio encolhida, tinha ficado para trás no escuro das ruínas. Os sessenta e dois dias de carne ancestral, água cristalina e sobrevivência tinham me refeito por dentro. Eu tinha crescido alguns centímetros, minha pele estava limpa e saudável, sem o aspecto pálido de quem vive sob pressão, e o meu corpo agora tinha uma firmeza sólida — nada exagerado ou inchado, apenas músculos densos e bem desenhados sob a túnica gasta. Eu parecia alguém que finalmente cabia dentro da própria pele.
+
+[DIREÇÃO DE ARTE 8 — panel]
+
+Painel: Segui direto para a Estalagem da Lanterna Clara.
+
+Segui direto para a Estalagem da Lanterna Clara.
+
+Assim que empurrei a porta e o sininho tocou, a senhora atrás do balcão ergueu os olhos e levou um susto visível. Ela piscou duas vezes, demorando um segundo para me reconhecer, e logo um ar meio sem graça tomou conta do rosto dela.
+
+— Kothe... você voltou! — disse ela, enxugando as mãos no avental. — Olha, já faz mais de dois meses, eu achei que você não ia mais aparecer. Semana passada eu já estava separando as suas coisas lá de cima para vender e cobrir o atraso, mas um anão apareceu aqui, pagou a diferença do aluguel e mandou eu não encostar em nada.
+
+Fiquei parado diante do balcão por um instante, ouvindo aquilo em silêncio. Eu tinha pago um mês inteiro adiantado e olhado nos olhos dela antes de partir, deixando claro que pagaria cada moeda da diferença se demorasse. Eu não havia deixado nada de valor real naquele quarto, mas não era sobre os objetos. Era sobre a palavra.
+
+Não levantei a voz e não discuti. Apenas abri um sorriso educado e frio.
+
+— Obrigado por me avisar — respondi, com a voz calma. — Vou subir só para pegar as minhas coisas e já libero o quarto.
+
+Subi as escadas, recolhi a troca de roupa simples que tinha deixado no baú, desci e coloquei a chave do quarto sete sobre a madeira do balcão. Agradeci novamente pela hospedagem e saí pela porta sem olhar para trás. Se eu não podia confiar na palavra de quem guardava o meu teto, o meu ouro não ficaria mais ali. Eu encontraria um lugar novo e melhor.
+
+De lá, segui para a Sede da Guilda dos Aventureiros.
+
+O salão estava movimentado no meio da tarde, mas o balcão principal estava livre. Quando me aproximei, a atendente de trança castanha ergueu o rosto do livro-razão — e a pena literalmente escapou dos dedos dela, manchando o papel com um pingo de tinta.
+
+[DIREÇÃO DE ARTE 9 — panel]
+
+Painel: — Kothe? — a voz dela saiu quase num sussurro.
+
+— Kothe? — a voz dela saiu quase num sussurro.
+
+Ela se levantou devagar da cadeira, os olhos verdes arregalados enquanto me percorriam de cima a baixo. A surpresa inicial logo se misturou com um alívio sincero e uma curiosidade diferente — daquelas que fazem a pessoa demorar um segundo a mais olhando para os ombros mais largos, para a postura firme e para a calma silenciosa que eu não tinha dois meses atrás.
+
+— Pelos deuses... você está vivo — murmurou ela, recuperando a compostura com um sorriso pequeno, levemente corada ao perceber que tinha ficado me encarando. — Dois meses sem notícia depois de entrar numa fenda nova... eu achei mesmo que a masmorra tinha te engolido. Você... está diferente.
+
+— Só um pouco mais cansado da estrada — respondi com um meio sorriso, tirando o pergaminho dobrado do bolso interno do sobretudo e colocando-o sobre o balcão. — Vim entregar o contrato de mapeamento das Galerias de Raiz-Funda.
+
+Ela desenrolou o papel com cuidado. Ali estavam desenhados com precisão cirúrgica os dois primeiros andares oficiais da masmorra — cada curva, cada galeria de raízes e a localização exata da fenda aberta pelo tremor. Não havia uma única linha sobre as escadarias de basalto, sobre o lago cristalino, sobre os monstros antigos ou sobre o Wyrm que dormia lá embaixo.
+
+— A fenda desce fundo demais e o ar lá embaixo é pesado — expliquei, mantendo o tom simples e natural. — Não era lugar para um Rank E sozinho, então fechei o mapa no limite do segundo andar e fui caçando pelos arredores até decidir voltar.
+
+Ela assentiu devagar, ainda me observando com aquele olhar atento, como se soubesse que havia mais história por trás da minha calma, mas respeitasse o meu silêncio. Carimbou a conclusão da missão, registrou os pontos na minha placa de ferro de Rank E e empurrou quatro moedas de ouro e cinco pratas pelo trabalho de mapeamento completo.
+
+[DIREÇÃO DE ARTE 10 — panel]
+
+Painel: Com o dever da Guilda encerrado, tomei o rumo da Rua dos Artesãos.
+
+Com o dever da Guilda encerrado, tomei o rumo da Rua dos Artesãos.
+
+O som ritmado do martelo batendo no ferro quente me recebeu antes mesmo de eu dobrar a esquina da Forja Borin. Assim que empurrei a porta e o sininho tocou, Garret quase derrubou um balde de carvão ao me ver, e no segundo seguinte a voz grossa do anão ecoou lá dos fundos.
+
+— Se for mais um mercador querendo furar a fila dos rolamentos, diz que só mês que vem!
+
+— Sou eu, Borin — falei, encostando na bancada.
+
+O barulho do martelo parou na hora. Borin surgiu na porta da oficina limpando as mãos num pano sujo de fuligem e congelou ao me ver. Ele estreitou os olhos, mediu a minha altura, reparou nos cortes antigos e remendados do meu sobretudo de wyvern e soltou uma gargalhada rouca que fez a barba cinzenta tremer.
+
+— Olha só para você, moleque! — exclamou ele, vindo bater a mão pesada no meu ombro. — Some por dois meses inteiros e volta com cara de quem mastigou aço puro! Eu já estava achando que ia ter que ir buscar as minhas adagas no fundo de algum buraco.
+
+— Passei na estalagem agora há pouco — falei, tirando a bolsa de moedas da cintura. — A dona me contou que você pagou o aluguel para ela não vender as minhas coisas. Obrigado mesmo, Borin. Quanto eu te devo?
+
+O anão balançou a mão no ar com desdém, recusando as moedas antes mesmo que eu abrisse a bolsa.
+
+— Guarda esse trocado, garoto. Paguei porque conheço aquela mulher e sabia que você não ia morrer tão fácil assim — disse ele, abaixando o tom de voz e se inclinando sobre o balcão com um brilho astuto nos olhos. — E, além do mais, isso não é nada perto do que entrou no seu nome enquanto você estava sumido.
+
+Franzi o cenho, curioso. — Como assim?
+
+[DIREÇÃO DE ARTE 11 — panel]
+
+Painel: Borin abriu um sorriso largo e orgulhoso por baixo da barba.
+
+Borin abriu um sorriso largo e orgulhoso por baixo da barba.
+
+— A segunda parte do plano já está rodando a todo vapor, Kothe. As primeiras carroças com os rolamentos foram para as rotas longas do sul, funcionaram tão bem que as guildas de transporte grandes vieram bater na minha porta brigando por exclusividade. Tive que contratar mais dois ajudantes só para dar conta da produção — ele piscou para mim, dando dois tapinhas na madeira da bancada. — Quando você tiver um minuto, dá um pulo lá no Banco da Guilda Dourada para conferir a sua conta. Você vai ter uma bela surpresa.
+
+Agradeci ao anão mais uma vez e saí da forja sentindo o sol do fim da tarde aquecer o meu rosto. O ar de Aurelia parecia mais vivo agora, e a minha mente — ampla e silenciosa com as oito linhas paralelas descansando em segundo plano — já organizava as prioridades.
+
+Eu estava sem hospedagem para esta noite, tinha uma surpresa esperando por mim no Banco da Guilda Dourada e uma promessa atrasada em Oakhaven para ver como Clara tinha se saído com a botica.
+
+O sol já descia baixo por trás das torres de pedra de Aurelia quando caminhei até o distrito comercial, onde ficava a sede do Banco da Guilda Dourada. Eu não precisava de uma estalagem hoje. Depois de dois meses dormindo sobre pedra fria no silêncio absoluto das ruínas, a ideia de pagar por um quarto fechado na cidade não me atraía nem um pouco. Eu só queria matar a curiosidade sobre o que Borin tinha aprontado e depois pegar a estrada para Oakhaven.
+
+O salão do banco cheirava a papel antigo, cera de selagem e pedra polida. Quando entreguei a minha placa de identificação metálica ao atendente de óculos redondos atrás da grade de ferro trabalhado, ele me lançou um olhar rápido e profissional — que mudou no exato segundo em que abriu o livro-razão na minha página.
+
+[DIREÇÃO DE ARTE 12 — panel]
+
+Painel: O homem piscou, conferiu o número da conta duas vezes e ergueu os olhos por cima dos óculos para me encarar com uma seriedade nova.
+
+O homem piscou, conferiu o número da conta duas vezes e ergueu os olhos por cima dos óculos para me encarar com uma seriedade nova.
+
+— Senhor Kothe... o senhor tem depósitos recorrentes da Forja Borin vinculados a contratos de licenciamento da Guilda dos Transportadores do Sul — informou ele, abaixando a voz automaticamente, como faziam com clientes de alto escalão. — Somando o seu saldo anterior de sete moedas de ouro e quatro pratas com os repasses dos últimos dois meses, o seu saldo atual é de oitenta e quatro moedas de ouro e seis moedas de prata.
+
+Fiquei parado diante do balcão por dois segundos inteiros, apenas processando o número.
+
+Oitenta e quatro moedas de ouro.
+
+Na minha cabeça, ainda parecia ontem que eu estava contando moedas de cobre e prata para não passar fome numa cidade estranha, com medo de ser um fardo. Agora, sem que eu precisasse sequer levantar um martelo, uma ideia simples trazida do meu antigo mundo tinha rendido dinheiro suficiente para comprar uma casa boa em Aurelia — e o fluxo continuaria entrando todo mês.
+
+Não deixei a surpresa transparecer no rosto. Apenas assenti com calma, saquei dez moedas de ouro em espécie para manter na bolsa de cinto por precaução e deixei o restante seguro no cofre do banco.
+
+— Obrigado — disse, guardando a placa de volta no bolso interno do sobretudo. — Tenha uma boa noite.
+
+[DIREÇÃO DE ARTE 13 — full]
+
+Plano full: — Obrigado — disse, guardando a placa de volta no bolso interno do sobretudo. — Tenha uma boa noite.

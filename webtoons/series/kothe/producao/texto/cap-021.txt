@@ -1,0 +1,304 @@
+[DIREÇÃO DE ARTE 1 — hero]
+
+Plano hero: Naquela noite, cozinhei o lombo do lince com ervas secas, alho e pimenta-do-reino, acompanhado de mais um gole calmo da água pura. O prato e
+
+Naquela noite, cozinhei o lombo do lince com ervas secas, alho e pimenta-do-reino, acompanhado de mais um gole calmo da água pura. O prato estava impecável, e a recompensa veio limpa e pesada:
+
+[DIREÇÃO DE ARTE 2 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Semente Única Absorvida — Lince-de-Cristal (Predador Antigo — Rank C-): Atributos Permanentes Adquiridos: Agilidade +4 (30 → 34) | Destreza +3 (29 → 32) | Inteligência +2 (37 → 39) | Sabedoria +2 (33 → 35).
+Habilidades Adaptadas e Adquiridas: [Reflexo Cristalino (Nv. 1)]: Acelera brevemente a percepção de tempo e a velocidade de reação em situações de perigo iminente. [Corte de Refração (Nv. 1)]: Canaliza mana nas lâminas para criar um breve atraso visual no ângulo do golpe, confundindo a defesa do oponente. Consumo Controlado de Água Cristalina (Dias 3 a 7): MP Máximo +60 (Permanente) | Inteligência +3 (39 → 42) | Sabedoria +1 (35 → 36).
+Nível Alcançado: Nível 15! (+5 Pontos de Atributo investidos em
+Sorte: 65 → 70).
+[/STATUS]
+
+Enquanto a carne e a água moldavam o meu corpo e a minha mente, a minha Sorte em 70 trabalhava em silêncio — me guiando até veios intocados de Cristal-Azul Puro, bolsas intactas de veneno raro e tufos de Musgo-Prateado que fariam os olhos verdes de Clara brilharem quando eu voltasse para Oakhaven.
+
+Na última parada, sentei-me encostado numa coluna de basalto coberta de poeira antiga, limpando a frigideira com calma. Minhas mãos tinham cicatrizes novas e finas, meu sobretudo estava marcado por garras e resina, mas o cansaço no meu peito era limpo. Pela primeira vez na vida, eu não sentia que estava ocupando o espaço de ninguém.
+
+Abri a Visão da Trama em silêncio para conferir o saldo completo da semana:
+
+[DIREÇÃO DE ARTE 3 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+=== STATUS ATUALIZADO DE KOTHE ===
+Nome: Kothe | Classe: Combatente (Nível 15)
+HP: 410 / 410 | MP: 670 / 670 (+150 de Água Pura e Adaptação) | Stamina: 395 / 395
+Força: 25 | Agilidade: 34 | Vitalidade: 31 | Destreza: 32
+Inteligência: 42 | Sabedoria (Percepção): 36
+Sorte (Único): 70 === HABILIDADES PRINCIPAIS ATUALIZADAS === Adquiridas nas Ruínas: [Banquete da Essência (Nv. 1)], [Vaso Refinado (Nv. 2)],
+[Agulha de Mana (Nv. 3)], [Aderência de Rocha (Nv. 2)], [Sentido de Vibração (Nv.
+2)], [Fio de Mana (Nv. 2)], [Visão Penumbra (Nv. 2)], [Pele de Basalto (Nv. 2)],
+[Reflexo Cristalino (Nv. 1)], [Corte de Refração (Nv. 1)].
+Evoluídas em Combate: [Combate com Adagas Duplas (Nv. 4)], [Passo de Vento (Nv. 3)].
+[/STATUS]
+
+À minha frente, o corredor de basalto finalmente terminava diante de um par de portas duplas monumentais, meio entreabertas pelo peso dos séculos. De dentro delas não vinha o cheiro de monstros comuns — vinha um silêncio ainda mais fundo e uma pressão de mana antiga que fazia os cristais das Twin Blades vibrarem baixinho nas minhas costas.
+
+Eu já tinha materiais suficientes para viver bem por anos e um mapa que faria o Mestre da Guilda cair da cadeira. Eu podia dar meia-volta agora, voltar para o sol de Aurelia e depois visitar Clara em Oakhaven — ou podia empurrar aquelas portas entreabertas e descobrir o que dormia no coração da masmorra.
+
+[DIREÇÃO DE ARTE 4 — panel]
+
+Painel: Fiquei parado diante das portas duplas de basalto por quase cinco minutos, apenas sentindo a pressão que escapava pela fresta.
+
+Fiquei parado diante das portas duplas de basalto por quase cinco minutos, apenas sentindo a pressão que escapava pela fresta.
+
+O ar que vinha de lá era pesado demais. Se os corredores externos deste berço esquecido já abrigavam predadores antigos de Rank D e C-, eu não precisava ser nenhum gênio para imaginar o que tinha sobrevivido por milênios lá no fundo. Criaturas que nunca viram o sol, que devoraram umas às outras por séculos até alcançarem patamares que a Guilda lá em cima chamaria de Rank S ou pior.
+
+Olhei para as minhas próprias mãos. Eu tinha chegado ao Nível 15, tinha as Twin Blades nas costas e uma mente dividida em cinco, mas eu sabia a verdade: o meu corpo ainda era frágil demais para o que me esperava atrás daquela pedra. Se eu entrasse agora, qualquer golpe de raspão ou qualquer carne de um monstro realmente antigo me partiria ao meio.
+
+Eu tenho tempo, pensei, soltando um suspiro longo que formou uma pequena nuvem branca no ar frio. E eu tenho a água.
+
+Dei meia-volta e recuei uns trinta metros pelo corredor até encontrar um nicho fundo entre duas colunas quebradas, longe da corrente de ar principal. Ativei a Pedra de Barreira de Alarme na entrada, estendi a minha lona termo-isolante sobre o basalto frio e retirei do espaço dimensional os cantis e frascos cheios da Água Cristalina Pura.
+
+A semana seguinte foi um inferno silencioso, medido não por dias, mas por cinco ciclos de quase morte.
+
+No primeiro ciclo, eu não parei no primeiro gole. Bebi meia caneca inteira da água cristalina de uma só vez e sentei-me de pernas cruzadas, esperando. A intoxicação veio em menos de cinco minutos, mais rápida e cruel do que da primeira vez. O líquido virou vidro derretido nas minhas veias, a febre subiu de golpe e o meu estômago se revirou. Quando o gosto metálico de sangue encheu a minha boca e a visão escureceu, não deixei o pânico assumir. Ordenei às quatro linhas do Processamento Paralelo que segurassem as rédeas: duas forçavam a mana violenta a circular sem estourar o meu coração, enquanto as outras duas mantinham o Controle Respiratório num ritmo lento e mecânico.
+
+[DIREÇÃO DE ARTE 5 — panel]
+
+Painel: Fiquei horas tremendo no chão frio, encharcado de suor gelado, até a tempestade ceder. Quando consegui me levantar, cozinhei um pedaço gordo
+
+Fiquei horas tremendo no chão frio, encharcado de suor gelado, até a tempestade ceder. Quando consegui me levantar, cozinhei um pedaço gordo da carne de Vigia-de-Basalto que eu ainda tinha preservada — o corpo precisava de tijolos para reconstruir o que a água tinha rasgado — e apaguei nas minhas três horas de Sono Eficiente.
+
+Ciclo 1 Concluído (Dias 1–2):
+Ganhos Permanentes: MP Máximo +50 | Vitalidade +2 (31 → 33) |
+Inteligência +1 (42 → 43).
+[Vaso Refinado] avançou para o Nível 3.
+
+No segundo e no terceiro ciclos, o meu corpo já começava a resistir. Precisei beber uma caneca inteira, depois duas, até sentir os canais de mana gritarem de novo. A dor agora não ficava só nas veias — ela entrava nos ossos, na medula, fazendo meus dentes baterem sem controle enquanto os cristais azuis das paredes pareciam girar em espiral na minha visão embaçada.
+
+Na madrugada do quarto dia, durante o terceiro colapso, eu realmente achei que tinha ido longe demais. O meu peito travou, o ar não entrava e um silêncio branco tomou conta dos meus ouvidos. Por um segundo, veio aquela velha sensação melancólica de que eu ia morrer sozinho, esquecido debaixo da terra. Mas então, no fundo da escuridão, as minhas quatro mentes paralelas recusaram a parada. Elas puxaram a mana estagnada dos meus pulmões à força, empurraram o fluxo de volta para os braços e pernas e me arrancaram da beira do abismo num espasmo violento que me fez tossir sangue escuro sobre o basalto.
+
+Sobrevivi. Comi devagar, saboreando o calor do ensopado simples que fiz na frigideira como se fosse o melhor banquete do mundo, e descansei.
+
+Ciclos 2 e 3 Concluídos (Dias 3–4):
+Ganhos Permanentes: MP Máximo +110 | HP Máximo +60 | Vitalidade +3 (33
+→ 36) | Inteligência +3 (43 → 46) | Sabedoria +3 (36 → 39).
+Nova Habilidade Passiva Adquirida: [Resistência à Dor (Nv. 2)].
+[Vaso Refinado] avançou para o Nível 4.
+
+[DIREÇÃO DE ARTE 6 — panel]
+
+Painel: O quarto ciclo foi um teste de teimosia. O quinto ciclo, no sexto dia, foi o limite absoluto.
+
+O quarto ciclo foi um teste de teimosia. O quinto ciclo, no sexto dia, foi o limite absoluto.
+
+Desta vez, bebi quase um litro inteiro da água cristalina sem respirar. A sobrecarga não veio como febre; veio como um relâmpago contínuo correndo pela minha espinha. Cada fibra muscular minha retesou contra a lona, o sangue escorreu quente pelo nariz e pelos cantos dos lábios, e o meu corpo inteiro começou a emitir um brilho azulado fraco e trêmulo na penumbra do nicho.
+
+Por quase seis horas, eu não era mais um garoto numa masmorra — eu era apenas um forno tentando não derreter por dentro. A minha mente principal se agarrou a uma única lembrança simples para não se dissolver na dor: o cheiro de pão assado em Oakhaven, o sol batendo na estrada de terra, o peso equilibrado das minhas adagas.
+
+E então, no exato instante em que senti que não aguentaria mais um único segundo, algo se alinhou.
+
+O zumbido agudo nos meus ouvidos desapareceu. A dor aguda se transformou num calor profundo, estável e silencioso que percorreu cada centímetro do meu corpo, da ponta dos dedos até a nuca. A casca antiga tinha sumido de vez. Os meus canais de mana não estavam mais sendo rasgados; eles tinham se alargado e cristalizado por dentro, prontos para suportar o peso de um oceano inteiro sem vacilar.
+
+O som cristalino de vidro tocando vidro ecoou na minha cabeça, longo e sereno:
+
+Ciclos 4 e 5 Concluídos (Dias 5–7) — Limiar de Transcendência Física e Energética Atingido! Ganhos Permanentes: MP Máximo +170 | HP Máximo +80 | Stamina +85 | Vitalidade +4 (36 → 40) | Inteligência +4 (46 → 50) | Sabedoria +3 (39 → 42). Evolução de Habilidade: [Vaso Refinado (Nv. 5)] evoluiu para [Corpo de Canal Puro (Nv. 1)] (Seu organismo foi moldado por mana milenar. Alta resistência a toxinas, venenos e sobrecargas energéticas; absorção acelerada de essências de monstros de alto rank; regeneração passiva de MP e HP drasticamente ampliada). [Manipulação de Mana] alcançou o Nível 9. [Processamento Paralelo] avançou em proficiência (+40% para o Nível 3). No final do sétimo dia, acordei das minhas três horas de sono sem nenhum vestígio de febre ou dor.
+
+[DIREÇÃO DE ARTE 7 — hero]
+
+Plano hero: Sentei-me na lona, acendi o fogareiro com calma e preparei os últimos cortes preservados de carne de Lince-de-Cristal com alho dourado, sal
+
+Sentei-me na lona, acendi o fogareiro com calma e preparei os últimos cortes preservados de carne de Lince-de-Cristal com alho dourado, sal grosso e ervas secas. Comi sem pressa, sentindo cada garfada cair bem. Depois, enchi uma caneca inteira com a Água Cristalina Pura e levei aos lábios.
+
+Dessa vez, não houve choque. Não houve queimação. A água desceu gelada, leve e doce, preenchendo o meu reservatório interno com uma fluidez assustadora.
+
+Abri a Visão da Trama uma última vez antes de me levantar, apenas para enxergar no que aquela semana de teimosia tinha me transformado:
+
+[DIREÇÃO DE ARTE 8 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+=== STATUS ATUALIZADO DE KOTHE ===
+Nome: Kothe | Classe: Combatente (Nível 15)
+HP: 550 / 550 | MP: 1.000 / 1.000 | Stamina: 480 / 480
+Força: 25 | Agilidade: 34 | Vitalidade: 40 | Destreza: 32
+Inteligência: 50 | Sabedoria (Percepção): 42
+Sorte (Único): 70 Destaques: [Corpo de Canal Puro (Nv. 1)], [Resistência à Dor (Nv. 2)],
+[Manipulação de Mana (Nv. 9)], [Banquete da Essência (Nv. 1)].
+[/STATUS]
+
+Recolhi o acampamento, guardei tudo no espaço dimensional e caminhei de volta pelo corredor de basalto até parar novamente diante das portas duplas monumentais.
+
+A pressão antiga continuava escapando pela fresta, mas agora ela não me fazia recuar um único milímetro. O meu corpo absorvia a densidade do ar com naturalidade, e as Twin Blades presas atrás da minha cintura vibravam num tom baixo e firme, quase impacientes.
+
+Apoiei a palma da mão direita na pedra fria da porta entreaberta. Eu estava pronto para ver o que dormia no coração desta masmorra.
+
+Empurrei a porta monumental de basalto devagar, usando o Passo Silencioso para deslizar pela fresta.
+
+O que havia do outro lado não parecia mais um corredor — era uma cidade subterrânea devorada pelo tempo. Salões gigantescos de pedra negra se sucediam em níveis cada vez mais fundos, ligados por pontes quebradas sobre abismos onde rios subterrâneos corriam em silêncio absoluto. A luz azul dos cristais aqui era mais profunda, quase violeta, e o ar carregava o peso calmo de milênios sem nenhuma voz humana.
+
+A semana seguinte foi a caminhada mais solitária e intensa da minha vida. Eu não tinha pressa, mas também não parava. Cada salão era um teste de paciência, sangue e silêncio.
+
+Nos dois primeiros dias, cruzando a ponte quebrada do Salão dos Pilares, encontrei o primeiro habitante real das profundezas: uma Centopeia-de-Éter (Rank C+). Tinha quase seis metros de comprimento, carapaça negra rachada por faíscas azuladas e uma velocidade assustadora nas paredes verticais.
+
+A luta foi um caos controlado. Usei a Aderência de Rocha para correr pelo teto inclinado enquanto desviava dos arcos elétricos dela, e as quatro linhas do Processamento Paralelo trabalharam no limite para coordenar o Fio de Mana com os cortes das Twin Blades. Levei um choque de raspão que deixou meu braço esquerdo dormente por dez minutos, mas consegui cravar as duas lâminas juntas na junção da cabeça dela quando ela errou o bote contra uma coluna.
+
+[DIREÇÃO DE ARTE 9 — panel]
+
+Painel: Naquela noite, cozinhei a carne branca e firme da centopeia com alho, cominho e um toque de pimenta. O gosto tinha uma leve dormência cítric
+
+Naquela noite, cozinhei a carne branca e firme da centopeia com alho, cominho e um toque de pimenta. O gosto tinha uma leve dormência cítrica na língua, e o Corpo de Canal Puro absorveu a energia pesada sem sequer vacilar.
+
+[DIREÇÃO DE ARTE 10 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Semente Única Absorvida — Centopeia-de-Éter (Predador Antigo — Rank C+): Atributos Permanentes: Força +3 (25 → 28) | Vitalidade +3 (40 → 43) | Agilidade +3 (34 → 37) | Destreza +2 (32 → 34).
+Habilidades Adaptadas e Adquiridas: [Descarga Estática (Nv. 1)]: Reveste as armas ou o toque com uma fina carga elétrica capaz de paralisar brevemente músculos e reflexos. [Passo Relâmpago (Nv. 1)]: Evolução tática que combina impulso de ar e eletricidade para um avanço explosivo em linha reta.
+Nível Alcançado: Nível 16! (+5 Pontos de Atributo investidos em
+Sorte: 70 → 75).
+[/STATUS]
+
+No terceiro e quarto dias, desci para o que parecia um jardim petrificado de cristais escuros. Foi lá que quase perdi a cabeça de verdade.
+
+Um Ceifador-de-Obsidiana (Rank B) — uma criatura esguia, parecida com um louva-a-deus de dois metros forjado em quitina negra e silenciosa — me emboscou sem emitir um único som. Ele não tinha cheiro, quase não deixava rastro de mana e se movia entre as sombras como se fosse parte delas. O primeiro corte dele rasgou o peito do meu Sobretudo de Couro de Wyvern e abriu um talho quente na minha costela, mesmo com a Pele de Basalto ativada.
+
+Se não fosse o Reflexo Cristalino desacelerando a minha visão por meio segundo, eu teria sido partido ao meio.
+
+A luta durou quase meia hora de tensão pura. Tive que abandonar qualquer pressa, usar o Sentido de Vibração nos pés para sentir o mínimo toque das patas dele na pedra e responder ao estilo dele com o meu próprio Corte de Refração. Quando finalmente quebrei a guarda dele com um Passo Relâmpago combinado à Descarga Estática, minhas mãos estavam encharcadas de sangue — dele e meu — e minha barra de Stamina raspava o fundo.
+
+Limpei o ferimento com Primeiros Socorros, bebi um gole longo da água cristalina para fechar o corte mais rápido e passei a noite inteira preparando a carne escura do Ceifador com cuidado. Cada garfada parecia um prêmio silencioso por ainda estar respirando.
+
+[DIREÇÃO DE ARTE 11 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Semente Única Absorvida — Ceifador-de-Obsidiana (Predador Antigo — Rank B): Atributos Permanentes: Força +4 (28 → 32) | Agilidade +5 (37 → 42) | Destreza +5 (34 → 39) | Sabedoria +4 (42 → 46).
+Habilidades Adaptadas e Adquiridas: [Corte de Sombra (Nv. 1)]: Projeta uma extensão curta de mana sombria a partir do fio das lâminas, aumentando o alcance do golpe sem aviso visual. [Ocultação de Presença (Nv. 1)]: Apaga quase completamente o som, o cheiro e a assinatura de mana do usuário enquanto estiver imóvel ou em movimento lento.
+Nível Alcançado: Nível 17! (+5 Pontos de Atributo investidos em
+Sorte: 75 → 80).
+[/STATUS]
+
+Os dias cinco e seis foram passados na Galeria dos Ecos, um túnel colossal onde o próprio ar vibrava com mana pura. Lá, enfrentei o guardião natural das camadas fundas: uma Serpente-de-Cristal Ancestral (Rank B+/A-), cega de tão velha, com escamas translúcidas que refletiam magia como espelhos.
+
+Foi a batalha mais exaustiva de toda a masmorra. Minhas Agulhas de Mana ricocheteavam nela; tive que usar a Ocultação de Presença para sumir do radar dela, escalar as colunas com Aderência de Rocha e esperar horas pela única brecha quando ela se enrolou para dormir perto de um veio de cristal. Mesmo assim, ela acordou no segundo do ataque, quase esmagando minhas costelas contra a parede antes que o fio superaquecido da minha adaga direita finalmente perfurasse o núcleo no peito dela.
+
+Comer a carne daquela serpente foi como engolir estrelas frias. O meu corpo, já moldado pelos cinco ciclos de água, absorveu séculos de mana refinada sem um único tremor.
+
+[DIREÇÃO DE ARTE 12 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Semente Única Absorvida — Serpente-de-Cristal Ancestral (Predador Ancestral — Rank B+/A-): Atributos Permanentes: Força +4 (32 → 36) | Vitalidade +5 (43 → 48) | Inteligência +6 (50 → 56) | Sabedoria +5 (46 → 51).
+Habilidades Adaptadas e Adquiridas: [Escama de Mana (Nv. 1)]: Cria uma camada fina e maleável de mana condensada sobre a pele ou roupas, capaz de desviar ataques mágicos e reduzir danos físicos pesados. [Sopro de Éter Condensado (Nv. 1)]: Concentra uma grande quantidade de mana pura em um feixe direto de alto poder destrutivo (alto custo de MP).
+Nível Alcançado: Nível 18! (+5 Pontos de Atributo investidos em
+Sorte: 80 → 85).
+[/STATUS]
+
+No sétimo dia, o caminho finalmente acabou.
+
+Enquanto eu caminhava devagar pelo último corredor de basalto polido, fiz a conta silenciosa do tempo na minha cabeça. Dois dias treinando o Processamento Paralelo lá fora, uma semana explorando os primeiros setores das ruínas, uma semana inteira sobrevivendo aos cinco ciclos de intoxicação com a água pura, e agora mais uma semana descendo até o fundo.
+
+Já haviam se passado exatos 23 dias desde que eu saíra pelo Portão Norte de Aurelia.
+
+A minha hospedagem de um mês na Estalagem da Lanterna Clara ainda tinha uma semana de folga — e o prazo de "umas três semanas" que eu tinha dado para Clara em Oakhaven estava batendo na porta. Lá em cima, o sol continuava nascendo, as carroças continuavam rodando, e ninguém fazia ideia do que estava acontecendo debaixo da terra.
+
+Parei diante do último arco.
+
+Não havia porta aqui. Apenas uma passagem aberta para uma câmara circular imensa, onde o teto parecia um céu noturno feito de cristais azuis. No centro, sobre um pedestal quebrado cercado por um lago silencioso, uma presença antiga — densa, calma e esmagadora — respirava devagar no escuro. Um verdadeiro Chefe Ancestral (Rank S ou superior), o sobrevivente final de milhares de anos de seleção.
+
+Antes de dar o próximo passo, respirei fundo e abri a Visão da Trama para conferir tudo o que eu havia me tornado nesta jornada:
+
+[DIREÇÃO DE ARTE 13 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+=== RESUMO ATUAL DE KOTHE (PORTA DA SALA DO CHEFE) === Tempo Total Fora de Aurelia: 23 dias (2 dias fora + 3 semanas na masmorra).
+Nome: Kothe | Classe: Combatente (Nível 18)
+HP: 720 / 720 | MP: 1.350 / 1.350 | Stamina: 630 / 630
+Força: 36 | Agilidade: 42 | Vitalidade: 48 | Destreza: 39
+Inteligência: 56 | Sabedoria (Percepção): 51
+Sorte (Único): 85 === HABILIDADES E EVOLUÇÕES ATUAIS === Núcleo Mental e Físico: [Processamento Paralelo (Nv. 2 — 1 Principal + 4 Linhas)],
+[Corpo de Canal Puro (Nv. 1)], [Banquete da Essência (Nv. 1 — Forma Final)],
+[Resistência à Dor (Nv. 2)], [Sono Eficiente].
+Combate e Mobilidade: [Combate com Adagas Duplas (Nv. 6)], [Passo de Vento (Nv. 4)], [Passo Relâmpago (Nv. 2)], [Aderência de Rocha (Nv. 3)], [Reflexo Cristalino (Nv. 2)], [Corte de Refração (Nv. 2)], [Corte de Sombra (Nv. 1)],
+[Ocultação de Presença (Nv. 2)].
+Magia e Defesa: [Manipulação de Mana (Nv. 9)], [Magia Elemental Básica (Nv. 7)],
+[Agulha de Mana (Nv. 4)], [Fio de Mana (Nv. 3)], [Descarga Estática (Nv. 2)], [Pele de Basalto (Nv. 3)], [Escama de Mana (Nv. 1)], [Sopro de Éter Condensado (Nv. 1)].
+Sentidos: [Visão Penumbra (Nv. 3)], [Sentido de Vibração (Nv. 3)], [Percepção de Mana], [Cartografia Mental].
+[/STATUS]
+
+Respirei fundo uma única vez, ativei a Ocultação de Presença e cruzei o arco de basalto.
+
+A câmara circular era tão vasta que o som da minha própria respiração parecia se perder antes de tocar as paredes. No alto, milhares de cristais azuis formavam um céu noturno imóvel, refletido com perfeição nas águas escuras e paradas do lago subterrâneo. E lá, no centro do pedestal quebrado, dormia o motivo de nenhum outro predador ousar descer até o fundo.
+
+Era um Wyrm-de-Éter Ancestral (Rank S).
+
+Não tinha asas, mas o corpo longo e musculoso, com mais de doze metros, era revestido por escamas negras de basalto puro entremeadas por veios grossos de cristal azul-profundo que pulsavam como um coração lento. Ele não parecia um monstro comum; parecia um pedaço da própria montanha que aprendeu a respirar e sobreviveu a eras inteiras devorando tudo o que era fraco demais para ficar de pé.
+
+[DIREÇÃO DE ARTE 14 — panel]
+
+Painel: Eu não tinha ilusão de vencê-lo na força bruta. Mesmo com a Ocultação de Presença, no instante em que minha bota tocou a primeira laje úmida
+
+Eu não tinha ilusão de vencê-lo na força bruta. Mesmo com a Ocultação de Presença, no instante em que minha bota tocou a primeira laje úmida da margem do lago, uma das pálpebras pesadas da criatura se abriu. Um olho vertical, azul-pálido e antigo demais para sentir raiva, travou direto em mim.
+
+A pressão de mana caiu sobre o salão como um teto desabando.
+
+Meus joelhos quase dobraram, mas o Corpo de Canal Puro absorveu o impacto e o meu Processamento Paralelo assumiu o controle no mesmo segundo. Uma linha mental travou na Escama de Mana e na Pele de Basalto; outra manteve o Reflexo Cristalino engatilhado; as duas últimas sincronizaram as Twin Blades com o meu Passo Relâmpago.
+
+O Wyrm não rugiu. Ele apenas abriu a mandíbula e soltou um feixe silencioso de éter condensado que vaporizou a água do lago por onde passou.
+
+Disparei o Passo Relâmpago para a esquerda, sentindo a onda de calor rasgar a barra do meu sobretudo e a pedra atrás de mim derreter em vidro fumegante. Sem parar, usei a Aderência de Rocha para subir correndo pela lateral de uma coluna inclinada, fugindo da cauda colossal que varreu a margem com um estrondo capaz de rachar os ossos.
+
+A batalha que se seguiu foi a coisa mais próxima da morte que eu já tinha enfrentado — e durou quase uma hora inteira de pura exaustão.
+
+As escamas de basalto dele riam das minhas lâminas. Cada vez que eu me aproximava usando o Corte de Refração, o Wyrm respondia com ondas de choque de mana que estilhaçavam a minha Escama de Mana e me jogavam contra as paredes, arrancando sangue da minha boca e deixando hematomas fundos sob o couro de wyvern. Meu MP caía rápido, meus pulmões ardiam e minhas mãos mal conseguiam segurar os cabos das adagas de tanto tremer.
+
+Foi quando a minha Sorte (85) finalmente mostrou a única fenda possível.
+
+[DIREÇÃO DE ARTE 15 — hero]
+
+Plano hero: Ao desviar de uma investida brutal que destruiu o pedestal central, o Wyrm ergueu o pescoço sobre o lago para carregar outro sopro mortal. A
+
+Ao desviar de uma investida brutal que destruiu o pedestal central, o Wyrm ergueu o pescoço sobre o lago para carregar outro sopro mortal. A luz azulada do teto bateu bem abaixo do peito dele — e eu vi. Uma cicatriz antiga, provavelmente deixada há séculos por algum outro titã que ele havia devorado, onde duas escamas negras estavam rachadas e ligeiramente levantadas, expondo o brilho pulsante do núcleo lá dentro.
+
+Eu não teria uma segunda chance.
+
+Gastei o resto do meu fôlego e quase toda a minha reserva de MP de uma só vez. Lancei quatro Fios de Mana presos às colunas para me puxar como um estilingue sobre a água, disparei uma saraivada de Agulhas de Mana direto nos olhos dele para forçá-lo a piscar e ativei o Reflexo Cristalino no limite. O mundo desacelerou para um silêncio azulado.
+
+Cruzei o ar num único clarão do Passo Relâmpago, descarreguei o meu próprio Sopro de Éter Condensado à queima-roupa sobre a rachadura para estourar as escamas enfraquecidas e mergulhei as Twin Blades até o cabo na abertura, usando o Corte de Sombra e a Descarga Estática ao mesmo tempo.
+
+O Wyrm se debateu com uma fúria que quase arrancou meus braços dos ombros. Fui arremessado a dez metros de distância, quicando sobre a água rasa até bater de costas numa laje seca, sem ar, sem mana e com o gosto quente de sangue na garganta.
+
+Por dez segundos eternos, o salão tremeu. Então, o brilho azul nas escamas do gigante apagou de vez, e a cabeça pesada tombou na água com um estrondo surdo que ecoou por toda a masmorra.
+
+Fiquei deitado ali por quase vinte minutos, olhando para o teto de cristais, apenas ouvindo o meu coração voltar ao ritmo normal. Eu tinha conseguido.
+
+[DIREÇÃO DE ARTE 16 — hero]
+
+Plano hero: Quando reuni forças para me levantar, limpei um corte limpo do peito do Wyrm — uma carne tão densa e luminosa que parecia um pedaço de céu n
+
+Quando reuni forças para me levantar, limpei um corte limpo do peito do Wyrm — uma carne tão densa e luminosa que parecia um pedaço de céu noturno —, acendi o fogareiro na margem do lago e preparei a refeição com toda a calma e respeito que aquele gigante merecia. Cada garfada desceu como um calor antigo e sereno, fechando meus ferimentos e expandindo os meus limites de uma forma que eu nunca tinha imaginado possível.
+
+[DIREÇÃO DE ARTE 17 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Semente Única Absorvida — Wyrm-de-Éter Ancestral (Chefe Ancestral — Rank S): Atributos Permanentes Adquiridos: Força +6 (36 → 42) | Agilidade +5 (42 → 47) | Vitalidade +6 (48 → 54) | Destreza +5 (39 → 44) | Inteligência +8 (56 → 64) | Sabedoria +7 (51 → 58).
+Habilidades Adaptadas e Adquiridas: [Coração de Éter (Nv. 1)]: Multiplica a densidade da mana interna e acelera drasticamente a recuperação passiva de MP mesmo em combate. [Escama Ancestral (Nv. 1)]: (Fusão de Escama de Mana + Pele de Basalto) — Cria uma armadura invisível de mana condensada de altíssima resistência física e mágica.
+[Pressão do Predador (Nv. 1)]: Permite liberar uma aura silenciosa de intimidação que enfraquece e paralisa criaturas de espírito mais fraco. Níveis Alcançados: Nível 19 e Nível 20! (+10 Pontos de Atributo investidos em
+Sorte: 85 → 95). Eu poderia ter dado meia-volta naquele dia mesmo. Mas, olhando para o lago silencioso e para a imensidão de galerias laterais que eu ainda não havia esgotado, tomei a minha decisão.
+[/STATUS]
+
+Eu tinha tempo. O aluguel na estalagem em Aurelia venceria em uma semana, mas eu já tinha avisado que pagaria a diferença. Estendi a minha estadia nas profundezas pelo restante daquele mês e por mais um mês inteiro.
+
+Foram mais trinta e sete dias vivendo exclusivamente do ritmo da masmorra. Sem pressa, sem rostos humanos, apenas o ciclo limpo de caçar os predadores antigos que ainda rondavam os corredores fundos, colher os cristais mais puros, os núcleos raros e as ervas luminosas para o meu estoque e para a botica de Clara, cozinhar cada refeição com esmero e beber da água cristalina do lago.
+
+No primeiro nível que subi depois do chefe, fechei a minha Sorte em 100 — e, a partir daquele momento, cada ponto livre que ganhei foi usado com paciência para nivelar todos os meus outros atributos, deixando o meu corpo e a minha mente perfeitamente equilibrados, sem nenhuma fraqueza gritante.
+
+[DIREÇÃO DE ARTE 18 — full]
+
+Plano full: No primeiro nível que subi depois do chefe, fechei a minha Sorte em 100 — e, a partir daquele momento, cada ponto livre que ganhei foi usado

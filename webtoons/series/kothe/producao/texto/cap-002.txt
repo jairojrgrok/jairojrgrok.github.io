@@ -1,0 +1,252 @@
+[DIREÇÃO DE ARTE 1 — hero]
+
+Plano hero: Kothe notou um quarto no fundo do corredor, um pouco afastado do burburinho principal, com a porta entreaberta e vazia.
+
+Kothe notou um quarto no fundo do corredor, um pouco afastado do burburinho principal, com a porta entreaberta e vazia.
+
+Enquanto o corredor se enchia de vozes animadas e portas batendo, Kothe seguiu direto para o fundo, desviando dos grupos que se formavam. No Japão, ele não tinha amigos próximos — mal tinha colegas com quem trocava palavras além do necessário. Dividir um quarto com alguém agora, tendo que fingir empolgação ou responder perguntas sobre o que estava sentindo, seria exaustivo. Ele precisava de silêncio.
+
+A cada passo no piso de pedra, sua mente fazia a matemática fria da conversa com Kurt.
+
+Vamos ver... Kurt, como Espadachim, tinha 19 em Força e 17 em Vitalidade — apenas um ponto acima de Kothe em cada um desses dois atributos. Na Destreza, os dois empatavam em 16. Mas na Agilidade, Kothe levava vantagem com 17 contra 15. E nos atributos mentais a diferença ficava ainda mais clara: 15 de Inteligência e 14 de Sabedoria contra os 13 e 12 do colega.
+
+No total, mesmo ignorando o atributo secreto, Kothe somava 96 pontos contra os 92 de Kurt. Era uma distribuição mais equilibrada, menos focada em força bruta e mais inclinada para velocidade, leitura e adaptação. E isso sem contar os 15 pontos em Sorte.
+
+Outra pergunta surgiu logo em seguida, muito mais importante: qual era a régua deste mundo? Kothe fechou e abriu a mão direita, sentindo os músculos responderem com uma firmeza e uma velocidade que seu corpo antigo jamais tivera. Se 18 de Força já lhe dava a sensação de conseguir quebrar uma mesa de madeira com um único soco, quanto tinha um humano comum de Vaelor? Cinco? Oito? Dez? Sem um parâmetro local — um soldado, um camponês, um livro —, aqueles números ainda eram apenas peças soltas no escuro.
+
+Ele chegou à última porta do corredor, empurrou a madeira pesada e deu uma olhada lá dentro.
+
+O quarto estava vazio. Era bem maior do que seu antigo quarto no Japão, embora sóbrio se comparado ao luxo exagerado da sala do trono. Havia duas camas de solteiro com lençóis brancos impecáveis, uma escrivaninha de carvalho encostada na parede, um baú de madeira aos pés de cada cama e uma janela alta em arco que deixava entrar a luz dourada do fim da tarde. Sobre uma das camas, cuidadosamente dobradas, estavam duas mudas de roupas simples de tecido resistente — uma túnica cinza-escura, calças reforçadas e um par de botas de couro macio. Em uma mesinha no canto, havia uma bacia de cerâmica com água limpa e uma toalha.
+
+[DIREÇÃO DE ARTE 2 — panel]
+
+Painel: Kothe entrou, fechou a porta atrás de si e girou a trava de ferro.
+
+Kothe entrou, fechou a porta atrás de si e girou a trava de ferro.
+
+O clique da tranca trouxe uma onda imediata de alívio. Os sons abafados dos outros alunos no corredor ficaram para trás, substituídos pelo silêncio denso das paredes de pedra. Pela primeira vez desde que o chão da sala de aula explodira em luz, ele estava sozinho.
+
+Ele tinha quase uma hora antes do jantar. A janela mostrava parte dos telhados da capital lá fora, a janela de status continuava acessível com um simples pensamento, e as roupas novas aguardavam sobre a cama.
+
+A água fria da bacia ajudou a tirar parte do peso dos olhos. Kothe secou o rosto com a toalha áspera, livrou-se do uniforme escolar — que agora parecia a fantasia de uma vida que ficara para trás — e vestiu a túnica cinza-escura, as calças reforçadas e as botas de couro. O tecido era surpreendentemente confortável e permitia movimentos amplos, sem apertar nos ombros.
+
+Ele se sentou na beirada da cama, soltando um suspiro longo. O cansaço mental do dia finalmente começava a cobrar seu preço, mas a curiosidade analítica falava mais alto.
+
+Status.
+
+O painel translúcido voltou a flutuar diante dele. Além dos números que já havia memorizado e das três habilidades básicas de combate, havia uma linha discreta logo abaixo do nível que ele não tinha notado antes: Títulos: Nenhum. Nada de bênçãos ocultas, nada de passivas lendárias escondidas em submenus.
+
+Se isso funciona como um sistema, precisa ter uma documentação básica, pensou.
+
+Ele ergueu a mão e tentou tocar a palavra Força. Seu dedo atravessou a luz fria como se fosse fumaça. Tentou pensar em "Abrir", "Detalhes", "Ajuda". Nada. Durante quase quinze minutos, Kothe testou combinações de foco, respiração e intenção mental, recusando-se a aceitar que a interface fosse apenas um quadro estático. Foi só quando parou de tentar comandar o painel e passou a fixar a mente em um único atributo, isolando-o do resto da tela com a mesma concentração que usava para desmontar um problema de matemática, que a janela respondeu.
+
+[DIREÇÃO DE ARTE 3 — hero]
+
+Plano hero: O texto da linha escolhida brilhou por um instante e uma subjanela nítida se desdobrou ao lado.
+
+O texto da linha escolhida brilhou por um instante e uma subjanela nítida se desdobrou ao lado.
+
+[DIREÇÃO DE ARTE 4 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Força (FOR): Determina o poder físico bruto, a capacidade de carga e o impacto de ataques corpo a corpo.
+Vitalidade (VIT): Regula o vigor físico, o limite de HP e Stamina, a resistência a danos, venenos e fadiga.
+Agilidade (AGI): Define a velocidade de deslocamento, o tempo de reação e a aceleração em combate.
+Destreza (DES): Controla a coordenação motora fina, precisão de golpes, equilíbrio e manuseio de armas ou ferramentas.
+Inteligência (INT): Mede a capacidade de raciocínio lógico, memória, pool de MP e potência de magias ofensivas.
+Sabedoria (SAB): Governa a percepção, intuição, regeneração de MP e resistência contra efeitos mentais ou mágicos.
+[/STATUS]
+
+Kothe leu tudo rapidamente, absorvendo a lógica simples e direta do sistema, até finalmente fixar a atenção na última linha. A subjanela que se abriu tinha uma borda sutilmente diferente — mais nítida, quase prateada.
+
+[DIREÇÃO DE ARTE 5 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Sorte (Único): Atributo anômalo fora dos registros da Trama. Influencia diretamente a probabilidade ao redor do portador. Afeta chances de acertos críticos, desvios improváveis, qualidade de espólios, encontros fortuitos e pequenas distorções favoráveis em situações de risco. Não pode ser detectado por habilidades de Avaliação convencionais.
+[/STATUS]
+
+Um silêncio absoluto tomou o quarto. Kothe encarou aquelas poucas linhas por quase um minuto inteiro. Pequenas distorções favoráveis em situações de risco. Em um mundo onde um erro em combate significava morte, manipular a probabilidade — mesmo que de forma sutil — valia mais do que qualquer espada brilhante.
+
+Ao fechar a descrição, ele notou um pequeno ícone no canto inferior da subjanela: uma balança estilizada. Ao focar nela, o sistema projetou uma referência completa da escala de poder de Vaelor. Kothe passou o restante do tempo estudando cada faixa, cruzando os números com os seus próprios e com os de Kurt.
+
+[DIREÇÃO DE ARTE 6 — hero]
+
+Janela de status em destaque, painel hero de largura total, com a linha anômala brilhando se houver Sorte ou habilidade única.
+
+[STATUS]
+Faixa de Atributo (Média) | Referência em Vaelor | Equivalência na Guilda / Sociedade
+5 a 8 | Cidadão comum, camponês, comerciante sem treino. | Civil
+9 a 13 | Aprendiz de guarda, caçador iniciante, recruta recém-alistado. | Rank F
+14 a 20 | Soldado regular, guarda de cidade experiente, aventureiro funcional. | Rank E
+21 a 35 | Veterano de fronteira, mercenário habilidoso, oficial de guarda. | Rank D
+36 a 55 | Cavaleiro de ordem menor, aventureiro respeitado regionalmente. | Rank C
+56 a 85 | Cavaleiro de elite da Coroa, líder de grupo experiente. | Rank B
+86 a 130 | Campeão nacional, arquimago de corte, comandante de batalhão. | Rank A
+131+ | Lendas vivas, pilares de reinos, ameaças de nível calamidade. | Rank S
+[/STATUS]
+
+Então é isso, concluiu Kothe, recostando-se na cabeceira da cama.
+
+No Nível 1, sem nunca ter segurado uma espada de verdade na vida, ele já estava no meio da faixa de um soldado treinado ou aventureiro Rank E — o dobro da força e velocidade de um adulto comum deste mundo. Isso explicava o porquê de o Rei Aldric ter se dado ao trabalho de invocar uma sala inteira: mesmo os "comuns" da turma já nasciam com a base física de combatentes prontos, e o potencial de crescimento deles com níveis provavelmente era muito mais rápido do que o de um nativo.
+
+E se eu estou no meio do Rank E no nível 1... onde diabos o Renji está?
+
+Antes que pudesse aprofundar o raciocínio, o som metálico e suave de um sino ecoou pelo corredor do lado de fora, seguido por passos apressados e vozes dos outros alunos abrindo suas portas. A hora havia passado. O jantar estava sendo servido.
+
+Kothe fechou a janela de status com um pensamento e ficou de pé.
+
+O salão de jantar cheirava a carne assada com ervas, pão quente e um ensopado denso cujo aroma denunciava temperos que Kothe nunca havia sentido no Japão. Apesar da comida ser genuinamente excelente, sua mente mal registrava o sabor enquanto ele mastigava em silêncio na ponta de uma das mesas compridas de carvalho.
+
+[DIREÇÃO DE ARTE 7 — hero]
+
+Plano hero: Quinze em Sorte, pensou ele, girando o copo de água fria entre os dedos. A tabela do sistema havia respondido muita coisa, mas abrira o dobr
+
+Quinze em Sorte, pensou ele, girando o copo de água fria entre os dedos. A tabela do sistema havia respondido muita coisa, mas abrira o dobro de perguntas novas. Como medir um atributo que ninguém mais possuía? Quinze em Força equivalia a um soldado regular — mas quinze em Sorte significava apenas achar moedas perdidas no chão, ou era o suficiente para desviar o fio de uma lâmina a milímetros do pescoço? E o resto das regras? Ao subir de nível, os atributos aumentavam sozinhos conforme a classe, ou ele ganhava pontos livres para distribuir? Como alguém aprendia magia ou habilidades novas sem depender do acaso?
+
+Ele ergueu os olhos do prato e percorreu o salão com calma.
+
+Dos quase trinta alunos invocados, pouco mais da metade estava ali. Renji, Ayaka, o Cavaleiro Sagrado, a Arquimaga e até alguns portadores de classes mais vistosas não haviam aparecido. Não era preciso ser um gênio para deduzir o motivo: quem tinha alto valor para a Coroa estava em outra ala, provavelmente jantando com nobres e ouvindo promessas grandiosas.
+
+Ali, entre os "comuns", ninguém parecia se importar com a divisão ainda. O clima era de euforia nervosa. Do outro lado da mesa, um garoto que no Japão mal conseguia correr duas voltas na quadra ria alto enquanto erguia uma cadeira pesada de madeira maciça com apenas dois dedos. Mais adiante, duas garotas sussurravam empolgadas comparando a própria agilidade. A novidade de ter um corpo sobre-humano funcionava como um ótimo anestésico para o fato de terem sido sequestrados de outro mundo.
+
+Kothe terminou o prato rapidamente, limpou os lábios com o guardanapo de pano e se levantou sem chamar atenção. Perto do arco de pedra que ligava o salão à cozinha, a governanta que os havia guiado mais cedo observava os servos recolherem as travessas, com as mãos cruzadas diante do avental impecável.
+
+Ele caminhou até ela em passos tranquilos, parando a uma distância respeitosa.
+
+[DIREÇÃO DE ARTE 8 — panel]
+
+Painel: — Com licença — disse Kothe, mantendo o tom baixo e educado. — A senhora saberia me dizer se há algum livro por aqui que eu possa ler? Sobre
+
+— Com licença — disse Kothe, mantendo o tom baixo e educado. — A senhora saberia me dizer se há algum livro por aqui que eu possa ler? Sobre a história de Aurelia, geografia, ou como funcionam as guildas e a magia neste mundo.
+
+Por uma fração de segundo, o sorriso profissional da mulher vacilou. Os dedos dela se apertaram levemente contra o tecido do avental, e seus olhos lançaram um relance quase imperceptível na direção dos dois guardas estacionados junto à porta principal do salão.
+
+— Livros? — repetiu ela, a voz subindo meio tom antes que ela conseguisse controlá-la. — Ah... jovem senhor, hoje foi um dia muito longo. O Capitão da Guarda recomendou que todos descansem bem antes do treinamento de amanhã. Não há necessidade de cansar a mente com leituras agora.
+
+Kothe não insistiu com agressividade; apenas sustentou o olhar dela em silêncio, com aquela expressão neutra e paciente de quem espera uma resposta real. O silêncio de dois segundos pareceu deixá-la ainda mais desconfortável.
+
+— Bem... — ela pigarreou baixo, ajeitando uma mecha de cabelo grisalho atrás da orelha. — Há, sim, uma biblioteca do castelo não muito longe desta ala, seguindo pelo corredor leste. Mas o acesso é restrito aos estudiosos e à corte. Talvez... no futuro, quando os senhores já estiverem adaptados e os tutores reais autorizarem, possam solicitar alguns volumes básicos. Por esta noite, por favor, volte aos seus aposentos.
+
+— Entendi. Obrigado pela informação — respondeu Kothe com um leve aceno de cabeça, virando-se antes que ela precisasse inventar mais desculpas.
+
+Enquanto voltava pelo corredor iluminado pelos cristais azuis, a engrenagem em sua cabeça girou mais rápido. Ela não tinha ficado apenas surpresa com um pedido incomum — ela tinha ficado nervosa. Por que uma simples pergunta sobre livros de história e geografia deixaria uma serva do palácio tensa? E por que mencionar o corredor leste fizera ela recuar logo em seguida?
+
+[DIREÇÃO DE ARTE 9 — panel]
+
+Painel: A noite já havia caído completamente lá fora. Os outros alunos começavam a deixar o salão de jantar em pequenos grupos barulhentos, voltando
+
+A noite já havia caído completamente lá fora. Os outros alunos começavam a deixar o salão de jantar em pequenos grupos barulhentos, voltando para os quartos. O treinamento com o Capitão da Guarda começaria ao amanhecer.
+
+Ao passar pelo cruzamento principal da ala de hóspedes, Kothe diminuiu o passo por um instante, observando os colegas se dispersarem em direção aos quartos. Alguns ainda riam alto, outros se abraçavam, prometendo que dariam um jeito de voltar para casa juntos.
+
+Uma tristeza quieta e pesada se assentou no peito dele.
+
+No Japão, sua vida já tinha um trilho desenhado: terminar o ensino médio, conseguir um emprego estável, juntar dinheiro e cuidar da mãe. Era um futuro cinzento, mas previsível. Ali, em Vaelor, aquele trilho simplesmente deixara de existir. Ele estava sozinho. Pela primeira vez em dezoito anos, não havia ninguém esperando por ele do outro lado da porta — apenas a própria sobrevivência. O pensamento era duro, quase cruel, mas a mente analítica de Kothe não sabia mentir para si mesma: minha mãe provavelmente vai viver melhor sem mim. O salário dela, que antes mal dava para os dois, agora sobraria. Ela tinha os irmãos e as irmãs sempre por perto, uma rede de apoio real. No fundo, em muitos momentos silenciosos no Japão, Kothe já havia se sentido apenas um fardo a mais naquela casa.
+
+A constatação doeu por um segundo. No segundo seguinte, deixou um espaço vazio — e, dentro desse vazio, uma liberdade estranha, quase vertiginosa. Se ninguém precisava dele, então ele podia ir para onde quisesse. Podia ser o que quisesse.
+
+Com esse pensamento ecoando na cabeça, ele deixou o burburinho da ala de hóspedes para trás. Ao passar pela entrada do corredor leste — exatamente a direção que a governanta havia mencionado com tanto nervosismo —, algo chamou sua atenção.
+
+Lá no fundo, onde a luz azulada dos cristais dava lugar a um brilho mais suave e amarelado, o som metálico de botas e placas de armadura ecoou. Kothe parou junto a um pilar, oculto pela sombra, e observou. Dois guardas reais acabavam de deixar seus postos diante de uma porta dupla imensa, esculpida com relevos de corujas e pergaminhos. Eles caminhavam na direção oposta à dele, bocejando e conversando baixo sobre aproveitar o intervalo para comer algo quente antes que a dupla do turno da noite assumisse.
+
+[DIREÇÃO DE ARTE 10 — panel]
+
+Painel: O corredor ficou completamente deserto.
+
+O corredor ficou completamente deserto.
+
+Kothe piscou, surpreso. Não havia ninguém à vista. A troca de turno acontecera com um atraso descuidado — uma janela de talvez dois ou três minutos que, em um palácio vigiado daquele jeito, não deveria existir. Muita coincidência, pensou ele, enquanto uma lembrança fugaz da palavra Sorte (Único) cruzava sua mente.
+
+Sem perder tempo, ele caminhou em passos rápidos e silenciosos até a porta dupla. Para sua surpresa, a tranca de latão nem sequer estava passada até o fim; a madeira cedeu com um leve empurrão, sem ranger.
+
+Ele deslizou para dentro e encostou a porta atrás de si.
+
+O cheiro de papel antigo, couro tratado e poeira seca o envolveu imediatamente. A biblioteca do castelo era colossal. Estantes de madeira escura subiam até quase tocar o teto abobadado, ligadas por mezaninos estreitos e escadas de correr. Pequenos cristais de mana flutuavam em arandelas presas às prateleiras, mantendo o ambiente em uma penumbra dourada e silenciosa. Não havia nenhum estudioso ali àquela hora.
+
+Kothe passou os olhos pelas placas de madeira gravadas no topo dos corredores mais próximos. Assim como a voz do rei, os caracteres desconhecidos pareciam se reorganizar sozinhos diante de seus olhos, traduzindo-se em palavras perfeitamente legíveis:
+
+História e Crônicas de Aurelia Geografia, Reinos e a Guilda Fundamentos da Trama, Classes e Magia Bestiário e Masmorras Conhecidas Mais ao fundo, atrás de uma grade baixa de ferro forjado, havia uma seção menor e menos iluminada, sem placa visível.
+
+Kothe ignorou as placas bem organizadas de história, geografia e magia. Algo no fundo da mente — não exatamente uma voz, mas uma certeza silenciosa e teimosa — dizia que a resposta que ele procurava não estava nas prateleiras feitas para serem lidas. A sorte estava ao seu lado hoje; ele sentia isso na forma como a porta dupla cedera sem barulho.
+
+Ele caminhou até a grade baixa de ferro forjado no fundo da biblioteca. O trinco estava gasto e mal encaixado, cedendo com um giro mínimo do pulso. Do outro lado, o cheiro de poeira era mais denso e os cristais de luz brilhavam mais fracos, banhando estantes antigas e desalinhadas em uma penumbra âmbar.
+
+[DIREÇÃO DE ARTE 11 — panel]
+
+Painel: Por quase vinte minutos, Kothe caminhou a esmo entre aqueles corredores apertados, deixando o olhar correr por lombadas sem título, pergamin
+
+Por quase vinte minutos, Kothe caminhou a esmo entre aqueles corredores apertados, deixando o olhar correr por lombadas sem título, pergaminhos ressecados e volumes esquecidos pelo tempo. Nada parecia fazer sentido — até que seus passos desaceleraram sozinhos diante de uma prateleira baixa. Escondido atrás de dois tomos pesados sobre colheitas antigas, havia um livro fino, de capa de couro marrom-escuro e aparência completamente banal.
+
+Ele o puxou. Os caracteres gravados na capa se reorganizaram diante de seus olhos:
+
+Sorte, Sorte, Sorte: A Sorte de Quem Nasceu em Vaelor.
+
+O coração de Kothe deu um salto seco contra as costelas. O título parecia uma piada infantil, o tipo de livro de superstições bobas que qualquer estudioso da corte ignoraria sem pensar duas vezes. Sem perder mais um segundo, ele enfiou o volume por dentro da túnica cinza, prendendo-o junto ao abdômen, e refez o caminho até a saída.
+
+Quando encostou o ouvido na porta dupla, ouviu vozes graves do lado de fora. Os guardas do turno da noite haviam chegado. Kothe prendeu a respiração, calculando se teria que esperar horas ali dentro — e, no segundo exato em que pensou nisso, um espirro estrondoso ecoou no corredor, seguido pelo som metálico de uma alabarda caindo no mármore e uma praga abafada. O outro guarda soltou uma gargalhada e se abaixou para ajudar o colega.
+
+Kothe abriu a fresta, deslizou para fora como uma sombra e sumiu pelo corredor lateral antes que qualquer um dos dois erguesse a cabeça. Minutos depois, a tranca de ferro do seu quarto girava novamente com um clique definitivo.
+
+Incrível, pensou ele, soltando o ar devagar enquanto puxava o livro de dentro da túnica. Então é assim que quinze pontos em Sorte funcionam.
+
+Ele se sentou na cama, aproximou o pequeno cristal de iluminação da cabeceira e abriu a capa de couro.
+
+Kothe congelou.
+
+Não houve o efeito estranho da tradução automática de Vaelor. As letras na primeira página não se reorganizaram na sua mente. Elas já eram perfeitamente familiares — traços verticais de kanji, hiragana e katakana escritos em tinta preta que, apesar de o papel parecer absurdamente antigo, mantinha uma nitidez impossível.
+
+[DIREÇÃO DE ARTE 12 — panel]
+
+Painel: No topo da folha de rosto, lia-se em japonês perfeito
+
+No topo da folha de rosto, lia-se em japonês perfeito:
+
+O Invocado — Manual de Sobrevivência em Vaelor.
+
+Logo abaixo, uma data registrada no calendário antigo do continente indicava que aquele caderno havia sido escrito há mais de cinco mil anos.
+
+As mãos de Kothe tremeram levemente ao virar a primeira página. A caligrafia era apressada, mas firme, como a de alguém que escrevia com a urgência de quem sabia que não viveria para entregar o livro pessoalmente.
+
+"Se você está lendo estas palavras sem que sua cabeça doa com a tradução do mundo, então parabéns — e meus pêsames. Primeiro, significa que você veio do Japão, assim como eu. Segundo, e mais importante: significa que você possui o atributo Sorte." "Não se engane pelo título idiota na capa. Eu o disfarcei assim de propósito, e o selei com uma pequena distorção que só quem carrega o nosso atributo consegue notar. Para qualquer nativo, ou mesmo para outro invocado comum, os olhos simplesmente escorregam por essa lombada. Se você achou este livro depois de tanto tempo, é porque a Trama voltou a brincar com a nossa gente." Kothe engoliu em seco, os olhos devorando cada linha.
+
+O livro não era um diário melancólico, mas um guia frio, direto e impiedoso escrito por alguém que sobrevivera tempo suficiente para entender as engrenagens de Vaelor. Nas páginas iniciais, o autor antigo já respondia às dúvidas que atormentavam Kothe desde o jantar:
+
+Sobre a Evolução: Ao subir de nível, os atributos crescem automaticamente conforme a classe, mas o verdadeiro segredo está nas Habilidades. Elas não surgem do nada — nascem da repetição extrema, da compreensão real do corpo e da mana, ou de sobreviver a situações-limite. Quanto mais alto o nível de uma habilidade, maior a chance de ela evoluir para algo que a classe original nunca permitiria. Sobre a Sorte: "Não ache que a Sorte vai torná-lo invencível. Ela não para uma espada se você ficar parado como um idiota. A Sorte abre frestas — um guarda distraído, um golpe que raspa em vez de perfurar o coração, um baú que ninguém viu. Mas quem decide atravessar a fresta é você." Regra Número Um: No fim da introdução, sublinhada com força duas vezes, havia uma frase curta: "Nunca mostre tudo o que sabe para quem o invocou. Para um rei, o Herói é uma espada de ouro; os outros são apenas o cabo de madeira que se troca quando quebra."
+
+[DIREÇÃO DE ARTE 13 — hero]
+
+Plano hero: O restante do manual se dividia em capítulos curtos: noções básicas de manipulação de mana (mesmo para classes físicas), como se registrar e
+
+O restante do manual se dividia em capítulos curtos: noções básicas de manipulação de mana (mesmo para classes físicas), como se registrar e sobreviver na Guilda dos Aventureiros sem chamar atenção, um mapa antigo das regiões ao redor de Aurelia e técnicas para treinar o corpo além do que os cavaleiros do reino ensinavam.
+
+Lá fora, a lua já estava alta no céu de Vaelor. Faltavam poucas horas para o amanhecer e para o primeiro treinamento no pátio com o Capitão da Guarda.
+
+As horas escorreram em silêncio enquanto Kothe devorava página após página sob a luz suave do cristal de cabeceira.
+
+O autor daquele manual não desperdiçava tinta com desabafos pessoais. Não havia nome, não havia histórias sobre como ele chegara ali ou se um dia conseguira voltar para o Japão. Era um texto cirúrgico, quase acadêmico, estruturado como um guia de sobrevivência definitivo. Logo no segundo capítulo, porém, havia um aviso gravado com a mesma firmeza da regra inicial:
+
+"Lembre-se de uma coisa antes de tratar este caderno como verdade absoluta: Vaelor não é uma pedra morta. A Trama respira, se adapta e muda com as eras. Se você está lendo isto séculos ou milênios depois de mim, muita coisa nas leis do mundo pode ter se transformado. Use o que escrevi como alicerce, mas nunca pare de observar como o mundo funciona hoje." Kothe assentiu devagar, guardando o alerta. Cinco mil anos eram tempo suficiente para impérios virarem pó e até as regras do próprio sistema evoluírem. Ele teria que descobrir na prática o que ainda valia e o que havia mudado.
+
+Mesmo assim, o que estava escrito nos capítulos seguintes era ouro puro.
+
+O manual detalhava os fundamentos reais da mana — algo que, segundo o autor, a maioria dos combatentes físicos ignorava por achar que era assunto apenas para magos. Kothe aprendeu que a mana não servia só para lançar bolas de fogo; ela corria pelo corpo como uma segunda corrente sanguínea. Aprender a senti-la, condensá-la nos músculos ou nos sentidos, era o que separava um soldado comum de um monstro em campo de batalha.
+
+[DIREÇÃO DE ARTE 14 — panel]
+
+Painel: Mas a parte mais fascinante falava sobre habilidades. O texto explicava que, com o passar das gerações, a tendência natural das sociedades e
+
+Mas a parte mais fascinante falava sobre habilidades. O texto explicava que, com o passar das gerações, a tendência natural das sociedades era se acomodar em caminhos prontos — depender apenas do que a classe entregava de bandeja, repetindo técnicas engessadas ensinadas por mestres que já haviam esquecido o porquê de cada movimento. Quando o mundo ficava rígido e predefinido assim, despertar algo novo se tornava quase impossível. Quase. Porque, no fundo, a Trama ainda respondia a uma única moeda antiga: esforço real e compreensão consciente. Treinar um movimento entendendo o equilíbrio, a respiração e o fluxo de mana podia forjar habilidades que nenhuma classe básica jamais entregaria sozinha.
+
+Kothe fechou os olhos por alguns minutos, testando o primeiro exercício de respiração descrito no livro. Não conseguiu conjurar nada, claro, mas pela primeira vez sentiu um formigamento frio e sutil no centro do peito — como água parada esperando um comando para correr. Está aqui, pensou, com um pequeno sorriso satisfeito escapando no escuro.
+
+Quando finalmente fechou o manual, a janela em arco já mostrava os primeiros tons azulados do amanhecer. Ele mal dormira, mas a Vitalidade elevada do novo corpo parecia amortecer boa parte do cansaço físico. Com cuidado, Kothe escondeu o livro antigo no fundo falso que encontrou sob o forro de tecido do baú aos pés da cama, cobrindo-o com o uniforme escolar dobrado.
+
+Minutos depois, o sino metálico ecoou pelo corredor, acompanhado por batidas firmes nas portas e a voz seca de um guarda anunciando que todos deviam se apresentar no pátio de treinamento em dez minutos.
+
+[DIREÇÃO DE ARTE 15 — full]
+
+Plano full: Minutos depois, o sino metálico ecoou pelo corredor, acompanhado por batidas firmes nas portas e a voz seca de um guarda anunciando que todo
