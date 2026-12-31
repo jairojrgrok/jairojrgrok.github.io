@@ -14,6 +14,8 @@ python3 piadas/scripts/add_card.py piadas/cards/<id>.json
 
 O comando gera `assets/audio/<id>.mp3`, grava os tempos das legendas, valida o cartão e atualiza `data/jokes.json`. Se faltar roteiro, imagem, falante, voz, final ou efeito conhecido, ele para com um erro claro.
 
+Na primeira inclusão, o script grava `addedAt` com a hora atual em America/Sao_Paulo. Se o cartão já existia, esse valor permanece. A página mostra os cartões com `addedAt` primeiro, do mais novo para o mais antigo; os sem data ficam depois, na ordem do arquivo. O selo “Nova piada” aparece por `newForDays` dias (padrão 7). Um cartão pode forçar o selo com `"new": true` ou escondê-lo com `"new": false`.
+
 Para refazer só o que mudou:
 
 ```bash

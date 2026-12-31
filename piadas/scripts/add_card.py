@@ -10,11 +10,15 @@ import argparse
 import asyncio
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "data" / "jokes.json"
 SCRIPTS = Path(__file__).resolve().parent
+SAO_PAULO = ZoneInfo("America/Sao_Paulo")
+KEEP_ON_UPDATE = ("addedAt", "quality", "new")
 sys.path.insert(0, str(SCRIPTS))
 
 from build_audio import build_joke  # noqa: E402
@@ -107,17 +111,27 @@ def prepare(card: dict) -> dict:
     return joke
 
 
+def now_added_at() -> str:
+    return datetime.now(SAO_PAULO).isoformat(timespec="seconds")
+
+
 def upsert(joke: dict) -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     jokes = catalog.get("jokes") or []
     replaced = False
     for index, current in enumerate(jokes):
         if current.get("id") == joke["id"]:
-            jokes[index] = joke
+            kept = dict(joke)
+            for key in KEEP_ON_UPDATE:
+                if key in current:
+                    kept[key] = current[key]
+            jokes[index] = kept
             replaced = True
             break
     if not replaced:
-        jokes.append(joke)
+        stamped = dict(joke)
+        stamped["addedAt"] = now_added_at()
+        jokes.append(stamped)
     catalog["jokes"] = jokes
     CATALOG.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
