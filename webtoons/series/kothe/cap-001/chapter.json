@@ -5,48 +5,153 @@
     {
       "type": "image",
       "src": "img/01.webp",
-      "alt": "Um corredor de pedra molhada sob lanternas baixas, com uma figura sozinha na névoa.",
-      "layout": "hero",
-      "caption": "O reino acordava sem fazer barulho."
-    },
-    {
-      "type": "text",
-      "text": "Kothe abriu os olhos e o mundo não fez nenhum som. Nem vento, nem passos, nem o próprio coração — só um peso antigo, como se o ar tivesse aprendido a ficar quieto."
-    },
-    {
-      "type": "dialogue",
-      "text": "— Quem está aí? — perguntou, e a voz voltou menor do que tinha saído."
+      "alt": "Estilo webtoon dark fantasy, iluminação dramática. Uma sala de aula comum no Japão sendo engolida por um círculo mágico gigante de luz dourada e azulada gravado no chão. Alunos assustados cobrindo o rosto com os braços. No fundo, perto da janela, um jovem de cabelos escuros e olhar calmo (Kothe) observa a luz sem entrar em pânico.",
+      "layout": "hero"
     },
     {
       "type": "emphasis",
-      "text": "O silêncio respondeu primeiro."
+      "text": "Ninguém avisa quando o mundo que você conhece vai acabar."
+    },
+    {
+      "type": "text",
+      "text": "Num segundo, o zumbido preguiçoso do ventilador da sala de aula e a voz monótona do professor eram tudo o que existia."
     },
     {
       "type": "image",
       "src": "img/02.webp",
-      "alt": "Um salão estreito de pedra, com uma lanterna dourada no chão.",
+      "alt": "Sala de aula comum no Japão, antes do clarão: ventilador girando, professor no quadro, alunos sonolentos e Kothe quieto junto à janela.",
       "layout": "panel"
     },
     {
       "type": "text",
-      "text": "Havia uma lanterna no chão, ainda morna. Ao lado dela, uma marca de mão na poeira, recente demais para ser memória e antiga demais para ser acaso."
+      "text": "No seguinte, o chão desapareceu sob um clarão branco e dourado que arrancou o ar dos pulmões de toda a turma. Não houve som de explosão — apenas um puxão violento no estômago, como cair de um prédio alto no escuro."
+    },
+    {
+      "type": "image",
+      "src": "img/03.webp",
+      "alt": "Um clarão branco e dourado apaga o chão da sala e puxa a turma para baixo, como uma queda no escuro, sem fogo de explosão.",
+      "layout": "full"
+    },
+    {
+      "type": "text",
+      "text": "Quando a luz cedeu, o cheiro de giz e asfalto molhado tinha sido substituído por incenso pesado, pedra fria e ozônio."
+    },
+    {
+      "type": "text",
+      "text": "Estávamos ajoelhados sobre um piso de mármore branco, cercados por colunas altíssimas e vitrais que filtravam uma luz pálida demais para ser o sol de Tóquio. Ao nosso redor, dezenas de homens vestidos com mantos cinzentos da Igreja e armaduras prateadas da guarda real apontavam lanças e cajados em silêncio absoluto."
+    },
+    {
+      "type": "image",
+      "src": "img/04.webp",
+      "alt": "Após a luz, os colegas ajoelham no mármore branco, cercados por incenso, vitrais pálidos, homens de manto cinzento e guardas de armadura prateada com lanças e cajados.",
+      "layout": "full"
+    },
+    {
+      "type": "dialogue",
+      "text": "— Sejam bem-vindos, Heróis de Outro Mundo — ecoou uma voz grave vinda do alto da escadaria."
+    },
+    {
+      "type": "image",
+      "src": "img/05.webp",
+      "alt": "Salão medieval monumental em Aurelia. No topo de uma escadaria de mármore, o Grão-Chanceler (homem mais velho, expressão fria, mantos luxuosos) e sacerdotes da Torre Cinzenta observam de cima um grupo de jovens japoneses confusos ajoelhados no centro de um círculo rúnico que ainda brilha fraco.",
+      "layout": "full"
+    },
+    {
+      "type": "text",
+      "text": "Não demorou cinco minutos para eu entender que não éramos salvadores. Éramos ferramentas."
+    },
+    {
+      "type": "text",
+      "text": "O discurso sobre a guerra no norte contra o Império, os generais inimigos que esmagavam a fronteira e a \"bênção sagrada\" da invocação era bonito demais para ser verdade. Enquanto meus colegas — gente que eu via todo dia nos corredores, como Takumi, Renji e Sora — choravam, faziam perguntas desesperadas ou se empolgavam com a ideia de ganhar magia, eu fiquei quieto no fundo do grupo, observando os olhos do Grão-Chanceler."
+    },
+    {
+      "type": "text",
+      "text": "Ele não olhava para nós como quem recebe aliados. Olhava como um mercador avaliando gado novo."
+    },
+    {
+      "type": "text",
+      "text": "Logo vieram os cristais de avaliação. Um por um, meus colegas encostaram a mão na pedra translúcida. Luzes douradas, vermelhas e verdes explodiram pelo salão: Espadachim Sagrado, Alquimista, Artífice de Campo, Mago Elemental. A cada classe rara que aparecia, os sacerdotes da Torre Cinzenta anotavam nomes com sorrisos satisfeitos."
+    },
+    {
+      "type": "image",
+      "src": "img/06.webp",
+      "alt": "Colegas encostam a mão em cristais translúcidos; luzes douradas, vermelhas e verdes explodem no salão enquanto sacerdotes da Torre Cinzenta observam, satisfeitos.",
+      "layout": "full"
+    },
+    {
+      "type": "emphasis",
+      "text": "Quando chegou a minha vez, o salão inteiro esfriou."
+    },
+    {
+      "type": "image",
+      "src": "img/07.webp",
+      "alt": "A mão de Kothe encostada em um cristal de avaliação mágico. Em vez de brilhar em cores vivas, o cristal racha por dentro e emite uma fumaça escura e silenciosa, quase transparente. Os olhos de Kothe permanecem frios e serenos enquanto o sacerdote ao lado recua com expressão de nojo e alarme.",
+      "layout": "full"
+    },
+    {
+      "type": "text",
+      "text": "Não houve explosão de luz. O cristal apenas vibrou num som surdo, abriu uma fissura fina no centro e apagou."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Anomalia — murmurou o sacerdote, limpando a mão no manto como se tivesse tocado em podridão. — Sem afinidade elemental. Canal instável. Inútil para a linha de frente."
+    },
+    {
+      "type": "image",
+      "src": "img/08.webp",
+      "alt": "O sacerdote limpa a mão no manto cinzento, como se tivesse tocado em podridão, enquanto Kothe permanece imóvel e frio.",
+      "layout": "panel"
+    },
+    {
+      "type": "text",
+      "text": "O Grão-Chanceler nem se deu ao trabalho de perguntar o meu nome. Apenas fez um gesto curto com dois dedos para os guardas."
+    },
+    {
+      "type": "text",
+      "text": "Para a coroa de Aurelia, um invocado defeituoso era pior do que um inimigo: era um desperdício de mana que não podia voltar para casa nem ficar solto na capital falando demais. Antes que qualquer um da minha turma entendesse o que estava acontecendo, fui arrastado pelos corredores de pedra fria para longe do salão iluminado."
+    },
+    {
+      "type": "image",
+      "src": "img/09.webp",
+      "alt": "Guardas de armadura prateada arrastam Kothe pelos corredores de pedra fria do palácio, para longe do salão iluminado.",
+      "layout": "tall"
+    },
+    {
+      "type": "text",
+      "text": "O destino era simples: o descarte. O fundo escuro das catacumbas abaixo do palácio — um poço esquecido onde jogavam o que a Igreja queria apagar da história."
     },
     {
       "type": "break"
     },
     {
       "type": "image",
-      "src": "img/03.webp",
-      "alt": "Uma trilha de névoa entre montanhas escuras, com a figura seguindo a luz.",
+      "src": "img/10.webp",
+      "alt": "Visão de baixo para cima no fundo de um poço escuro e úmido de pedra antiga. Muito lá no alto, uma fresta minúscula de luz se fecha. No chão, cercado pela escuridão total, Kothe se levanta devagar, limpando o sangue do rosto, com um brilho sutil e ameaçador despertando nos olhos — a primeira faísca da sua mente fria e do seu poder real.",
       "layout": "tall"
     },
     {
       "type": "text",
-      "text": "Ele pegou a lanterna. A chama não tremeu. Lá fora, a trilha descia para um vale onde as montanhas pareciam escutar."
+      "text": "A grade pesada se fechou lá em cima, cortando o último fio de luz. Para os registros do palácio, eu já estava morto."
     },
     {
-      "type": "unknown-future-block",
-      "text": "Este bloco deve ser ignorado pelo leitor."
+      "type": "image",
+      "src": "img/11.webp",
+      "alt": "Vista do fundo do poço: a grade pesada se fecha lá em cima e corta o último fio de luz.",
+      "layout": "panel"
+    },
+    {
+      "type": "emphasis",
+      "text": "Eles só cometeram um erro fatal ao me jogar no escuro."
+    },
+    {
+      "type": "text",
+      "text": "Ali embaixo, longe dos olhos da coroa, sem ninguém para ditar regras ou medir o meu valor num cristal barato, o ruído do mundo finalmente calou. E, no silêncio absoluto do fundo do poço, alguma coisa dentro de mim abriu os olhos pela primeira vez."
+    },
+    {
+      "type": "image",
+      "src": "img/12.webp",
+      "alt": "Close de Kothe no escuro total do poço: o rosto calmo, um brilho sutil no olho, como se alguma coisa dentro dele abrisse os olhos pela primeira vez.",
+      "layout": "panel"
     },
     {
       "type": "end",
