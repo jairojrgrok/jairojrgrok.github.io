@@ -58,6 +58,253 @@
   ],
   "jokes": [
     {
+      "id": "papagaio-convento",
+      "title": "O papagaio do convento",
+      "blurb": "Na loja restava um papagaio de penas verdes. Em casa, ele falou demais.",
+      "image": "assets/images/papagaio-convento.webp",
+      "imageAlt": "Numa loja de animais, um vendedor adulto mostra um papagaio verde numa gaiola a um cliente adulto",
+      "audio": "assets/audio/papagaio-convento.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Um homem queria um papagaio. Na loja de animais exóticos, restava só um, lindo, de penas verdes bem vivas.",
+          "start": 0.12,
+          "end": 6.869,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Vendedor",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Esse papagaio morou num lugar famoso aqui da cidade. Ele só fala coisa pesada. Estou avisando.",
+          "start": 7.029,
+          "end": 14.986,
+          "punch": false,
+          "speak": "Esse papagaio morou num lugar famoso aqui da cidade. Ele só fala coisa pesada. Estou avisando.",
+          "rate": "-10%",
+          "pitch": "-12Hz",
+          "volume": 1.08,
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Marido",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Pode deixar. Eu educo ele em casa.",
+          "start": 15.186,
+          "end": 18.033,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+2Hz",
+          "volume": 1.15,
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Em casa, ele tirou o pano da gaiola. O papagaio olhou a sala, a esposa e as duas cunhadas, todas adultas.",
+          "start": 18.992,
+          "end": 25.953,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.14,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Casa nova, cafetina nova, meninas novas... e os mesmos fregueses de sempre!",
+          "start": 26.373,
+          "end": 34.454,
+          "punch": false,
+          "speak": "Casa nova. Cafetina nova. Meninas novas. E os mesmos fregueses de sempre!",
+          "rate": "-10%",
+          "pitch": "+18Hz",
+          "volume": 1.42,
+          "pauseBefore": 0.28,
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Vermelho de vergonha, o homem foi pedir ajuda ao padre da paróquia.",
+          "start": 34.634,
+          "end": 38.492,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.14
+        },
+        {
+          "speaker": "Padre",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Pode deixar o papagaio umas semanas no convento. Lá o ambiente ajuda.",
+          "start": 38.632,
+          "end": 43.355,
+          "punch": false,
+          "speak": "Pode deixar o papagaio umas semanas no convento. Lá o ambiente ajuda.",
+          "rate": "-12%",
+          "pitch": "-12Hz",
+          "volume": 1.15,
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "No primeiro dia, a madre superiora, chefe das freiras, passou pela gaiola.",
+          "start": 43.555,
+          "end": 48.281,
+          "punch": false,
+          "speak": "No primeiro dia, a madre superiora, chefe das freiras, passou pela gaiola.",
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.12
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Casa nova, cafetina nova...",
+          "start": 48.401,
+          "end": 51.186,
+          "punch": false,
+          "speak": "Casa nova. Cafetina nova.",
+          "rate": "-10%",
+          "pitch": "+18Hz",
+          "volume": 1.42,
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "As freiras cobriram a gaiola com um pano preto e rezaram um terço inteiro ao lado dela.",
+          "start": 52.126,
+          "end": 56.938,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.14,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "before",
+              "gain": 0.11
+            },
+            {
+              "id": "chime",
+              "when": "after",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Uma semana depois, o papagaio estava quieto e repetia, bem baixinho, uma ave-maria.",
+          "start": 57.678,
+          "end": 62.715,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.12
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ave Maria.",
+          "start": 62.835,
+          "end": 64.126,
+          "punch": false,
+          "speak": "Ave, Maria.",
+          "rate": "-14%",
+          "pitch": "+18Hz",
+          "volume": 1.42,
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O padre, orgulhoso, levou o papagaio de volta. Foi ele mesmo até a casa do homem.",
+          "start": 64.346,
+          "end": 69.43,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.14
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "A família se reuniu para ver o milagre: o marido, a esposa e as duas cunhadas adultas. Tiraram o pano.",
+          "start": 69.57,
+          "end": 76.071,
+          "punch": false,
+          "rate": "-2%",
+          "pitch": "+1Hz",
+          "volume": 0.9,
+          "pauseAfter": 0.14,
+          "sfx": [
+            {
+              "id": "lamp",
+              "when": "after",
+              "gain": 0.11
+            }
+          ]
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Casa nova, cafetina nova, meninas novas... mas os fregueses são os mesmos!",
+          "start": 77.661,
+          "end": 85.644,
+          "punch": true,
+          "speak": "Casa nova. Cafetina nova. Meninas novas. Mas os fregueses são os mesmos!",
+          "rate": "-10%",
+          "pitch": "+18Hz",
+          "volume": 1.42,
+          "pauseBefore": 0.7,
+          "pauseAfter": 0.12
+        },
+        {
+          "speaker": "Papagaio",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "E aí, Padre, tudo bem?",
+          "start": 86.614,
+          "end": 88.751,
+          "punch": true,
+          "speak": "E aí, Padre, tudo bem?",
+          "rate": "-10%",
+          "pitch": "+18Hz",
+          "volume": 1.42,
+          "pauseBefore": 0.85,
+          "pauseAfter": 0.3
+        }
+      ],
+      "punchAt": 77.661,
+      "duration": 90.581,
+      "addedAt": "2026-12-30T21:54:41-03:00",
+      "quality": {
+        "stars": 2.5,
+        "note": "O final saiu claro e o papagaio ficou mais alto que a narradora. Vendedor e papagaio ainda usam a mesma voz de base, e marido e padre também. A palavra fregueses já oscilou numa transcrição.",
+        "provisional": true
+      }
+    },
+    {
       "id": "pato",
       "title": "Não pise nos patos",
       "blurb": "No céu, a regra era simples. O castigo, nem tanto.",

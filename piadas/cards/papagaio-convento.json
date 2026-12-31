@@ -1,0 +1,191 @@
+{
+  "id": "papagaio-convento",
+  "title": "O papagaio do convento",
+  "blurb": "Na loja restava um papagaio de penas verdes. Em casa, ele falou demais.",
+  "imageAlt": "Numa loja de animais, um vendedor adulto mostra um papagaio verde numa gaiola a um cliente adulto",
+  "lines": [
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Um homem queria um papagaio. Na loja de animais exóticos, restava só um, lindo, de penas verdes bem vivas.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.16
+    },
+    {
+      "speaker": "Vendedor",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Esse papagaio morou num lugar famoso aqui da cidade. Ele só fala coisa pesada. Estou avisando.",
+      "speak": "Esse papagaio morou num lugar famoso aqui da cidade. Ele só fala coisa pesada. Estou avisando.",
+      "rate": "-10%",
+      "pitch": "-12Hz",
+      "pauseAfter": 0.2,
+      "volume": 1.08
+    },
+    {
+      "speaker": "Marido",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Pode deixar. Eu educo ele em casa.",
+      "rate": "-4%",
+      "pitch": "+2Hz",
+      "pauseAfter": 0.2,
+      "volume": 1.15
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Em casa, ele tirou o pano da gaiola. O papagaio olhou a sala, a esposa e as duas cunhadas, todas adultas.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.14,
+      "sfx": [
+        {
+          "id": "lamp",
+          "when": "before",
+          "gain": 0.12
+        }
+      ]
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Casa nova, cafetina nova, meninas novas... e os mesmos fregueses de sempre!",
+      "speak": "Casa nova. Cafetina nova. Meninas novas. E os mesmos fregueses de sempre!",
+      "rate": "-10%",
+      "pitch": "+18Hz",
+      "volume": 1.42,
+      "pauseBefore": 0.28,
+      "pauseAfter": 0.18
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Vermelho de vergonha, o homem foi pedir ajuda ao padre da paróquia.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.14
+    },
+    {
+      "speaker": "Padre",
+      "voice": "pt-PT-DuarteNeural",
+      "text": "Pode deixar o papagaio umas semanas no convento. Lá o ambiente ajuda.",
+      "speak": "Pode deixar o papagaio umas semanas no convento. Lá o ambiente ajuda.",
+      "rate": "-12%",
+      "pitch": "-12Hz",
+      "pauseAfter": 0.2,
+      "volume": 1.15
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "No primeiro dia, a madre superiora, chefe das freiras, passou pela gaiola.",
+      "speak": "No primeiro dia, a madre superiora, chefe das freiras, passou pela gaiola.",
+      "rate": "-4%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.12
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Casa nova, cafetina nova...",
+      "speak": "Casa nova. Cafetina nova.",
+      "rate": "-10%",
+      "pitch": "+18Hz",
+      "volume": 1.42,
+      "pauseAfter": 0.18
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "As freiras cobriram a gaiola com um pano preto e rezaram um terço inteiro ao lado dela.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.14,
+      "sfx": [
+        {
+          "id": "lamp",
+          "when": "before",
+          "gain": 0.11
+        },
+        {
+          "id": "chime",
+          "when": "after",
+          "gain": 0.1
+        }
+      ]
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "Uma semana depois, o papagaio estava quieto e repetia, bem baixinho, uma ave-maria.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.12
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Ave Maria.",
+      "speak": "Ave, Maria.",
+      "rate": "-14%",
+      "pitch": "+18Hz",
+      "volume": 1.42,
+      "pauseAfter": 0.22
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "O padre, orgulhoso, levou o papagaio de volta. Foi ele mesmo até a casa do homem.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.14
+    },
+    {
+      "speaker": "Narradora",
+      "voice": "narrator",
+      "text": "A família se reuniu para ver o milagre: o marido, a esposa e as duas cunhadas adultas. Tiraram o pano.",
+      "rate": "-2%",
+      "pitch": "+1Hz",
+      "volume": 0.9,
+      "pauseAfter": 0.14,
+      "sfx": [
+        {
+          "id": "lamp",
+          "when": "after",
+          "gain": 0.11
+        }
+      ]
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "Casa nova, cafetina nova, meninas novas... mas os fregueses são os mesmos!",
+      "speak": "Casa nova. Cafetina nova. Meninas novas. Mas os fregueses são os mesmos!",
+      "rate": "-10%",
+      "pitch": "+18Hz",
+      "volume": 1.42,
+      "pauseBefore": 0.7,
+      "pauseAfter": 0.12,
+      "punch": true
+    },
+    {
+      "speaker": "Papagaio",
+      "voice": "pt-BR-AntonioNeural",
+      "text": "E aí, Padre, tudo bem?",
+      "speak": "E aí, Padre, tudo bem?",
+      "rate": "-10%",
+      "pitch": "+18Hz",
+      "volume": 1.42,
+      "pauseBefore": 0.85,
+      "pauseAfter": 0.3,
+      "punch": true
+    }
+  ]
+}
