@@ -1,0 +1,14 @@
+{
+  "series": [
+    {
+      "id": "kothe",
+      "title": "Kothe",
+      "subtitle": "O Peso do Silêncio",
+      "synopsis": "Um viajante acorda num reino onde o silêncio tem peso. Entre névoa, lanternas e um juramento antigo, cada passo cobra um preço.",
+      "cover": "series/kothe/cover.webp",
+      "genres": ["dark fantasy", "isekai"],
+      "status": "em andamento",
+      "index": "series/kothe/series.json"
+    }
+  ]
+}

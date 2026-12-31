@@ -1,0 +1,23 @@
+{
+  "id": "kothe",
+  "title": "Kothe",
+  "subtitle": "O Peso do Silêncio",
+  "synopsis": "Um viajante acorda num reino onde o silêncio tem peso. Entre névoa, lanternas e um juramento antigo, cada passo cobra um preço.",
+  "cover": "cover.webp",
+  "chapters": [
+    {
+      "number": 1,
+      "id": "cap-001",
+      "title": "O Peso do Silêncio",
+      "file": "cap-001/chapter.json",
+      "publishedAt": "2026-12-31T14:30:00-03:00"
+    },
+    {
+      "number": 2,
+      "id": "cap-002",
+      "title": "A Lanterna Baixa",
+      "file": "cap-002/chapter.json",
+      "publishedAt": "2026-12-31T16:00:00-03:00"
+    }
+  ]
+}

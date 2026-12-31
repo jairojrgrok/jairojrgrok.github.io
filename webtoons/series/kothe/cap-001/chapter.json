@@ -1,0 +1,56 @@
+{
+  "number": 1,
+  "title": "O Peso do Silêncio",
+  "blocks": [
+    {
+      "type": "image",
+      "src": "img/01.webp",
+      "alt": "Um corredor de pedra molhada sob lanternas baixas, com uma figura sozinha na névoa.",
+      "layout": "hero",
+      "caption": "O reino acordava sem fazer barulho."
+    },
+    {
+      "type": "text",
+      "text": "Kothe abriu os olhos e o mundo não fez nenhum som. Nem vento, nem passos, nem o próprio coração — só um peso antigo, como se o ar tivesse aprendido a ficar quieto."
+    },
+    {
+      "type": "dialogue",
+      "text": "— Quem está aí? — perguntou, e a voz voltou menor do que tinha saído."
+    },
+    {
+      "type": "emphasis",
+      "text": "O silêncio respondeu primeiro."
+    },
+    {
+      "type": "image",
+      "src": "img/02.webp",
+      "alt": "Um salão estreito de pedra, com uma lanterna dourada no chão.",
+      "layout": "panel"
+    },
+    {
+      "type": "text",
+      "text": "Havia uma lanterna no chão, ainda morna. Ao lado dela, uma marca de mão na poeira, recente demais para ser memória e antiga demais para ser acaso."
+    },
+    {
+      "type": "break"
+    },
+    {
+      "type": "image",
+      "src": "img/03.webp",
+      "alt": "Uma trilha de névoa entre montanhas escuras, com a figura seguindo a luz.",
+      "layout": "tall"
+    },
+    {
+      "type": "text",
+      "text": "Ele pegou a lanterna. A chama não tremeu. Lá fora, a trilha descia para um vale onde as montanhas pareciam escutar."
+    },
+    {
+      "type": "unknown-future-block",
+      "text": "Este bloco deve ser ignorado pelo leitor."
+    },
+    {
+      "type": "end",
+      "text": "Fim do Capítulo 1"
+    }
+  ]
+}
