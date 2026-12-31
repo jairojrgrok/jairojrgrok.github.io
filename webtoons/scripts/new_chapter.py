@@ -9,6 +9,15 @@ Marcadores de arte:
 A linha imediatamente após cada marcador vira o alt do bloco de imagem,
 com src img/0N.webp (N com dois dígitos).
 
+Este script gera narração, diálogo, ênfase, quebras, imagens e o fim.
+Janelas de sistema entram depois, direto no chapter.json:
+
+    {"type":"system","text":"O sistema despertou."}
+
+    {"type":"status","title":"STATUS","rows":[{"label":"Nome","value":"Kothe"},{"label":"HP","value":"130 / 130","bar":1.0}],"sections":[{"title":"Habilidades","items":["Combate Desarmado (Nv. 1)"]}],"highlight":["Sorte"],"note":"opcional"}
+
+`bar` (0-1) desenha uma barra fina. Rótulos listados em `highlight` ganham o visual anômalo. Campos desconhecidos são ignorados pelo leitor.
+
 Uso:
     python3 scripts/new_chapter.py --input cap.txt --output series/kothe/cap-003/chapter.json --number 3 --title "Título"
     python3 scripts/new_chapter.py --input cap.txt --number 3 --title "Título"

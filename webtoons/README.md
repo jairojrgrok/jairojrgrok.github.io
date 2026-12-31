@@ -79,6 +79,22 @@ Campos opcionais podem ser acrescentados. Não renomeie os campos acima.
     { "type": "text", "text": "Parágrafo de narração." },
     { "type": "dialogue", "text": "— Fala de personagem." },
     { "type": "emphasis", "text": "Uma linha dramática." },
+    { "type": "system", "text": "O sistema despertou." },
+    {
+      "type": "status",
+      "title": "STATUS",
+      "rows": [
+        { "label": "Nome", "value": "Kothe" },
+        { "label": "Classe", "value": "Combatente" },
+        { "label": "HP", "value": "130 / 130", "bar": 1.0 },
+        { "label": "Sorte", "value": "Sorte (Único)" }
+      ],
+      "sections": [
+        { "title": "Habilidades", "items": ["Combate Desarmado (Nv. 1)"] }
+      ],
+      "highlight": ["Sorte"],
+      "note": "Texto pequeno opcional no rodapé."
+    },
     { "type": "break" },
     { "type": "end", "text": "Fim do Capítulo 3" }
   ]
@@ -109,10 +125,45 @@ O selo **Novo** aparece na biblioteca quando o capítulo mais recente tem menos 
 | `dialogue` | Fala, visualmente distinta |
 | `image` | Ilustração. `layout`: `hero`, `full`, `panel` ou `tall`. `caption` é opcional |
 | `emphasis` | Linha dramática isolada |
+| `system` | Aviso curto do sistema, numa caixa holográfica |
+| `status` | Janela de status no estilo RPG / isekai |
 | `break` | Ornamento de troca de cena |
 | `end` | Encerramento do capítulo |
 
-Tipos desconhecidos são ignorados. O leitor não quebra por causa deles.
+Tipos desconhecidos são ignorados. O leitor não quebra por causa deles. Campos extras também são ignorados.
+
+### Bloco `system`
+
+```json
+{ "type": "system", "text": "Você adquiriu uma habilidade." }
+```
+
+### Bloco `status`
+
+```json
+{
+  "type": "status",
+  "title": "STATUS",
+  "rows": [
+    { "label": "Nome", "value": "Kothe" },
+    { "label": "Classe", "value": "Combatente" },
+    { "label": "HP", "value": "130 / 130", "bar": 1.0 },
+    { "label": "MP", "value": "40 / 80", "bar": 0.5 }
+  ],
+  "sections": [
+    { "title": "Habilidades", "items": ["Combate Desarmado (Nv. 1)"] }
+  ],
+  "highlight": ["Sorte"],
+  "note": "Texto pequeno opcional no rodapé."
+}
+```
+
+- `title` é o cabeçalho da janela. Se faltar, o leitor usa `STATUS`.
+- `rows` são as linhas rotuladas. `bar` é opcional, de `0` a `1`, e desenha uma barra fina (HP, MP, stamina).
+- `sections` é opcional: cada seção tem `title` e `items`.
+- `highlight` lista rótulos (ou valores) que recebem o tratamento anômalo, com brilho dourado/violeta.
+- `note` é um rodapé pequeno e opcional.
+- A janela permanece azul/ciano nos temas escuro, sépia e claro.
 
 ## Script opcional: texto → chapter.json
 
