@@ -100,6 +100,46 @@ def knock() -> np.ndarray:
     return _norm(np.concatenate([one, gap, one, gap, one * 0.9]), 0.5)
 
 
+def clap() -> np.ndarray:
+    rng = np.random.default_rng(21)
+    n = int(SR * 0.22)
+    t = np.arange(n, dtype=np.float32) / SR
+    noise = rng.standard_normal(n).astype(np.float32)
+    noise = np.convolve(noise, np.array([0.15, 0.7, 0.15], dtype=np.float32), mode="same")
+    body = np.sin(2 * np.pi * 190 * t) * 0.35
+    return _norm(((noise * 0.8 + body) * np.exp(-t * 16)).astype(np.float32), 0.5)
+
+
+def snap() -> np.ndarray:
+    n = int(SR * 0.09)
+    t = np.arange(n, dtype=np.float32) / SR
+    click = np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 55)
+    return _norm(click.astype(np.float32), 0.42)
+
+
+def _engine(freq: float, seconds: float, wobble: float, seed: int) -> np.ndarray:
+    n = int(SR * seconds)
+    t = np.arange(n, dtype=np.float32) / SR
+    tone = np.sin(2 * np.pi * freq * t + wobble * np.sin(2 * np.pi * 7 * t))
+    tone += 0.35 * np.sin(2 * np.pi * freq * 2 * t)
+    rng = np.random.default_rng(seed)
+    grit = rng.standard_normal(n).astype(np.float32) * 0.08
+    env = np.minimum(1.0, t * 8) * np.exp(-t * 1.4)
+    return _norm(((tone + grit) * env).astype(np.float32), 0.46)
+
+
+def fusca() -> np.ndarray:
+    return _engine(78, 0.85, 1.8, 31)
+
+
+def ferrari() -> np.ndarray:
+    return _engine(146, 0.7, 0.4, 37)
+
+
+def scooter() -> np.ndarray:
+    return _engine(210, 0.55, 2.4, 41)
+
+
 def rimshot() -> np.ndarray:
     t = np.arange(int(SR * 1.15), dtype=np.float32) / SR
     out = np.zeros_like(t)
@@ -135,6 +175,11 @@ EFFECTS = {
     "door": door,
     "quack": quack,
     "knock": knock,
+    "clap": clap,
+    "snap": snap,
+    "fusca": fusca,
+    "ferrari": ferrari,
+    "scooter": scooter,
 }
 
 

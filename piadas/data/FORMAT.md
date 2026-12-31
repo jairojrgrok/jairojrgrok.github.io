@@ -82,7 +82,7 @@ Cada linha pode ter `sfx`, uma lista de momentos:
 
 | Campo | Uso |
 | --- | --- |
-| `id` | `chime`, `lamp`, `magic`, `waves`, `storm`, `door`, `quack`, `knock` |
+| `id` | `chime`, `lamp`, `magic`, `waves`, `storm`, `door`, `quack`, `knock`, `clap`, `snap`, `fusca`, `ferrari`, `scooter` |
 | `when` | `before`, `during` ou `after` a fala |
 | `gain` | volume baixo, para não cobrir a voz |
 
