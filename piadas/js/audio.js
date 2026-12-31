@@ -12,8 +12,12 @@
   var playStarts = 0;
   var activeChannels = 0;
   var blobUrls = {};
+  var readyClips = {};
+  var preparePromises = {};
   var listeners = [];
   var lastPlayMode = "none";
+  var clockTimer = null;
+  var holdingSession = false;
 
   function emit(event) {
     listeners.forEach(function (fn) {
@@ -85,12 +89,42 @@
     }
   }
 
+  function stopClock() {
+    if (clockTimer) {
+      clearInterval(clockTimer);
+      clockTimer = null;
+    }
+  }
+
+  function emitTime(a) {
+    if (!currentId) return;
+    emit({
+      type: "time",
+      id: currentId,
+      currentTime: a.currentTime || 0,
+      duration: a.duration && isFinite(a.duration) ? a.duration : 0
+    });
+  }
+
+  function startClock(token) {
+    stopClock();
+    clockTimer = setInterval(function () {
+      if (token !== playToken) return;
+      var a = getPlayer();
+      if (!a || a.paused || a.ended || holdingSession) return;
+      emitTime(a);
+    }, 100);
+  }
+
   function stopInternal() {
     var a = getPlayer();
+    stopClock();
+    holdingSession = false;
     try {
       a.onended = null;
       a.onerror = null;
       a.ontimeupdate = null;
+      a.loop = false;
       a.pause();
       a.currentTime = 0;
     } catch (e) {}
@@ -116,6 +150,7 @@
     htmlGeneration += 1;
     var a = getPlayer();
     a.muted = false;
+    a.loop = false;
     a.src = clipUrl(joke);
     try { a.currentTime = 0; } catch (e) {}
     currentId = joke.id;
@@ -126,35 +161,58 @@
 
     a.onended = function () {
       if (token !== playToken) return;
+      stopClock();
       activeChannels = 0;
       emit({ type: "ended", id: joke.id });
     };
     a.onerror = function () {
       if (token !== playToken) return;
+      stopClock();
       activeChannels = 0;
       emit({ type: "error", id: joke.id });
     };
     a.ontimeupdate = function () {
-      if (token !== playToken) return;
-      emit({
-        type: "time",
-        id: joke.id,
-        currentTime: a.currentTime || 0,
-        duration: a.duration && isFinite(a.duration) ? a.duration : 0
-      });
+      if (token !== playToken || holdingSession) return;
+      emitTime(a);
     };
+    startClock(token);
     var p = a.play();
     if (p && p.catch) {
       p.catch(function () {
         if (token !== playToken) return;
+        stopClock();
+        activeChannels = 0;
         emit({ type: "blocked", id: joke.id });
       });
     }
     return token;
   }
 
+  function holdSession() {
+    var a = getPlayer();
+    var token = playToken;
+    holdingSession = true;
+    stopClock();
+    try {
+      a.onended = null;
+      a.loop = true;
+      a.muted = false;
+      a.src = SILENT_WAV;
+      var p = a.play();
+      if (p && p.catch) {
+        p.catch(function () {
+          if (token !== playToken) return;
+          holdingSession = false;
+        });
+      }
+    } catch (e) {
+      holdingSession = false;
+    }
+  }
+
   function pause() {
     var a = getPlayer();
+    stopClock();
     try { a.pause(); } catch (e) {}
     emit({ type: "paused", id: currentId });
   }
@@ -162,8 +220,19 @@
   function resume() {
     unlock();
     var a = getPlayer();
+    var token = playToken;
     var p = a.play();
-    if (p && p.catch) p.catch(function () {});
+    if (p && p.then) {
+      p.then(function () {
+        if (token !== playToken) return;
+        startClock(token);
+      }).catch(function () {
+        if (token !== playToken) return;
+        emit({ type: "blocked", id: currentId });
+      });
+    } else {
+      startClock(token);
+    }
     emit({ type: "resumed", id: currentId });
   }
 
@@ -190,8 +259,53 @@
     }).catch(function () { return null; });
   }
 
+  function probeReady(url) {
+    return new Promise(function (resolve) {
+      var probe = new Audio();
+      var done = false;
+      function finish(ok) {
+        if (done) return;
+        done = true;
+        try {
+          probe.removeAttribute("src");
+          probe.load();
+        } catch (e) {}
+        resolve(!!ok);
+      }
+      probe.preload = "auto";
+      probe.addEventListener("canplay", function () { finish(true); });
+      probe.addEventListener("loadeddata", function () { finish(true); });
+      probe.addEventListener("error", function () { finish(false); });
+      try {
+        probe.src = url;
+        probe.load();
+      } catch (e) {
+        finish(false);
+        return;
+      }
+      global.setTimeout(function () { finish(probe.readyState >= 2); }, 8000);
+    });
+  }
+
+  function prepareJoke(joke) {
+    if (!joke) return Promise.resolve(false);
+    if (readyClips[joke.id]) return Promise.resolve(true);
+    if (preparePromises[joke.id]) return preparePromises[joke.id];
+    preparePromises[joke.id] = preloadOne(joke).then(function () {
+      return probeReady(clipUrl(joke));
+    }).then(function (ok) {
+      if (ok) readyClips[joke.id] = true;
+      else delete preparePromises[joke.id];
+      return !!ok;
+    }).catch(function () {
+      delete preparePromises[joke.id];
+      return false;
+    });
+    return preparePromises[joke.id];
+  }
+
   function preload(jokes) {
-    return Promise.all((jokes || []).map(preloadOne));
+    return Promise.all((jokes || []).map(prepareJoke));
   }
 
   function onReturnToPage() {
@@ -214,8 +328,12 @@
     resume: resume,
     replay: replay,
     stop: stop,
+    holdSession: holdSession,
     preload: preload,
-    preloadOne: preloadOne,
+    preloadOne: prepareJoke,
+    prepareJoke: prepareJoke,
+    isClipReady: function (joke) { return !!(joke && readyClips[joke.id]); },
+    isHoldingSession: function () { return holdingSession; },
     isPaused: isPaused,
     currentTime: currentTime,
     getPlayer: getPlayer,

@@ -31,7 +31,9 @@ A narradora usa `pt-BR-FranciscaNeural`. O personagem masculino usa `pt-BR-Anton
 
 Os efeitos são sínteses originais deste repositório (`scripts/sfx.py`): sino, lâmpada, magia, ondas, tempestade, porta, grasnado e batida. Licença: obra original do projeto, livre para uso nesta página. O rimshot do final também é original. Eles entram no MP3, em volume baixo, e não devem cobrir a fala.
 
-O Safari do iPhone destrava o som no `click`, define `navigator.audioSession.type = "playback"` e reusa o mesmo `<audio playsinline>` no avanço automático.
+O Safari do iPhone destrava o som no `click`, define `navigator.audioSession.type = "playback"` e reusa o mesmo `<audio playsinline>` no avanço automático. O áudio da próxima piada fica pronto antes do fim da atual. Se o Safari recusar o `play()`, aparece o botão “Toque para continuar”.
+
+A legenda da fala atual permanece visível na caixa enquanto a narração segue. Um toque, a roda do mouse ou as setas podem pausar esse acompanhamento por alguns segundos; depois ele volta sozinho. Trocar de piada também retoma o acompanhamento.
 
 O crítico segue `CRITIC.md` antes de um cartão entrar no catálogo.
 

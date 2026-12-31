@@ -444,6 +444,180 @@ def run_viewport(browser, name, viewport, catalog, user_agent=None):
     print(f"ok {name}")
 
 
+def active_line_state(page):
+    return page.evaluate(
+        """() => {
+          const box = document.querySelector("[data-testid='transcript']");
+          const now = box && box.querySelector(".line.now");
+          const audio = window.Piadas.audio.getPlayer();
+          if (!box || !now) {
+            return {
+              active: false,
+              id: window.Piadas.audio.getCurrentId(),
+              t: audio.currentTime || 0,
+              ended: !!audio.ended
+            };
+          }
+          const br = box.getBoundingClientRect();
+          const r = now.getBoundingClientRect();
+          return {
+            active: true,
+            index: Number(now.dataset.index),
+            inside: r.top >= br.top - 1 && r.bottom <= br.bottom + 1,
+            text: (now.querySelector(".txt") || {}).textContent || "",
+            id: window.Piadas.audio.getCurrentId(),
+            t: audio.currentTime || 0,
+            ended: !!audio.ended,
+            scrollTop: box.scrollTop
+          };
+        }"""
+    )
+
+
+def wait_active_line_inside(page, index, label):
+    try:
+        page.wait_for_function(
+            """(index) => {
+              const box = document.querySelector("[data-testid='transcript']");
+              const now = box && box.querySelector(".line.now");
+              if (!now || Number(now.dataset.index) !== index) return false;
+              const br = box.getBoundingClientRect();
+              const r = now.getBoundingClientRect();
+              return r.top >= br.top - 1 && r.bottom <= br.bottom + 1;
+            }""",
+            arg=index,
+            timeout=1200,
+        )
+    except Exception as exc:  # noqa: BLE001
+        state = active_line_state(page)
+        raise AssertionError(f"{label}: active line {index} left the caption box: {state}") from exc
+
+
+def watch_joke_lines(page, joke, label):
+    seen = set()
+    deadline = page.evaluate("() => performance.now()") + max(20000, int((joke.get("duration") or 30) * 1000) + 8000)
+    while True:
+        state = active_line_state(page)
+        if state.get("id") != joke["id"]:
+            break
+        if state.get("active") and state["index"] not in seen:
+            seen.add(state["index"])
+            wait_active_line_inside(page, state["index"], label)
+            print(f"{label}: line {state['index']} visible", flush=True)
+        if state.get("ended") or (joke.get("duration") and state.get("t", 0) >= joke["duration"] - 0.2):
+            break
+        if page.evaluate("() => performance.now()") > deadline:
+            raise AssertionError(f"{label}: joke did not finish: {state} seen={sorted(seen)}")
+        page.wait_for_timeout(80)
+    expected = set(range(len(joke["lines"])))
+    if seen != expected:
+        raise AssertionError(f"{label}: highlight missed lines {sorted(expected - seen)}; saw {sorted(seen)}")
+    return seen
+
+
+def run_webkit_caption_follow(browser, catalog):
+    jokes = catalog["jokes"]
+    if len(jokes) < 2:
+        raise AssertionError("caption follow test needs two jokes")
+    context = browser.new_context(
+        viewport={"width": 390, "height": 844},
+        user_agent=IPHONE_UA,
+        is_mobile=True,
+        has_touch=True,
+    )
+    page = context.new_page()
+    errors = []
+    missing = []
+    attach(page, errors, missing)
+    page.goto(BASE + "/piadas/", wait_until="networkidle")
+    wait_ready(page)
+    if page.locator("[data-testid='auto-advance']").get_attribute("aria-pressed") != "true":
+        open_card(page, jokes[0]["id"])
+        if page.locator("[data-testid='auto-advance']").get_attribute("aria-pressed") != "true":
+            raise AssertionError("caption follow: auto-advance should be on")
+        page.click("[data-testid='back']")
+        wait_ready(page)
+    open_card(page, jokes[0]["id"])
+    page.evaluate("() => { window.__narrationEl = window.Piadas.audio.getPlayer(); }")
+    page.wait_for_function(
+        """(id) => {
+          const joke = window.Piadas.app.getJokes().find((item) => item.id === id);
+          return window.Piadas.audio.isClipReady(joke);
+        }""",
+        arg=jokes[1]["id"],
+        timeout=15000,
+    )
+    watch_joke_lines(page, jokes[0], "webkit-iphone-follow " + jokes[0]["id"])
+    if not page.evaluate(
+        """(id) => {
+          const joke = window.Piadas.app.getJokes().find((item) => item.id === id);
+          return window.Piadas.audio.isClipReady(joke);
+        }""",
+        jokes[1]["id"],
+    ):
+        raise AssertionError("caption follow: next joke audio was not ready before the first ended")
+    page.wait_for_function(
+        """(id) => window.Piadas.audio.getCurrentId() === id""",
+        arg=jokes[1]["id"],
+        timeout=6000,
+    )
+    same_player = page.evaluate("() => window.Piadas.audio.getPlayer() === window.__narrationEl")
+    if not same_player:
+        raise AssertionError("caption follow: auto-advance did not reuse the unlocked audio element")
+    print(f"webkit-iphone-follow: auto-advanced to {jokes[1]['id']}", flush=True)
+    watch_joke_lines(page, jokes[1], "webkit-iphone-follow " + jokes[1]["id"])
+
+    page.click("[data-testid='back']")
+    wait_ready(page)
+    open_card(page, jokes[0]["id"])
+    page.wait_for_function(
+        """() => {
+          const now = document.querySelector("[data-testid='transcript'] .line.now");
+          return now && Number(now.dataset.index) >= 4;
+        }""",
+        timeout=25000,
+    )
+    page.locator("[data-testid='transcript']").dispatch_event("touchstart")
+    page.evaluate(
+        """() => {
+          const box = document.querySelector("[data-testid='transcript']");
+          box.scrollTop = 0;
+        }"""
+    )
+    if not page.evaluate("() => window.Piadas.app.isHoldingScroll()"):
+        raise AssertionError("caption follow: touch did not pause following")
+    page.wait_for_function("() => window.Piadas.app.isHoldingScroll() === false", timeout=5000)
+    page.wait_for_function(
+        """() => {
+          const box = document.querySelector("[data-testid='transcript']");
+          const now = box && box.querySelector(".line.now");
+          if (!now) return false;
+          const br = box.getBoundingClientRect();
+          const r = now.getBoundingClientRect();
+          return r.top >= br.top - 1 && r.bottom <= br.bottom + 1;
+        }""",
+        timeout=2000,
+    )
+
+    page.evaluate(
+        """() => {
+          const audio = window.Piadas.audio.getPlayer();
+          audio.play = () => Promise.reject(new DOMException("blocked", "NotAllowedError"));
+        }"""
+    )
+    page.click("[data-testid='replay']")
+    page.wait_for_selector("[data-testid='continue']:not([hidden])", timeout=4000)
+    label = page.locator("[data-testid='continue']").inner_text()
+    if label.strip() != "Toque para continuar":
+        raise AssertionError(f"caption follow: continue button text was {label!r}")
+    if errors:
+        raise AssertionError(f"caption follow console errors: {errors}")
+    if missing:
+        raise AssertionError(f"caption follow missing assets: {missing}")
+    context.close()
+    print("ok webkit-iphone-follow")
+
+
 def run_extra_card(browser, catalog):
     source = catalog["jokes"][0]
     extra_id = "cartao-extra"
@@ -558,6 +732,13 @@ def main():
                 engines.append(("webkit", playwright.webkit))
             except Exception as exc:  # noqa: BLE001
                 raise SystemExit(f"WebKit unavailable: {exc}")
+            webkit_browser = None
+            for engine_name, engine in engines:
+                if engine_name == "webkit":
+                    webkit_browser = engine.launch()
+                    run_webkit_caption_follow(webkit_browser, catalog)
+                    webkit_browser.close()
+                    webkit_browser = None
             for engine_name, engine in engines:
                 browser = engine.launch()
                 run_viewport(browser, f"{engine_name}-iphone", {"width": 390, "height": 844}, catalog, IPHONE_UA)
