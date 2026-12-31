@@ -58,6 +58,280 @@
   ],
   "jokes": [
     {
+      "id": "joao-galinha",
+      "title": "O João que queria voltar",
+      "blurb": "No céu, São Pedro recebeu o João de braços abertos. O João tinha outros planos.",
+      "image": "assets/images/joao-galinha.webp",
+      "imageAlt": "São Pedro, de barba branca, recebe um homem adulto diante do portão dourado do céu, entre nuvens",
+      "audio": "assets/audio/joao-galinha.mp3",
+      "lines": [
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O João morreu e foi para o céu. São Pedro o recebeu no portão.",
+          "start": 0.73,
+          "end": 4.589,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.2,
+          "sfx": [
+            {
+              "id": "chime",
+              "when": "before",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Seu João, seja muito bem-vindo. As portas do céu estão abertas para o senhor.",
+          "start": 4.789,
+          "end": 9.966,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-8Hz",
+          "pauseAfter": 0.2
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Não, Pedro. Eu não posso ficar. Tenho um monte de coisa para fazer. Eu quero voltar.",
+          "start": 10.166,
+          "end": 17.961,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Meu filho, o senhor morreu. Não dá para voltar.",
+          "start": 18.141,
+          "end": 21.714,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-8Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Dá um jeito, Pedro. Eu quero voltar de qualquer jeito.",
+          "start": 21.894,
+          "end": 26.156,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "São Pedro",
+          "voice": "pt-PT-DuarteNeural",
+          "text": "Então deixa eu dar uma olhada aqui. O senhor pode voltar como cobra, ou pode voltar como galinha. O senhor escolhe.",
+          "start": 26.336,
+          "end": 33.88,
+          "punch": false,
+          "rate": "-8%",
+          "pitch": "-6Hz",
+          "pauseAfter": 0.22
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O João pensou: se eu voltar como cobra, todo mundo me mata na primeira oportunidade. Então escolheu a galinha.",
+          "start": 34.1,
+          "end": 41.054,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Pode ser galinha, Pedro.",
+          "start": 41.234,
+          "end": 42.837,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "São Pedro fez a mágica, e o João apareceu no galinheiro.",
+          "start": 43.957,
+          "end": 47.311,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.16,
+          "sfx": [
+            {
+              "id": "magic",
+              "when": "before",
+              "gain": 0.12
+            },
+            {
+              "id": "quack",
+              "when": "after",
+              "gain": 0.12
+            }
+          ]
+        },
+        {
+          "speaker": "Galo",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Ah, você que é a galinha nova? Vai ser poedeira ou reprodutora?",
+          "start": 48.161,
+          "end": 53.073,
+          "punch": false,
+          "speak": "Ah, você que é a galinha nova? Vai ser poedeira ou reprodutora?",
+          "rate": "-6%",
+          "pitch": "+14Hz",
+          "pauseAfter": 0.18
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O João pensou: se eu for reprodutora, esse galo não sai de cima de mim, e eu não faço o que preciso. Vou ser poedeira.",
+          "start": 53.253,
+          "end": 60.454,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Poedeira, seu galo.",
+          "start": 60.614,
+          "end": 62.004,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+0Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Galo",
+          "voice": "pt-BR-AntonioNeural",
+          "text": "Então vai lá. O ninho já está do lado. Pode ir.",
+          "start": 62.164,
+          "end": 67.051,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+12Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Ele sentou no ninho, olhou para a galinha do lado e perguntou.",
+          "start": 67.911,
+          "end": 71.226,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.14,
+          "sfx": [
+            {
+              "id": "quack",
+              "when": "before",
+              "gain": 0.1
+            }
+          ]
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Como é que se bota ovo?",
+          "start": 71.366,
+          "end": 72.92,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Galinha",
+          "voice": "pt-BR-FranciscaNeural",
+          "text": "Uai, é só fazer força.",
+          "start": 73.08,
+          "end": 74.795,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+14Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "O João fez força, e saiu um ovão. Ele gostou.",
+          "start": 74.955,
+          "end": 78.082,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.14
+        },
+        {
+          "speaker": "João",
+          "voice": "antonio",
+          "text": "Que alívio. Que alívio. Vou fazer outro.",
+          "start": 78.222,
+          "end": 82.386,
+          "punch": false,
+          "rate": "-6%",
+          "pitch": "+2Hz",
+          "pauseAfter": 0.16
+        },
+        {
+          "speaker": "Narradora",
+          "voice": "narrator",
+          "text": "Ele começou a fazer força de novo. O ovo já estava saindo, quando levou um tapão nas costas.",
+          "start": 82.546,
+          "end": 88.253,
+          "punch": false,
+          "rate": "-4%",
+          "pitch": "+1Hz",
+          "pauseAfter": 0.12,
+          "sfx": [
+            {
+              "id": "knock",
+              "when": "after",
+              "gain": 0.16
+            }
+          ]
+        },
+        {
+          "speaker": "Maria",
+          "voice": "pt-PT-RaquelNeural",
+          "text": "João, seu lazarento, tá cagando na cama, seu viado!",
+          "start": 89.433,
+          "end": 93.34,
+          "punch": true,
+          "speak": "João, seu lazarento, tá cagando na cama, seu viado!",
+          "rate": "-6%",
+          "pitch": "+4Hz",
+          "pauseBefore": 0.45,
+          "pauseAfter": 0.3
+        }
+      ],
+      "punchAt": 89.433,
+      "duration": 95.17,
+      "addedAt": "2026-12-30T22:42:56-03:00",
+      "quality": {
+        "stars": 3.0,
+        "note": "O final e a escolha da galinha saíram claros. São Pedro fala mais baixo que a narradora, e lazarento saiu um pouco fechado.",
+        "provisional": true
+      }
+    },
+    {
       "id": "papagaio-convento",
       "title": "O papagaio do convento",
       "blurb": "Na loja restava um papagaio de penas verdes. Em casa, ele falou demais.",
