@@ -2,7 +2,7 @@
   "id": "kothe",
   "title": "Kothe",
   "subtitle": "O Peso do Silêncio",
-  "synopsis": "Um viajante acorda num reino onde o silêncio tem peso. Entre névoa, lanternas e um juramento antigo, cada passo cobra um preço.",
+  "synopsis": "Kothe é um estudante japonês arrancado da sala de aula junto com a turma e levado ao reino de Aurelia. Recebidos como heróis de outro mundo, os jovens encontram uma corte de mármore, vitrais e silêncio, onde o discurso sagrado pesa menos do que o olhar de quem os avalia. Neste primeiro capítulo, Kothe observa — e entende cedo demais o preço de não servir.",
   "cover": "cover.webp",
   "chapters": [
     {
@@ -10,7 +10,7 @@
       "id": "cap-001",
       "title": "O Peso do Silêncio",
       "file": "cap-001/chapter.json",
-      "publishedAt": "2026-12-31T14:30:00-03:00"
+      "publishedAt": "2026-12-31T14:22:00-03:00"
     },
     {
       "number": 2,
