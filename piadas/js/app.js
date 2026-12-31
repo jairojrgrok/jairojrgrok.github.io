@@ -9,8 +9,9 @@
   var autoAdvance = true;
   var advanceTimer = null;
   var userHoldScroll = false;
-  var programmaticScroll = false;
+  var holdTimer = null;
   var lastActive = -1;
+  var HOLD_MS = 2800;
 
   var homeEl = document.getElementById("home");
   var playerEl = document.getElementById("player");
@@ -26,6 +27,8 @@
   var progressEl = document.getElementById("progress-bar");
   var pauseBtn = document.getElementById("btn-pause");
   var autoBtn = document.getElementById("btn-auto");
+  var continueBtn = document.getElementById("btn-continue");
+  var pendingContinue = -1;
 
   function jokeById(id) {
     for (var i = 0; i < jokes.length; i++) {
@@ -134,6 +137,9 @@
       clearTimeout(advanceTimer);
       advanceTimer = null;
     }
+    if (Piadas.audio.isHoldingSession && Piadas.audio.isHoldingSession()) {
+      Piadas.audio.pause();
+    }
   }
 
   function renderGrid() {
@@ -164,6 +170,7 @@
     currentIndex = -1;
     revealedPunch = false;
     lastActive = -1;
+    hideContinue();
     homeEl.hidden = false;
     playerEl.hidden = true;
     heroEl.hidden = false;
@@ -193,21 +200,43 @@
       transcriptEl.appendChild(lineEl(joke, line, index));
     });
     transcriptEl.scrollTop = 0;
-    userHoldScroll = false;
+    clearHold();
     lastActive = -1;
+  }
+
+  function clearHold() {
+    userHoldScroll = false;
+    if (holdTimer) {
+      clearTimeout(holdTimer);
+      holdTimer = null;
+    }
+  }
+
+  function activeLine() {
+    var nodes = transcriptEl.querySelectorAll(".line");
+    if (lastActive < 0 || !nodes[lastActive]) return null;
+    return nodes[lastActive];
+  }
+
+  function holdFollow() {
+    userHoldScroll = true;
+    if (holdTimer) clearTimeout(holdTimer);
+    holdTimer = setTimeout(function () {
+      holdTimer = null;
+      userHoldScroll = false;
+      followActive(activeLine());
+    }, HOLD_MS);
   }
 
   function followActive(activeEl) {
     if (!activeEl || userHoldScroll) return;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var top = activeEl.offsetTop - (transcriptEl.clientHeight / 2) + (activeEl.offsetHeight / 2);
-    programmaticScroll = true;
     if (transcriptEl.scrollTo) {
       transcriptEl.scrollTo({ top: Math.max(0, top), behavior: reduce ? "auto" : "smooth" });
     } else {
       transcriptEl.scrollTop = Math.max(0, top);
     }
-    window.setTimeout(function () { programmaticScroll = false; }, reduce ? 0 : 280);
   }
 
   function renderTranscript(joke, time) {
@@ -237,14 +266,29 @@
     pauseBtn.setAttribute("aria-pressed", paused ? "true" : "false");
   }
 
+  function hideContinue() {
+    pendingContinue = -1;
+    if (continueBtn) continueBtn.hidden = true;
+  }
+
+  function showContinue(index, message) {
+    pendingContinue = index;
+    statusEl.textContent = message || "Toque para continuar";
+    if (continueBtn) {
+      continueBtn.hidden = false;
+      continueBtn.focus();
+    }
+  }
+
   function preloadAround(index) {
     var next = jokes[index + 1];
-    if (next) Piadas.audio.preloadOne(next);
+    if (next) Piadas.audio.prepareJoke(next);
   }
 
   function openJoke(index, fromUser) {
     if (index < 0 || index >= jokes.length) return;
     cancelAdvance();
+    hideContinue();
     var joke = jokes[index];
     currentIndex = index;
     revealedPunch = false;
@@ -291,12 +335,20 @@
       return;
     }
     statusEl.textContent = "Próxima piada em instantes…";
+    var nextJoke = jokes[currentIndex + 1];
+    Piadas.audio.prepareJoke(nextJoke);
+    Piadas.audio.holdSession();
     var wait = Number(catalog.autoAdvanceMs) || 1800;
     var from = currentIndex;
     advanceTimer = setTimeout(function () {
       advanceTimer = null;
       if (currentIndex !== from) return;
       if (document.body.dataset.screen !== "player") return;
+      if (!Piadas.audio.isClipReady(nextJoke)) {
+        if (Piadas.audio.isHoldingSession()) Piadas.audio.pause();
+        showContinue(from + 1, "Toque para continuar");
+        return;
+      }
       openJoke(from + 1, true);
     }, wait);
   }
@@ -317,21 +369,39 @@
       scheduleAdvance();
     }
     if (event.type === "blocked") {
-      statusEl.textContent = "Toque em Ouvir de novo para começar o som.";
+      showContinue(currentIndex, "Toque para continuar");
     }
     if (event.type === "error") {
       statusEl.textContent = "Não deu para tocar esta narração.";
     }
   });
 
-  transcriptEl.addEventListener("scroll", function () {
-    if (programmaticScroll) return;
-    userHoldScroll = true;
-  });
-  transcriptEl.addEventListener("pointerdown", function () {
-    userHoldScroll = true;
+  transcriptEl.addEventListener("wheel", holdFollow, { passive: true });
+  transcriptEl.addEventListener("touchstart", holdFollow, { passive: true });
+  transcriptEl.addEventListener("touchmove", holdFollow, { passive: true });
+  transcriptEl.addEventListener("keydown", function (event) {
+    var key = event.key;
+    if (key === "ArrowUp" || key === "ArrowDown" || key === "PageUp" || key === "PageDown" || key === "Home" || key === "End") {
+      holdFollow();
+      event.stopPropagation();
+    }
   });
 
+  continueBtn.addEventListener("click", function () {
+    var index = pendingContinue >= 0 ? pendingContinue : currentIndex;
+    hideContinue();
+    if (index < 0) return;
+    if (index !== currentIndex) {
+      openJoke(index, true);
+      return;
+    }
+    var joke = currentJoke();
+    if (!joke) return;
+    if (Piadas.audio.getPlayer().ended || Piadas.audio.currentTime() < 0.05) Piadas.audio.playJoke(joke);
+    else Piadas.audio.resume();
+    statusEl.textContent = "Ouvindo a piada…";
+    updatePauseLabel();
+  });
   document.getElementById("btn-back").addEventListener("click", function () {
     showHome(true);
   });
@@ -403,6 +473,7 @@
     getScreen: function () { return document.body.dataset.screen || "home"; },
     isAutoAdvance: function () { return autoAdvance; },
     hasPendingAdvance: function () { return !!advanceTimer; },
+    isHoldingScroll: function () { return userHoldScroll; },
     paintFor: paintFor
   };
 
